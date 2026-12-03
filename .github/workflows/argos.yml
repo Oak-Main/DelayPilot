@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       upload:
-        description: "Uploads are disabled during preflight; leave this false"
+        description: 'Uploads are disabled during preflight; leave this false'
         type: boolean
         default: false
   pull_request:
@@ -55,7 +55,7 @@ jobs:
     permissions:
       contents: read
     env:
-      ARGOS_UPLOAD: "false"
+      ARGOS_UPLOAD: 'false'
     # Pinned like ci.yml, which records that `playwright install --with-deps` failed when
     # `ubuntu-latest` moved to Ubuntu 26.04.
     runs-on: ubuntu-24.04
