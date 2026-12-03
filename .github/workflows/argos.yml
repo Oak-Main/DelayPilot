@@ -1,0 +1,60 @@
+name: Argos visual tests
+
+# Takes screenshots of the built site and uploads them to Argos for visual review.
+# Sign-in to Argos uses GitHub OIDC (id-token: write). There is no ARGOS_TOKEN.
+#
+# Separate from ci.yml on purpose: this is a review aid, not one of the DIRECTIVE.md section 23
+# checks, and it does not touch e2e/ or the baselines under e2e/__screenshots__/.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: argos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  argos:
+    # Pinned like ci.yml, which records that `playwright install --with-deps` failed when
+    # `ubuntu-latest` moved to Ubuntu 26.04.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      # Same actions, pinned to the same commits, as ci.yml.
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node from package.json engines
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version-file: package.json
+
+      - name: Set up pnpm from package.json packageManager, with a cached store
+        uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6.0.9
+        with:
+          cache: true
+
+      - name: Install dependencies (frozen lockfile)
+        run: pnpm install --frozen-lockfile
+
+      # The web half of `pnpm build`, with the same environment as ci.yml (PUBLIC_SITE_URL unset).
+      # The edge half is a wrangler dry run that the screenshots do not need.
+      - name: Build the site (apps/web/dist)
+        run: pnpm --filter @delaypilot/web build
+
+      - name: Install the visual tests
+        working-directory: visual-tests
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Run the visual tests and upload to Argos
+        working-directory: visual-tests
+        run: npx playwright test
