@@ -685,7 +685,8 @@ body:not(.delta) .ind::after{display:none}
   window.addEventListener('resize',fit);
   if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fit); }
 
-  /* manifest → register, callouts, assets, and an ID check */
+  /* manifest → register, callouts, assets, and an ID check (text only, never parsed as HTML) */
+  function cell(tr,t){ var td=document.createElement('td'); td.textContent=t; tr.appendChild(td); return td; }
   var m=null;
   try{ m=JSON.parse(document.getElementById('osaka-manifest').textContent); }catch(e){}
   var check=document.getElementById('manifest-check');
@@ -697,13 +698,16 @@ body:not(.delta) .ind::after{display:none}
     var tb=document.querySelector('#register-table tbody'); tb.innerHTML='';
     (m.sections||[]).forEach(function(r){
       var tr=document.createElement('tr');
-      tr.innerHTML='<td>'+r.id+'</td><td>'+(r.name||'')+'</td><td><span class="st '+r.status+'">'+r.status+'</span></td><td>'+(r.note||'')+(r.copy_indicative?' <em>Copy indicative — Kevyn writes final.</em>':'')+'</td>';
+      cell(tr,r.id); cell(tr,r.name||'');
+      var sp=document.createElement('span'); sp.className='st '+String(r.status||''); sp.textContent=r.status||''; cell(tr,'').appendChild(sp);
+      var nt=cell(tr,r.note||'');
+      if(r.copy_indicative){ var em=document.createElement('em'); em.textContent=' Copy indicative — Kevyn writes final.'; nt.appendChild(em); }
       tb.appendChild(tr);
     });
     var ol=document.getElementById('callout-list'); ol.innerHTML='';
     (m.callouts||[]).forEach(function(c){ var li=document.createElement('li'); li.textContent=c.id+' — '+c.note; li.value=c.n; ol.appendChild(li); });
     var at=document.querySelector('#asset-table tbody'); at.innerHTML='';
-    (m.assets||[]).forEach(function(a){ var tr=document.createElement('tr'); tr.innerHTML='<td>'+a.id+'</td><td>'+(a.slot||'')+'</td><td>'+(a.ratio||'')+'</td><td>'+(a.px||'')+'</td><td>'+(a.subject||'')+'</td>'; at.appendChild(tr); });
+    (m.assets||[]).forEach(function(a){ var tr=document.createElement('tr'); [a.id,a.slot,a.ratio,a.px,a.subject].forEach(function(v){ cell(tr,v||''); }); at.appendChild(tr); });
     var reg={}; (m.sections||[]).forEach(function(r){ reg[r.id]=r.status; });
     var missing=[], mismatch=[];
     document.querySelectorAll('.frame .sec[data-id]').forEach(function(el){
