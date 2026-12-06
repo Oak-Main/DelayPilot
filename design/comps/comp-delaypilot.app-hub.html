@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>comp-delaypilot.app-hub · Osaka</title>
+<!--
+==========================================================================
+COMP SHELL v1.1 · Osaka
+Design artifact only. Never production code. Claude Code reads values and
+layout from this file and re-implements within the site's own conventions.
+
+TOKEN CARD · delaypilot.app · v1.0
+Display: Schibsted Grotesk — weights 400, 700
+Text: Schibsted Grotesk — weights 400, 700 (same family)
+Mono: DM Mono — 400, 500 (codes, times, stamps, wordmark)
+Fallbacks: Schibsted→Arial-metric sans with size-adjust; DM Mono→ui-monospace
+Scale (px): 13 · 15 · 17 · 21 · 26 · 33 · 41 · 52   base 17/1.6
+Colors: paper #F3F1EC · surface #FFFFFF · ink #15181B · muted #565B62 · line #D8D5CD · board #2E3A44 · signal #F7E000 · signal-ink #15181B
+Semantic (tools only): safe #126B4F · watch #8A5A00 · critical #B4233A · unknown #5B6573
+Contrast: ink/paper 15.8:1 · muted/paper 6.1:1 · ink/signal 13.3:1 · paper/board 10.3:1 · signal/board 8.7:1 · watch/surface 5.9:1 · critical/surface 6.5:1
+Spacing unit: 8px · section scale desktop 48/80/120 · mobile 32/48/72
+Grid: 12 col / 24px gutter @1440 (shell 1200) · 4 col / 16px gutter @390
+Radius: 2px · Elevation: hairline borders only
+Motion: "the board settles" — one 6px flap-down with fade, 200ms, cubic-bezier(.2,0,0,1), when a value or state changes; reduced-motion = static
+Content widths: prose 720 · data 1200 · tool input 640
+Dark scheme: paper→#232C34 · surface→#2E3A44 · ink→#EDEAE3 · muted→#A9B2BA · signal unchanged
+==========================================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ===== TOKENS — values from the Token Card only ===== */
+:root{
+  --font-display:"Schibsted Grotesk",Arial,sans-serif;
+  --font-text:"Schibsted Grotesk",Arial,sans-serif;
+  --font-mono:"DM Mono",ui-monospace,monospace;
+  --bg:#F3F1EC; --surface:#FFFFFF; --ink:#15181B; --muted:#565B62; --line:#D8D5CD;
+  --board:#2E3A44; --accent:#F7E000; --accent-ink:#15181B;
+  --field:color-mix(in srgb,#15181B 45%,#F3F1EC);
+  --safe:#126B4F; --watch:#8A5A00; --critical:#B4233A; --unknown:#5B6573;
+  --s0:13px; --s1:17px; --s2:21px; --s3:26px; --s4:33px; --s5:41px; --s6:52px; --s7:64px;
+  --unit:8px; --radius:2px; --gutter:24px; --prose:720px;
+}
+
+/* ===== VIEWER CHROME — do not edit ===== */
+html,body{margin:0;background:#161616;color:#e8e8e8;font:14px/1.45 system-ui,sans-serif}
+.viewer{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 14px;background:#0e0e0e;border-bottom:1px solid #2a2a2a}
+.viewer strong{font-weight:600;font-family:ui-monospace,monospace}
+.viewer-meta{color:#8a8a8a;margin-right:auto}
+.viewer-controls{display:flex;gap:6px;flex-wrap:wrap}
+.viewer-controls button{background:#242424;color:#e8e8e8;border:1px solid #3a3a3a;border-radius:4px;padding:6px 10px;font:600 12px/1 system-ui;cursor:pointer}
+.viewer-controls button.on{background:#e8e8e8;color:#111}
+.stage{padding:16px;overflow:auto}
+.frame-wrap{position:relative;overflow:hidden;margin:0 auto}
+.frame{position:relative;transform-origin:top left;background:var(--bg);color:var(--ink);font-family:var(--font-text);font-size:var(--s1);line-height:1.55;box-shadow:0 0 0 1px #333}
+.frame[data-viewport=desktop]{width:1440px}
+.frame[data-viewport=mobile]{width:390px}
+.frame *{box-sizing:border-box}
+.fold{position:absolute;left:0;right:0;height:0;border-top:2px dashed #ff3b3b;z-index:8;pointer-events:none}
+.fold::after{content:"FOLD";position:absolute;right:8px;top:-20px;font:700 11px/1 system-ui;letter-spacing:.08em;color:#fff;background:#ff3b3b;padding:4px 6px;border-radius:3px}
+
+/* sections and change status */
+.sec{position:relative}
+.sec[data-change=keep]{min-height:var(--h,320px);background:repeating-linear-gradient(45deg,#e6e3dd 0 12px,#efece6 12px 24px);border-top:1px dashed #b5b0a7;border-bottom:1px dashed #b5b0a7;display:flex;align-items:center;justify-content:center;color:#6b665f;font:600 14px/1 system-ui}
+.sec[data-change=keep]::before{content:"as-is · " attr(data-id)}
+.sec[data-change=remove]{display:none}
+body.delta .sec[data-change=remove]{display:block;opacity:.6}
+body.delta .sec[data-change=remove]::before{content:"";position:absolute;inset:0;z-index:7;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(178,58,44,.45) 14px 17px);pointer-events:none}
+body.delta .sec{outline:2px solid rgba(0,0,0,.28);outline-offset:-2px}
+body.delta .sec::after{content:attr(data-change) " · " attr(data-id);position:absolute;top:8px;left:8px;z-index:9;font:700 11px/1 system-ui;letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border-radius:3px;color:#fff;background:#666}
+body.delta .sec[data-change=add]::after{background:#1F7A4D}
+body.delta .sec[data-change=modify]::after{background:#B7791F}
+body.delta .sec[data-change=remove]::after{background:#B23A2C}
+
+/* callouts */
+.co{position:absolute;z-index:10;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:#111;color:#fff;font:700 12px/24px system-ui;text-align:center;box-shadow:0 0 0 2px #fff}
+.co::before{content:attr(data-n)}
+
+/* placeholders */
+.img{position:relative;background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid var(--line);aspect-ratio:var(--ar,16/9);display:flex;align-items:flex-end;padding:12px;color:var(--muted);font:600 12px/1.3 var(--font-mono)}
+.img::before{content:attr(data-slot)}
+.ad{background:#ececec;border:1px dashed #b9b9b9;color:#777;min-height:var(--h,250px);display:grid;place-items:center;font:600 12px/1 system-ui}
+.ad::before{content:attr(data-slot) " · reserved"}
+.ind{position:relative}
+.ind::after{content:"indicative";position:absolute;top:-10px;right:0;font:700 9px/1 system-ui;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:#8a8a8a;padding:3px 5px;border-radius:2px}
+body:not(.delta) .ind::after{display:none}
+
+/* register */
+.register{max-width:1100px;margin:24px auto 64px;padding:0 16px}
+.register h2{font:600 15px/1.2 system-ui;margin:24px 0 10px;color:#fff}
+.register table{width:100%;border-collapse:collapse;font-size:13px}
+.register th,.register td{text-align:left;padding:8px 10px;border-bottom:1px solid #2c2c2c;vertical-align:top}
+.register th{color:#9a9a9a;font-weight:600}
+.register .st{font:700 11px/1 system-ui;letter-spacing:.08em;text-transform:uppercase;padding:4px 6px;border-radius:3px;color:#fff;background:#666}
+.register .st.add{background:#1F7A4D}.register .st.modify{background:#B7791F}.register .st.remove{background:#B23A2C}
+.register ol{padding-left:20px}
+.register li{margin:6px 0}
+.register .check{font:600 12px/1.4 system-ui;color:#9a9a9a}.register .check.bad{color:#ff6b6b}
+
+/* ===== COMP STYLES — Osaka writes below this line, using tokens only ===== */
+.frame{font-family:var(--font-text);font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg)}
+.frame h1,.frame h2,.frame h3{font-family:var(--font-display);font-weight:700;margin:0;color:var(--ink)}
+.frame p{margin:0}
+.frame ul,.frame ol{margin:0;padding:0;list-style:none}
+.frame a{color:inherit}
+.w{width:1200px;margin:0 auto}
+.mp{padding-left:16px;padding-right:16px}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.t13{font-size:13px;line-height:1.45}
+.t15{font-size:15px;line-height:1.5}
+.h1{font-size:52px;line-height:1.05;letter-spacing:-.02em}
+.h1s{font-size:41px;line-height:1.08;letter-spacing:-.02em}
+.h1m{font-size:33px;line-height:1.08;letter-spacing:-.02em}
+.h2{font-size:33px;line-height:1.15;letter-spacing:-.01em}
+.h2m{font-size:26px;line-height:1.18;letter-spacing:-.01em}
+.h3{font-size:21px;line-height:1.3}
+.dek{font-size:21px;line-height:1.5}
+.dekm{font-size:17px;line-height:1.6}
+.cap{font:500 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+.prose{max-width:720px}
+.prose p+p{margin-top:18px}
+.prose h2{font-size:26px;line-height:1.2;margin:48px 0 16px}
+.prose code{font:400 15px var(--font-mono);background:color-mix(in srgb,var(--line) 55%,var(--bg));padding:1px 5px;border-radius:2px}
+.hair{border-top:1px solid var(--line)}
+
+/* header board strip */
+.hdr{background:var(--board);color:var(--bg)}
+.hdr .w{display:flex;align-items:center;height:64px;gap:44px}
+.flap{display:inline-flex;align-items:center;gap:10px;color:var(--bg);text-decoration:none}
+.flap i{position:relative;width:28px;height:28px;background:var(--accent);border-radius:2px;display:grid;place-items:center}
+.flap i::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--ink);opacity:.55}
+.flap i svg{position:relative;z-index:1;width:18px;height:18px}
+.flap b{font:500 15px/1 var(--font-mono);letter-spacing:.1em}
+.navl{display:flex;gap:28px;font-size:15px}
+.navl li{height:64px;display:flex;align-items:center;opacity:.88}
+.navl li.on{opacity:1;box-shadow:inset 0 -2px 0 var(--accent)}
+.navl li.dd::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);margin-left:9px}
+.hdr .btn{margin-left:auto;height:40px;padding:0 16px}
+.mhdr .bar{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px}
+.mmenu{height:44px;min-width:88px;padding:0 12px;border:1px solid color-mix(in srgb,var(--bg) 45%,var(--board));border-radius:2px;display:flex;align-items:center;justify-content:center;gap:10px;font:500 13px/1 var(--font-mono);letter-spacing:.08em}
+.mmenu i{width:16px;height:10px;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor;position:relative}
+.mmenu i::after{content:"";position:absolute;left:0;right:0;top:3.5px;border-top:1.5px solid currentColor}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border-radius:2px;font:700 15px/1 var(--font-text);text-decoration:none;white-space:nowrap;border:0}
+.btn-p{background:var(--accent);color:var(--accent-ink)}
+.btn-s{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn-t{font:700 15px/1 var(--font-text);color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.btn-t::after{content:" →";font-family:var(--font-mono);text-decoration:none;display:inline-block;margin-left:6px}
+.btn-w{width:100%}
+.acts{display:flex;align-items:center;gap:24px}
+
+/* stamps */
+.stamp{display:inline-flex;align-items:center;gap:7px;font:500 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:2px;white-space:nowrap;color:var(--ink);border:1px solid var(--ink);background:transparent}
+.st-live{border:1.5px solid var(--safe);color:var(--safe)}
+.st-live::before{content:"";width:7px;height:7px;background:currentColor}
+.st-cached{border:1px solid var(--ink)}
+.st-stale{border:3px double var(--watch);color:var(--watch);padding:3px 7px}
+.st-demo{border:1px dashed var(--ink);background:repeating-linear-gradient(45deg,transparent 0 4px,color-mix(in srgb,var(--ink) 9%,transparent) 4px 5px)}
+.st-unav{border:1px dotted var(--unknown);color:var(--unknown)}
+.st-heur{border:0;padding:5px 2px}
+.st-heur::before{content:"["}
+.st-heur::after{content:"]"}
+.st-tag{border:1px solid var(--line);color:var(--muted)}
+.st-rev{border:1px solid var(--ink)}
+.st-watch{border:1.5px solid var(--watch);color:var(--watch)}
+.st-crit{border:1.5px solid var(--critical);color:var(--critical)}
+.st-safe{border:1.5px solid var(--safe);color:var(--safe)}
+.verdict{display:inline-flex;align-items:center;font:500 15px/1 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 12px 7px 16px;border:1.5px solid var(--safe);color:var(--safe);border-radius:2px;position:relative}
+.verdict::before{content:"";position:absolute;left:-1.5px;top:50%;width:6px;height:10px;margin-top:-5px;background:var(--bg);border:1.5px solid currentColor;border-left:0;border-radius:0 6px 6px 0}
+
+/* board (slate) */
+.board{background:var(--board);color:var(--bg);border-radius:2px}
+.board .bh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+.board .bh .cap{color:color-mix(in srgb,var(--bg) 72%,var(--board))}
+.brow{display:grid;grid-template-columns:132px 1fr auto;align-items:center;gap:16px;min-height:56px;padding:0 20px;border-top:1px solid color-mix(in srgb,var(--bg) 16%,var(--board))}
+.brow .k{font-size:15px;color:color-mix(in srgb,var(--bg) 72%,var(--board))}
+.brow .v{font:400 21px/1.2 var(--font-mono)}
+.brow .v small{font-size:13px;color:color-mix(in srgb,var(--bg) 72%,var(--board));margin-left:8px}
+.board .stamp{color:var(--bg);border-color:var(--bg)}
+.board .stamp.inv{background:var(--bg);color:var(--board)}
+.board .st-demo{background:repeating-linear-gradient(45deg,transparent 0 4px,color-mix(in srgb,var(--bg) 14%,transparent) 4px 5px)}
+.bcap{padding:14px 20px;border-top:1px solid color-mix(in srgb,var(--bg) 16%,var(--board))}
+
+/* tool panel and fields */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:32px}
+.panel .intro{font-size:15px;color:var(--muted);margin-top:8px;line-height:1.5}
+.f{margin-top:22px}
+.f label{display:block;font-weight:700;font-size:15px;line-height:1.3}
+.f .hint{font-size:15px;color:var(--muted);line-height:1.45;margin-top:4px}
+.inp{height:48px;border:1px solid var(--field);border-radius:2px;background:var(--surface);margin-top:10px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font:400 17px/1 var(--font-mono);color:var(--ink)}
+.inp.ph{color:var(--muted)}
+.inp.focus{box-shadow:0 0 0 2px var(--ink),0 0 0 4px var(--accent);border-color:var(--ink)}
+.inp.err{border-color:var(--critical)}
+.eg{font:400 13px/1.2 var(--font-mono);color:var(--muted);margin-top:8px}
+.errt{font-size:13px;color:var(--critical);margin-top:8px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pbtns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+
+/* ticket callout */
+.ticket{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:40px 20px 18px}
+.ticket.on-bg{background:var(--bg)}
+.ticket .tab{position:absolute;top:-1px;left:-1px;background:var(--board);color:var(--bg);font:500 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:2px 0 2px 0}
+
+/* rows on paper */
+.lrows .lr{display:grid;grid-template-columns:220px 1fr auto;gap:16px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.lrows .lr:last-child{border-bottom:1px solid var(--line)}
+.lr .k{font-size:15px;color:var(--muted)}
+.lr .v{font:400 21px/1.2 var(--font-mono)}
+.lr .v small{font:400 13px var(--font-mono);color:var(--muted);margin-left:10px}
+
+/* legend */
+.legend{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.lg{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.lg p{font-size:15px;line-height:1.55}
+
+/* demo frame, rail */
+.demo{position:relative;padding-left:32px}
+.demo::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:repeating-linear-gradient(45deg,var(--ink) 0 2px,transparent 2px 6px)}
+.demo .dtag{position:absolute;right:0;top:0}
+.rail{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:24px}
+.stop .code{font:400 33px/1 var(--font-mono);letter-spacing:.02em}
+.stop .nm{font-size:15px;color:var(--muted);margin-top:8px}
+.stop .tm{font:400 21px/1 var(--font-mono);margin-top:12px}
+.stop .tz{font:400 13px/1.3 var(--font-mono);color:var(--muted);margin-top:6px}
+.seg{position:relative;height:0;border-top:2px solid var(--ink)}
+.seg.x{border-top:2px dashed var(--critical)}
+.seg .fl{position:absolute;left:50%;transform:translate(-50%,-34px);font:400 13px var(--font-mono);white-space:nowrap}
+.seg .stamp{position:absolute;left:50%;transform:translate(-50%,12px);background:var(--bg)}
+.dfoot{font:400 13px/1.4 var(--font-mono);color:var(--muted);margin-top:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:24px}
+
+/* band */
+.mbar{position:relative;height:12px;border:1px solid var(--ink);border-radius:2px;margin-top:10px}
+.mbar i{position:absolute;left:0;top:0;bottom:0;background:var(--watch)}
+.band{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:16px}
+.cell{height:44px;border:1px solid var(--line);border-radius:2px;display:flex;align-items:center;gap:8px;padding:0 12px;font:500 13px/1 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--surface)}
+.cell.on{background:var(--watch);border-color:var(--watch);color:var(--surface)}
+.cell.on.crit{background:var(--critical);border-color:var(--critical)}
+.cell b{font-weight:500}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font:500 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:12px 12px 12px 0;border-bottom:1px solid var(--ink)}
+.tbl td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl td.n{font:400 17px var(--font-mono);text-align:right;padding-right:32px;white-space:nowrap}
+.tbl th.n{text-align:right;padding-right:32px}
+.tbl td.na{font:400 15px var(--font-text);color:var(--muted);text-align:right;padding-right:32px}
+
+/* lists */
+.bl li{position:relative;padding-left:22px;font-size:15px;line-height:1.55;margin-top:10px}
+.bl li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:1.5px;background:var(--ink)}
+.ul li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-size:15px;line-height:1.55;margin-top:12px}
+
+/* footer */
+.ftr{background:var(--board);color:var(--bg);padding:64px 0 36px}
+.ftr .g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:24px}
+.ftr .cap{color:color-mix(in srgb,var(--bg) 72%,var(--board));margin-bottom:18px}
+.ftr li{font-size:15px;margin-top:12px}
+.ftr .legal{display:flex;justify-content:space-between;align-items:center;margin-top:56px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--bg) 16%,var(--board));font-size:13px;color:color-mix(in srgb,var(--bg) 72%,var(--board))}
+.theme{display:inline-flex;gap:0;border:1px solid color-mix(in srgb,var(--bg) 35%,var(--board));border-radius:2px}
+.theme span{font:500 13px/1 var(--font-mono);letter-spacing:.06em;padding:8px 10px}
+.theme span.on{background:var(--bg);color:var(--board)}
+
+/* method chip, toc, rows */
+.mchip{display:inline-flex;align-items:center;font:500 13px/1 var(--font-mono);letter-spacing:.08em;padding:8px 10px;border:1px solid var(--ink);border-radius:2px}
+.toc{position:sticky;top:96px}
+.toc li{font-size:15px;line-height:1.4;padding:10px 0 10px 14px;border-left:1px solid var(--line)}
+.toc li.on{border-left:2px solid var(--ink);font-weight:700;padding-left:13px}
+.grow{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:start;padding:28px 0;border-top:1px solid var(--line)}
+.grow:last-child{border-bottom:1px solid var(--line)}
+.grow h3{font-size:21px;line-height:1.3}
+.grow p{font-size:15px;color:var(--muted);margin-top:8px;max-width:620px;line-height:1.55}
+.grow.feat h3{font-size:33px;line-height:1.15;letter-spacing:-.01em}
+.grow.feat p{font-size:17px;max-width:680px}
+.num{font:400 13px/1 var(--font-mono);color:var(--muted);margin-right:14px}
+
+/* OG */
+.og{width:1200px;height:630px;background:var(--board);color:var(--bg);position:relative;padding:80px;box-sizing:border-box;display:flex;flex-direction:column}
+.og .t{font-family:var(--font-display);font-weight:700;font-size:64px;line-height:1.05;letter-spacing:-.02em;margin-top:56px;max-width:900px}
+.og .row{margin-top:auto;display:flex;align-items:center;gap:20px;border-top:1px solid color-mix(in srgb,var(--bg) 22%,var(--board));padding-top:24px;font:400 21px/1 var(--font-mono)}
+.og .row .muted2{color:color-mix(in srgb,var(--bg) 72%,var(--board))}
+
+/* states */
+.states{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.slabel{font:500 13px/1 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;color:var(--muted)}
+.load{height:2px;background:var(--accent);margin-top:12px;width:42%}
+</style>
+</head>
+<body class="fit">
+
+<header class="viewer">
+  <strong id="viewer-title">comp-DOMAIN-ARCH</strong>
+  <span class="viewer-meta" id="viewer-meta">v1.0 · DATE · Osaka</span>
+  <div class="viewer-controls">
+    <button data-view="desktop" class="on">Desktop 1440</button>
+    <button data-view="mobile">Mobile 390</button>
+    <button data-toggle="delta">Delta</button>
+    <button data-toggle="fit" class="on">Fit</button>
+  </div>
+</header>
+
+
+<main class="stage">
+<div class="frame-wrap" data-viewport="desktop"><div class="frame" data-viewport="desktop" data-width="1440"><div class="fold" style="top:900px"></div><section class="sec" data-id="CHROME-01" data-change="modify"><b class="co" data-n="1"></b><div class="hdr"><div class="w"><span class="flap"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5l4.5 4.5L20 6.5" fill="none" stroke="#15181B" stroke-width="2.6" stroke-linecap="square"/></svg></i><b>DELAYPILOT</b></span><ul class="navl"><li class="dd">Product</li><li class="dd">Passenger rights</li><li class=" on">Guides</li><li class="">Methodology</li><li class="">About</li></ul><span class="btn btn-p">Track a flight</span></div></div></section>
+<section class="sec" data-id="HUB-01" data-change="modify"><b class="co" data-n="2"></b>
+ <div class="w" style="padding:64px 0 40px;display:grid;grid-template-columns:792px 1fr;gap:24px;align-items:end">
+  <div><h1 class="h1s">Guides</h1><p class="dek" style="max-width:720px;margin-top:16px">Written for the moment you need them: short, specific, sourced, and dated. Each guide says when it was last reviewed and links to the official text it is built on.</p></div>
+  <div style="text-align:right"><span class="stamp">5 guides</span></div>
+ </div>
+ <div class="w" style="padding-bottom:8px"><div class="cap">Guides</div><p class="t15 muted" style="margin-top:8px;max-width:720px">Written for the moment you need them: short, specific, sourced, and dated. Each guide says when it was last reviewed and links to the official text it is built on.</p></div>
+</section>
+<section class="sec" data-id="HUB-02" data-change="modify"><b class="co" data-n="3"></b>
+ <div class="w" style="padding:24px 0 120px"><div class="grow feat"><div><span class="num">01</span><h3 style="display:inline">Data freshness, provider limits, and the six labels we use</h3><p>Every figure here carries a label saying where it came from and how old it is. What each label means, why data goes stale, and what the limits are.</p></div><span class="stamp st-rev">Last reviewed 2026-09-12</span></div><div class="grow"><div><span class="num">02</span><h3 style="display:inline">How DelayPilot estimates connection risk</h3><p>The method in full: available time, required time, slack, the provenance of each component, and when a probability may be computed at all.</p></div><span class="stamp st-rev">Last reviewed 2026-09-12</span></div><div class="grow"><div><span class="num">03</span><h3 style="display:inline">How DelayPilot estimates disruption risk</h3><p>Today the answer is a labelled heuristic band, not a percentage. What goes into it, why no number is shown, and the gate a model must pass first.</p></div><span class="stamp st-rev">Last reviewed 2026-09-12</span></div><div class="grow"><div><span class="num">04</span><h3 style="display:inline">Minimum connection time is a threshold, not a forecast</h3><p>A connection minimum is what makes an itinerary sellable. A realistic connection is built from deplaning, walking, queues, bags and a gate-close time.</p></div><span class="stamp st-rev">Last reviewed 2026-09-12</span></div><div class="grow"><div><span class="num">05</span><h3 style="display:inline">What to save during a disruption, and in what order</h3><p>An assessment is only as good as the facts behind it. The short list worth capturing during a disruption, in the order things become unrecoverable.</p></div><span class="stamp st-rev">Last reviewed 2026-09-12</span></div></div>
+</section>
+<section class="sec" data-id="CHROME-02" data-change="keep" style="--h:300px"></section>
+</div></div>
+<div class="frame-wrap" data-viewport="mobile" hidden><div class="frame" data-viewport="mobile" data-width="390"><div class="fold" style="top:844px"></div><section class="sec" data-id="CHROME-01" data-change="modify"><b class="co" data-n="1"></b><div class="hdr mhdr"><div class="bar"><span class="flap"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5l4.5 4.5L20 6.5" fill="none" stroke="#15181B" stroke-width="2.6" stroke-linecap="square"/></svg></i><b>DELAYPILOT</b></span><span class="mmenu"><i></i>MENU</span></div></div></section>
+<section class="sec" data-id="HUB-01" data-change="modify"><b class="co" data-n="2"></b>
+ <div class="mp" style="padding-top:32px"><h1 class="h1m">Guides</h1><p class="dekm" style="margin-top:12px">Written for the moment you need them: short, specific, sourced, and dated. Each guide says when it was last reviewed and links to the official text it is built on.</p><span class="stamp" style="margin-top:16px">5 guides</span>
+ <div class="cap" style="margin-top:36px">Guides</div><p class="t15 muted" style="margin-top:8px">Written for the moment you need them: short, specific, sourced, and dated. Each guide says when it was last reviewed and links to the official text it is built on.</p></div>
+</section>
+<section class="sec" data-id="HUB-02" data-change="modify"><b class="co" data-n="3"></b>
+ <div class="mp" style="padding:16px 16px 72px"><div style="padding:20px 0;border-top:1px solid var(--line)"><span class="num">01</span><h3 class="h3" style="font-size:26px;line-height:1.18;margin-top:8px">Data freshness, provider limits, and the six labels we use</h3><p class="t15 muted" style="margin-top:8px">Every figure here carries a label saying where it came from and how old it is. What each label means, why data goes stale, and what the limits are.</p><span class="stamp st-rev" style="margin-top:12px">Last reviewed 2026-09-12</span></div><div style="padding:20px 0;border-top:1px solid var(--line)"><span class="num">02</span><h3 class="h3" style="font-size:21px;margin-top:8px">How DelayPilot estimates connection risk</h3><p class="t15 muted" style="margin-top:8px">The method in full: available time, required time, slack, the provenance of each component, and when a probability may be computed at all.</p><span class="stamp st-rev" style="margin-top:12px">Last reviewed 2026-09-12</span></div><div style="padding:20px 0;border-top:1px solid var(--line)"><span class="num">03</span><h3 class="h3" style="font-size:21px;margin-top:8px">How DelayPilot estimates disruption risk</h3><p class="t15 muted" style="margin-top:8px">Today the answer is a labelled heuristic band, not a percentage. What goes into it, why no number is shown, and the gate a model must pass first.</p><span class="stamp st-rev" style="margin-top:12px">Last reviewed 2026-09-12</span></div><div style="padding:20px 0;border-top:1px solid var(--line)"><span class="num">04</span><h3 class="h3" style="font-size:21px;margin-top:8px">Minimum connection time is a threshold, not a forecast</h3><p class="t15 muted" style="margin-top:8px">A connection minimum is what makes an itinerary sellable. A realistic connection is built from deplaning, walking, queues, bags and a gate-close time.</p><span class="stamp st-rev" style="margin-top:12px">Last reviewed 2026-09-12</span></div><div style="padding:20px 0;border-top:1px solid var(--line)"><span class="num">05</span><h3 class="h3" style="font-size:21px;margin-top:8px">What to save during a disruption, and in what order</h3><p class="t15 muted" style="margin-top:8px">An assessment is only as good as the facts behind it. The short list worth capturing during a disruption, in the order things become unrecoverable.</p><span class="stamp st-rev" style="margin-top:12px">Last reviewed 2026-09-12</span></div></div>
+</section>
+<section class="sec" data-id="CHROME-02" data-change="keep" style="--h:240px"></section>
+</div></div>
+</main>
+
+<section class="register">
+  <h2 id="register-title">Change register</h2>
+  <table id="register-table">
+    <thead><tr><th>ID</th><th>Section</th><th>Status</th><th>Note</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <h2>Callouts</h2>
+  <ol id="callout-list"></ol>
+  <h2>Assets and slots</h2>
+  <table id="asset-table">
+    <thead><tr><th>ID</th><th>Slot</th><th>Ratio</th><th>Pixels</th><th>Subject</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p id="manifest-check" class="check"></p>
+</section>
+
+
+<script type="application/json" id="osaka-manifest">
+{
+  "schema": "osaka-comp/1.1",
+  "comp": "comp-delaypilot.app-hub",
+  "domain": "delaypilot.app",
+  "archetype": "HUB",
+  "viewports": [
+    "desktop",
+    "mobile"
+  ],
+  "version": "1.0",
+  "date": "2026-12-06",
+  "blueprint_version": "1.0",
+  "osaka_version": "1.2",
+  "verdict": "restyle",
+  "token_card_ref": "BLUEPRINT.md#5.1",
+  "sections": [
+    {
+      "id": "CHROME-01",
+      "name": "Header",
+      "status": "modify",
+      "note": "Same as the HOME comp; Guides marked active"
+    },
+    {
+      "id": "HUB-01",
+      "name": "Header",
+      "status": "modify",
+      "note": "H1 and dek unchanged; count stamp; the repeated H2 and dek kept as a mono list label until Kevyn decides"
+    },
+    {
+      "id": "HUB-02",
+      "name": "Guide list",
+      "status": "modify",
+      "note": "Board rows, not a two-column card grid; first row featured at 33px; REVIEWED stamp right; whole row is the tap target"
+    },
+    {
+      "id": "CHROME-02",
+      "name": "Footer",
+      "status": "keep",
+      "note": "As drawn in the HOME comp"
+    }
+  ],
+  "callouts": [
+    {
+      "n": 1,
+      "id": "CHROME-01",
+      "note": "Same strip; Guides active."
+    },
+    {
+      "n": 2,
+      "id": "HUB-01",
+      "note": "The repeat of title and dek is held on purpose: removing it lowers the word count, so it waits on Kevyn. Styled as a list label it reads as structure, not an echo."
+    },
+    {
+      "n": 3,
+      "id": "HUB-02",
+      "note": "Guides read like a departures list: number, title, one line, and when it was last checked."
+    }
+  ],
+  "assets": [],
+  "ad_slots": []
+}
+</script>
+
+<script>
+(function(){
+  var body=document.body, stage=document.querySelector('.stage');
+  var wraps=Array.prototype.slice.call(document.querySelectorAll('.frame-wrap'));
+  function fit(){
+    var on=body.classList.contains('fit');
+    wraps.forEach(function(w){
+      var f=w.querySelector('.frame'), base=parseInt(f.getAttribute('data-width'),10);
+      var avail=stage.clientWidth-32;
+      var s=on?Math.min(1,avail/base):1;
+      f.style.transform='scale('+s+')';
+      w.style.width=(base*s)+'px';
+      w.style.height=(f.offsetHeight*s)+'px';
+    });
+  }
+  function show(view){
+    wraps.forEach(function(w){ w.hidden=(w.getAttribute('data-viewport')!==view); });
+    document.querySelectorAll('[data-view]').forEach(function(b){ b.classList.toggle('on',b.getAttribute('data-view')===view); });
+    fit();
+  }
+  document.querySelectorAll('[data-view]').forEach(function(b){ b.addEventListener('click',function(){ show(b.getAttribute('data-view')); }); });
+  document.querySelectorAll('[data-toggle]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var k=b.getAttribute('data-toggle');
+      body.classList.toggle(k); b.classList.toggle('on',body.classList.contains(k)); fit();
+    });
+  });
+  window.addEventListener('resize',fit);
+  if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(fit); }
+
+  /* manifest → register, callouts, assets, and an ID check */
+  var m=null;
+  try{ m=JSON.parse(document.getElementById('osaka-manifest').textContent); }catch(e){}
+  var check=document.getElementById('manifest-check');
+  if(!m){ check.textContent='Manifest missing or invalid JSON.'; check.className='check bad'; }
+  else{
+    document.getElementById('viewer-title').textContent=m.comp||'comp';
+    document.getElementById('viewer-meta').textContent='v'+(m.version||'')+' · '+(m.date||'')+' · Osaka';
+    document.getElementById('register-title').textContent='Change register — '+(m.domain||'')+' · '+(m.archetype||'')+' · v'+(m.version||'');
+    var tb=document.querySelector('#register-table tbody'); tb.innerHTML='';
+    (m.sections||[]).forEach(function(r){
+      var tr=document.createElement('tr');
+      tr.innerHTML='<td>'+r.id+'</td><td>'+(r.name||'')+'</td><td><span class="st '+r.status+'">'+r.status+'</span></td><td>'+(r.note||'')+(r.copy_indicative?' <em>Copy indicative — Kevyn writes final.</em>':'')+'</td>';
+      tb.appendChild(tr);
+    });
+    var ol=document.getElementById('callout-list'); ol.innerHTML='';
+    (m.callouts||[]).forEach(function(c){ var li=document.createElement('li'); li.textContent=c.id+' — '+c.note; li.value=c.n; ol.appendChild(li); });
+    var at=document.querySelector('#asset-table tbody'); at.innerHTML='';
+    (m.assets||[]).forEach(function(a){ var tr=document.createElement('tr'); tr.innerHTML='<td>'+a.id+'</td><td>'+(a.slot||'')+'</td><td>'+(a.ratio||'')+'</td><td>'+(a.px||'')+'</td><td>'+(a.subject||'')+'</td>'; at.appendChild(tr); });
+    var reg={}; (m.sections||[]).forEach(function(r){ reg[r.id]=r.status; });
+    var missing=[], mismatch=[];
+    document.querySelectorAll('.frame .sec[data-id]').forEach(function(el){
+      var id=el.getAttribute('data-id'), st=el.getAttribute('data-change');
+      if(!(id in reg)) missing.push(id); else if(reg[id]!==st && mismatch.indexOf(id)<0) mismatch.push(id);
+    });
+    if(missing.length||mismatch.length){
+      check.className='check bad';
+      check.textContent=(missing.length?'Unregistered sections: '+missing.join(', ')+'. ':'')+(mismatch.length?'Status mismatch (frame vs manifest): '+mismatch.join(', ')+'.':'');
+    } else { check.className='check'; check.textContent='Manifest check: all sections registered; statuses match.'; }
+  }
+  show('desktop');
+})();
+</script>
+</body>
+</html>
