@@ -146,6 +146,13 @@
       ],
       "note": "Six entries, not five: the promotion list named five from the guides tree, and reconciliation with claim-map surfaced passenger-rights/overview as a sixth publishable entry — included on the same instruction. All six cite no external sources (verified in claim-map), so no claim rests on the registry. claim-map statuses mirrored.",
       "effect": "The six entries leave noindex and enter the sitemap on the next build per the register’s sitemapRule."
+    },
+    {
+      "date": "2026-12-13",
+      "raisedBy": "owner (explicit release instruction)",
+      "gate": "EDITORIAL_POLICY §§2.2–2.4",
+      "entries": ["guides/controllable-vs-uncontrollable-us-disruption"],
+      "note": "The regulatory review verified the DOT dashboard and refund guidance, the Section 511(b) final rule and effective-date notice, and the renumbering notice. The owner authorized publication for this named topic after verification. This entry contains no eligibility rule slots."
     }
   ],
   "entries": [
@@ -188,23 +195,24 @@
       "path": "apps/web/src/content/guides/controllable-vs-uncontrollable-us-disruption.md",
       "route": "/guides/controllable-vs-uncontrollable-us-disruption/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["dot-dashboard", "dot-refunds"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-13",
+      "nextReviewDue": "2027-01-12",
+      "sources": [
+        "dot-dashboard",
+        "dot-refunds",
+        "dot-511b-final-rule",
+        "dot-511b-effective-date",
+        "dot-renumbered-flight-enforcement"
+      ],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.1", "AGENTS.md §1.3"],
-      "ruleSetRefs": [
-        {
-          "jurisdiction": "us",
-          "version": "none-in-force"
-        }
-      ],
-      "ruleSlots": ["{{rule:us:dashboard.commitmentCategories}}"],
-      "claimCount": 5,
+      "ruleSetRefs": [],
+      "ruleSlots": [],
+      "claimCount": 6,
       "unsourcedClaimCount": 0
     },
     {

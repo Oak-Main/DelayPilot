@@ -2078,6 +2078,7 @@ html:has(.dpx-drawer[open]) {
 }
 
 .dpx-article__sources {
+  overflow-wrap: anywhere;
   padding-block: var(--space-32);
   border-block-start: var(--border-width-hairline) solid var(--border-hairline);
 }

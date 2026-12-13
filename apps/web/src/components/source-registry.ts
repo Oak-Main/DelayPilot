@@ -6,14 +6,8 @@
  * those ids, and an article's source block has to render an AUTHORITY, the canonical address, and
  * the date the source was last verified — not an opaque slug.
  *
- * `lastVerifiedAt` IS RENDERED EVEN WHEN IT IS NULL, as "not yet verified". Every record in this
- * build carries `status: "unreachable"` and a null verification date, because no source could be
- * opened from this session (`EGRESS_BLOCKED`). Hiding that would present an unverified citation as
- * a verified one, which is the overclaim rule applied to sourcing (`AGENTS.md §1.1`, `§1.3`).
- *
- * A URL BECOMES A LINK ONLY WHEN THE REGISTRY RECORDS THE SOURCE AS REACHABLE. Until then the
- * address is rendered as text: a link the steward could not open is a citation nobody verified, and
- * a reader who follows it and lands on a 404 has been told something false about our process.
+ * The verification date is always shown. Links are available only for active sources with a
+ * recorded verification date.
  *
  * A CONTEXT SOURCE IS NEVER A LINK, AND CANNOT BECOME ONE. `resolveContextSources` returns a type
  * with no `href` at all, so a template that tries to link one fails `astro check` rather than
@@ -87,7 +81,7 @@ export function resolveSource(id: string): ResolvedSource {
     }
   }
 
-  const reachable = record.status === 'reachable'
+  const reachable = record.status === 'active' && record.lastVerifiedAt !== null
 
   return {
     id,

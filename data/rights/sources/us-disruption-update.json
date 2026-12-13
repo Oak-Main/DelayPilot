@@ -1,0 +1,22 @@
+{
+  "version": "2026-12-13.1",
+  "reporting": {
+    "effectiveFrom": "2027-02-01",
+    "appliesToFlightsFrom": "2027-01-01",
+    "causes": [
+      "Aircraft cleaning required after a passenger dies.",
+      "Aircraft damage from extreme weather, foreign object debris, or sabotage.",
+      "Baggage or cargo loading delays caused by an outage of a baggage system outside the control of the airline and its contractor.",
+      "Cyberattacks when the airline complies with the applicable cybersecurity regulations.",
+      "An unexpected government shutdown or system failure that directly affects the airline’s ability to operate flights safely.",
+      "Brakes overheating after a safety incident that requires emergency procedures.",
+      "Unscheduled maintenance outside the planned program that cannot be deferred or must be completed before flight, including work required by an airworthiness directive.",
+      "A medical emergency requiring care through no fault of the airline.",
+      "Removal of an unruly passenger.",
+      "An airport closure because of volcanic ash, wind, or wind shear."
+    ]
+  },
+  "renumbering": {
+    "expiresOn": "2027-07-07"
+  }
+}
