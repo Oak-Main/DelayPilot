@@ -1,21 +1,21 @@
 ---
-title: 'Controllable or uncontrollable: the US label that decides your hotel'
-description: 'What the controllable and uncontrollable labels mean in the US, who applies them, and why weather outside the window does not settle the question.'
+title: 'What a US airline may offer after a delay or cancellation'
+description: 'Check what your airline has promised, how a trip change can affect a refund, and what the DOT reporting change means for delays and cancellations.'
 pageType: guide
-status: source_review
-intent: 'Explain the US controllable-versus-uncontrollable distinction as an airline-applied label attached to voluntary commitments, not as a statutory compensation trigger.'
-answerFirst: 'Controllable and uncontrollable are the labels that decide whether a US airline provides a meal, a hotel, and ground transport when you are stuck. They sit on the voluntary commitments layer, not on the federal refund rule, and the airline applies the label in the first instance. Weather visible from the terminal window is context, not a classification.'
+status: published
+intent: 'Help US airline passengers check care commitments and refund options after delays, cancellations, and flight-number changes.'
+answerFirst: 'If you still need to travel, check what the airline can arrange and what it promises for a controllable disruption. If you may abandon the trip, compare the original itinerary with what the airline is offering before you accept a new flight or a credit. The US Department of Transportation uses separate rules for reporting disruption causes and for fare refunds.'
 sources:
   - dot-dashboard
   - dot-refunds
-ruleSetRefs:
-  - jurisdiction: us
-    version: none-in-force
+  - dot-511b-final-rule
+  - dot-511b-effective-date
+  - dot-renumbered-flight-enforcement
 internalRefs:
   - 'DIRECTIVE.md §15.1'
   - 'AGENTS.md §1.3'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-12-11'
+reviewedAt: '2026-12-13'
+nextReviewDue: '2027-01-12'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -23,52 +23,40 @@ topics:
   - cause
 ---
 
-Almost every argument at a US gate is really an argument about one word. If the disruption is controllable, the airline's own published commitments generally put a meal, a hotel, and a ride to it on the table. If it is uncontrollable, most of that falls away and you are left with rebooking and, where the federal rule applies, your fare. The word is doing more work than any figure, and it is applied by the party with an interest in the answer.
+Start with the decision you need to make. If you're waiting to continue your trip, ask the airline which flight it can put you on and what help it can arrange while you wait. If the disruption makes the trip no longer worthwhile, keep the original booking and read the replacement offer before choosing it. The documents you need are often the same, but the questions you ask the airline are different.
 
-## Where the label lives
+## Check what the airline has committed to provide
 
-The distinction is not part of the federal refund rule. It belongs to the layer of voluntary commitments that airlines publish and the government collects on a dashboard. That matters in two directions. It means the commitments are real and specific enough to hold an airline to in a conversation, and it means they can change without any change in the law. The categories the dashboard tracks, and what each airline has committed to, render from the rule set beside the date we last verified the source: {{rule:us:dashboard.commitmentCategories}}.
+The U.S. Department of Transportation's Airline Cancellation and Delay Dashboard lists commitments from major U.S. airlines for disruptions within their control. It has separate tables for cancellations and significant delays. Find the airline involved and check the table for what happened to your flight. Look for the specific help you need, such as rebooking, a meal, a hotel for an overnight wait, or transportation between the airport and the hotel.
 
-Because it is the commitments layer, this label does not produce a cash payment for delay. It decides care. People often go looking for the wrong outcome here and conclude the system failed them, when what the airline's own commitment described was a hotel and a sandwich, and nobody offered it.
+A check mark shows that the airline has made that commitment under the conditions listed. Read the wording of the row before relying on it. A hotel commitment, for example, may be tied to an overnight disruption. The airline may also offer help at its discretion. If you cannot find your airline on the dashboard, look for its published customer service plan or ask for the relevant policy in writing.
 
-## What tends to fall on each side
+Ask how to obtain the help before paying for it. For example, if the airline offers a hotel, find out whether it issues a voucher, reserves a room directly, or directs you to a desk. If you need to arrange your own lodging or transport, ask the airline to explain any reimbursement conditions and keep itemized receipts along with its response. A receipt helps document what you paid.
 
-Broadly, controllable covers things arising from the airline's own operation and its own decisions: maintenance, crew scheduling, its own IT, fuelling, cleaning, aircraft swaps. Uncontrollable covers things the airline treats as external: weather, air traffic control instructions, security events, and similar. The authoritative list is the airline's own published commitment, and airlines do not all draw the line identically.
+## Get the airline's stated reason
 
-That last point is the reason to read the dashboard entry for the specific airline rather than trusting a general article, including this one.
+Ask the airline what reason it recorded for your specific flight and whether it considers the disruption controllable under its customer service commitment. Save an email, app notice, or chat reply with the flight and date visible. If you receive several explanations, keep them in the order they arrived. You can then ask which explanation the airline is relying on for the assistance decision.
 
-## Weather does not settle it
+Information from a flight tracker or the weather outside the terminal can help you ask a clearer question. An inbound aircraft may have been delayed at another airport. A display may only say that a departure is delayed. If the airline gives a reason you cannot reconcile with its earlier message, quote both messages and ask for clarification. A reporting category describes how a cause is recorded. Ask the airline to identify the facts it used for your flight.
 
-This is the part where a confident-sounding article can cost you real money. A storm over the airport is context. It is not a classification, and it is not proof about your specific flight.
+## Decide whether you still want to travel
 
-The same weather day produces controllable and uncontrollable disruptions side by side. An aircraft that could not reach the airport because of the storm is a different story from an aircraft that was already on the ground and had no crew within legal hours to fly it, even though both cancellations happened in a thunderstorm. Airlines know this distinction well. Passengers rarely do, which is why the first answer at the desk is so often "weather".
+For a covered U.S. itinerary, federal refund rules can apply when the airline cancels the flight or makes a qualifying significant change or delay and you choose to forgo the trip and decline alternatives such as replacement travel or a voucher. The stated reason for a cancellation does not decide federal refund eligibility. The DOT refund guidance describes the conditions to check, including how the offered alternatives and your response affect the outcome.
 
-DelayPilot records what the airline stated as an airline-stated cause and what a data provider reported as a provider-stated cause, keeps observed weather as separate context, and never converts any of them into a determination. If you see weather on our screen next to your flight, that is us showing you the conditions, not us agreeing with the airline.
+Compare the original itinerary with the one offered. Look at both departure and arrival times, airports, the number of connections, and the cabin. Save the original confirmation and the later itinerary because the airline app may show only the latest version. If the flight number also changed, record the old and new numbers and check the details of the replacement before you respond.
 
-## What you still need to know
+If a credit is offered, read its terms and check whether accepting it records your choice of remedy. If you purchased through a ticket agent, check your payment record and consult the DOT refund guidance to identify whom to contact. Keep the fare issue separate from any request for meals, lodging, or other expenses so you can track how each request was handled.
 
-To make progress you need three things. The reason the airline recorded, in writing rather than spoken at a desk. The airline's own published commitment for that category, which you can read for yourself. And a record of what actually happened to you — how long you waited, whether you were offered anything, and what you had to buy.
+## Keep a record you can use later
 
-If the airline's stated reason and the observable facts do not match — a cancellation attributed to weather on a clear evening when the inbound aircraft was late from another city — that mismatch is worth writing down. It is not proof of anything by itself, and it is exactly the kind of detail that a regulator's complaint process can act on.
+A useful record is short enough to send through the airline's customer service form. Make one timeline from the original booking to the final offer. For each entry, include the date or time, what the airline said, and whether you accepted, declined, or were still deciding. Save the original confirmations and supporting screenshots together so you can attach the ones that matter.
 
-## What to do now, in order
+Use the record to ask a specific question. If you continued the trip but needed overnight help, identify the commitment you checked and describe what you were offered. If you chose to abandon the trip, describe the cancellation or itinerary change and include your response to the offer of replacement travel or credit. Ask the airline or ticket agent to confirm the next step and retain its answer.
 
-1. **Ask, at the desk, which category the airline has applied.** Ask it as a question about the airline's own commitment, not as an accusation.
-2. **Get the reason in writing.** A chat transcript, an email, or the reason field in the app. Spoken answers at a desk evaporate.
-3. **Ask for what the commitment covers by name.** "Your published commitment covers a hotel for a controllable overnight — can you arrange it, or should I book and send you the receipt?" is a better sentence than "what are you going to do for me?".
-4. **Buy what is reasonable and keep receipts** if the airline will not arrange it. Reasonable is the operative word, and a modest receipted expense is the kind of ask a commitment is written to cover.
-5. **Note the inbound aircraft's story if you can see it.** The flight that was supposed to become your flight is often the whole explanation.
-6. **Escalate in writing** if the airline's own published commitment and its behaviour do not match. That gap, documented, is what a complaint is made of, and the regulator's complaint route is free.
+## Bring the right question to the airline
 
-## How this interacts with the refund layer
+If you want to keep traveling, ask: "Which flight can you put me on, and what assistance can you arrange while I wait?" If support is refused, ask which policy the airline is applying and which reason it recorded for the disruption. This helps you identify what to compare against the published commitment when you have more time.
 
-Keep the two separate in your own head and in your correspondence. Care is a commitments question. Getting your fare back is a federal-rule question, explained in [US refund rules](/guides/us-automatic-refund-rules/), and it turns on the event and on whether you accepted the alternative — not on the controllable label at all. A single email that mixes them invites a single answer that addresses neither.
-
-## Sources
-
-- `dot-dashboard` — the government's collection of airline customer-service commitments, and the authority for what each airline has committed to.
-- `dot-refunds` — the separate federal refund layer, cited here only to keep the two apart.
-
-Each claim is mapped to one of those entries in `apps/web/src/content/claim-map.json`. Neither has been opened and verified in the build environment that produced this page, so it is held at source review and is not published.
+If you are considering a refund, ask the seller what itinerary it says you were offered, what its records show you accepted, and how it handled your response. If the notice was mainly about a different flight number, ask whether you were rebooked and confirm whether any other part of the itinerary changed. Keeping the original and the replacement side by side makes the follow-up more specific.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

@@ -1,0 +1,44 @@
+---
+import usDisruptionUpdate from '../../../../data/rights/sources/us-disruption-update.json'
+
+const { reporting, renumbering } = usDisruptionUpdate
+const date = new Intl.DateTimeFormat('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+})
+const calendarDate = (value: string): string => date.format(new Date(`${value}T00:00:00Z`))
+---
+
+<section aria-labelledby="dot-reporting-change">
+  <h2 id="dot-reporting-change">Ten causes move out of the Air Carrier reporting category</h2>
+  <p>
+    The U.S. Department of Transportation’s revised reporting rule takes effect{' '}
+    <time datetime={reporting.effectiveFrom}>{calendarDate(reporting.effectiveFrom)}</time>.
+    Airlines that report to the Bureau of Transportation Statistics will use the new category for
+    qualifying delays and cancellations on flights from{' '}
+    <time datetime={reporting.appliesToFlightsFrom}
+      >{calendarDate(reporting.appliesToFlightsFrom)}</time
+    >.
+  </p>
+  <ol>
+    {reporting.causes.map((cause) => <li>{cause}</li>)}
+  </ol>
+  <p>
+    The new category changes how reporting airlines record these events. Federal refund eligibility
+    still depends on the cancellation or qualifying itinerary change or delay and the options the
+    traveler accepts. Ask your airline which customer-service commitment applies to your flight.
+  </p>
+</section>
+
+<section aria-labelledby="dot-renumbered-flights">
+  <h2 id="dot-renumbered-flights">If the airline changes only your flight number</h2>
+  <p>
+    DOT’s enforcement pause for related refund and notification requirements is scheduled to expire
+    on <time datetime={renumbering.expiresOn}>{calendarDate(renumbering.expiresOn)}</time>. It
+    applies when the airline successfully rebooks you on the renumbered flight and it operates
+    without a significant change or delay. Standard refund rules remain enforceable when the number
+    change comes with a qualifying significant change or delay.
+  </p>
+</section>

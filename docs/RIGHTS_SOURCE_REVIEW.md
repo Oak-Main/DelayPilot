@@ -456,3 +456,7 @@ clients with 403 and accept browser-UAs; their outcomes are recorded per attempt
 `guides/eu-rights-under-the-current-rule`, `guides/missed-connection-on-one-ticket`,
 `guides/voluntary-commitments-vs-legal-rights`. Six entries already at `publishable` (served,
 noindex, awaiting the owner's I-6 promotion) remain exactly as they were.
+
+## December 13, 2026 – US flight disruption guide
+
+Reviewed the DOT cancellation and delay dashboard and its refund guidance, Federal Register documents 2026-18040, 2026-21058, and 2026-13675. Section 511(b) covers reporting for flights from January 1, 2027, with a February 1, 2027 effective date. The separate renumbering enforcement notice expires July 7, 2027 and requires successful rebooking without a significant change or delay. These source checks support the guide’s reporting and enforcement update. Next review January 12, 2027.
