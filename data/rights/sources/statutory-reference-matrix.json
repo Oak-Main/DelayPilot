@@ -1,0 +1,42 @@
+{
+  "version": "2026-12-14.1",
+  "reviewedAt": "2026-12-14",
+  "status": "informational_reference_effective_baselines",
+  "leadAnswer": "Effective air passenger-rights baselines differ across the United States, the European Union, the United Kingdom, Canada, and international Montreal Convention itineraries. DelayPilot compiles currently effective statutory baselines below as version-stamped informational reference material, separate from individualized per-flight determinations and from adopted reforms not yet in force. Eligibility depends on the full facts, current law, and the airline or regulator's determination.",
+  "caption": "Currently effective baseline air passenger-rights frameworks (informational reference, reviewed 2026-12-14)",
+  "rows": [
+    {
+      "id": "us-dot-part-260",
+      "framework": "U.S. DOT Automatic Refund Rule (14 CFR Part 260)",
+      "effectiveStatus": "Effective (Oct 28, 2024)",
+      "baselineSummary": "Automatic refund to original payment form within 7 business days (credit card) or 20 calendar days (cash/other) when a passenger declines rebooking or vouchers after cancellation or a 3+ hour domestic / 6+ hour international significant schedule change or delay.",
+      "sourceLabel": "eCFR 14 CFR Part 260",
+      "sourceUrl": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+    },
+    {
+      "id": "eu261-uk261",
+      "framework": "EU Regulation (EC) No 261/2004 & UK261",
+      "effectiveStatus": "Effective baseline (EU 2026 reform adopted, not effective)",
+      "baselineSummary": "Care (meals, refreshments, overnight hotel where needed), rerouting or refund, and fixed distance-band compensation of €250 / €400 / €600 (EU) or £220 / £350 / £520 (UK) where qualifying conditions are met, barring extraordinary circumstances.",
+      "sourceLabel": "Your Europe Air Rights",
+      "sourceUrl": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    },
+    {
+      "id": "canada-appr",
+      "framework": "Canada APPR (SOR/2019-150)",
+      "effectiveStatus": "Effective (proposals under consultation not law)",
+      "baselineSummary": "Carrier-size-tiered delay and cancellation compensation for disruptions within airline control and not required for safety, alongside rebooking or refund choices and standards of treatment (food, drink, communication, overnight lodging).",
+      "sourceLabel": "Justice Laws SOR/2019-150",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/"
+    },
+    {
+      "id": "montreal-1999",
+      "framework": "Montreal Convention 1999 (Art. 19 & 22)",
+      "effectiveStatus": "Revised ICAO limits effective Dec 28, 2024",
+      "baselineSummary": "International carriage liability limits of 1,519 SDR per passenger for baggage destruction, loss, damage, or delay and 6,303 SDR per passenger for proven delay damages; distinct from fixed statutory compensation schemes.",
+      "sourceLabel": "ICAO Montreal Convention",
+      "sourceUrl": "https://www.icao.int/"
+    }
+  ],
+  "adoptedVsEffectiveNote": "Adopted-versus-effective separation: The EU Council's July 2026 reform remains adopted_not_effective until Official Journal publication and its statutory effective date; U.S. DOT's July 2026 renumbered-flight enforcement pause through July 7, 2027 is enforcement guidance, not a repeal of 14 CFR Part 260."
+}

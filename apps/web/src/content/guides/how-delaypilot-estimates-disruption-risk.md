@@ -13,8 +13,8 @@ internalRefs:
   - 'AGENTS.md §1.1'
   - 'AGENTS.md §1.2'
   - 'docs/BUILD_PLAN.md'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2027-03-11'
+reviewedAt: '2026-12-14'
+nextReviewDue: '2027-06-12'
 indexable: true
 author: content-editorial-lead
 topics:

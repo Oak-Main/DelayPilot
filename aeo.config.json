@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "origin": "https://delaypilot.app",
+  "name": "DelayPilot",
+  "description": "Independent flight-disruption intelligence pairing public flight status, connection-slack decomposition, and version-stamped passenger-rights baselines without requiring a booking code.",
+  "stale_blacklist": [
+    "Reviewed 12 September 2026",
+    "Last reviewed 2026-09-12",
+    "1,288 SDR",
+    "5,346 SDR",
+    "EU 2026 reform is now in force"
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "file": "index.html",
+      "title": "DelayPilot — Stay ahead of flight disruptions",
+      "description": "Track a flight, understand connection risk, and compare currently effective passenger-rights baselines without a booking code."
+    },
+    {
+      "id": "flight-status",
+      "path": "/flight-status/",
+      "file": "flight-status/index.html",
+      "title": "Flight status — DelayPilot",
+      "description": "Public flight status provenance labels, conflict handling, and fail-closed provider-unavailable states."
+    },
+    {
+      "id": "methodology",
+      "path": "/methodology/",
+      "file": "methodology/index.html",
+      "title": "Methodology — DelayPilot",
+      "description": "Deterministic connection decomposition, heuristic risk bands, rights versioning, and privacy boundaries."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "About — DelayPilot",
+      "description": "Independent travel-information posture, zero-ticket-identifier privacy rules, and when to use DelayPilot versus airlines or regulators."
+    },
+    {
+      "id": "guides",
+      "path": "/guides/",
+      "file": "guides/index.html",
+      "title": "Guides — DelayPilot",
+      "description": "Plain-language, date-stamped disruption guides covering provenance labels, connection risk, evidence capture, and U.S. airline rules."
+    },
+    {
+      "id": "passenger-rights",
+      "path": "/passenger-rights/",
+      "file": "passenger-rights/index.html",
+      "title": "Passenger rights — DelayPilot",
+      "description": "Five rights statuses and currently effective statutory baselines across U.S. DOT Part 260, EU261/UK261, Canada APPR, and the Montreal Convention."
+    },
+    {
+      "id": "guide-controllable-vs-uncontrollable-us-disruption",
+      "path": "/guides/controllable-vs-uncontrollable-us-disruption/",
+      "file": "guides/controllable-vs-uncontrollable-us-disruption/index.html",
+      "title": "What a US airline may offer after a delay or cancellation — DelayPilot",
+      "description": "Check airline commitments, refund rules, and U.S. DOT reporting category updates."
+    },
+    {
+      "id": "guide-data-freshness-and-provider-limits",
+      "path": "/guides/data-freshness-and-provider-limits/",
+      "file": "guides/data-freshness-and-provider-limits/index.html",
+      "title": "Data freshness, provider limits, and the six labels we use — DelayPilot",
+      "description": "How DelayPilot labels Live, Cached, Stale, Demo, Unavailable, and Heuristic risk band values."
+    },
+    {
+      "id": "guide-how-delaypilot-estimates-connection-risk",
+      "path": "/guides/how-delaypilot-estimates-connection-risk/",
+      "file": "guides/how-delaypilot-estimates-connection-risk/index.html",
+      "title": "How DelayPilot estimates connection risk — DelayPilot",
+      "description": "Available time, required transfer time, slack, and four component provenance classes."
+    },
+    {
+      "id": "guide-how-delaypilot-estimates-disruption-risk",
+      "path": "/guides/how-delaypilot-estimates-disruption-risk/",
+      "file": "guides/how-delaypilot-estimates-disruption-risk/index.html",
+      "title": "How DelayPilot estimates disruption risk — DelayPilot",
+      "description": "Why DelayPilot displays a labeled heuristic risk band rather than an uncalibrated percentage."
+    },
+    {
+      "id": "guide-minimum-connection-time-vs-realistic-connection",
+      "path": "/guides/minimum-connection-time-vs-realistic-connection/",
+      "file": "guides/minimum-connection-time-vs-realistic-connection/index.html",
+      "title": "Minimum connection time is a threshold, not a forecast — DelayPilot",
+      "description": "How scheduling minimums differ from component-based transfer slack."
+    },
+    {
+      "id": "guide-saving-receipts-and-evidence",
+      "path": "/guides/saving-receipts-and-evidence/",
+      "file": "guides/saving-receipts-and-evidence/index.html",
+      "title": "What to save during a disruption, and in what order — DelayPilot",
+      "description": "Evidence capture checklist ordered by decay speed without storing sensitive identity or card data."
+    }
+  ]
+}

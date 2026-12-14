@@ -39,6 +39,8 @@ import BaseLayout from './BaseLayout.astro'
 import { cockpit } from '../lib/copy/cockpit.ts'
 import { pages } from '../lib/copy/pages.ts'
 import { resolveContextSources, resolveSources } from '../components/source-registry.ts'
+import type { FaqItemInput } from '../lib/seo/schema.ts'
+import type { KeyFactItem } from '../lib/aeo/content.ts'
 
 interface Props {
   title: string
@@ -52,6 +54,9 @@ interface Props {
   /** Registry ids that report on a rule without being it. Rendered as context, never as authority. */
   contextSources?: readonly string[] | undefined
   internalRefs?: readonly string[] | undefined
+  keyFacts?: readonly KeyFactItem[] | undefined
+  includeArticleSchema?: boolean | undefined
+  schemaFaq?: readonly FaqItemInput[] | undefined
   nav?: string | undefined
 }
 
@@ -66,6 +71,9 @@ const {
   sources,
   contextSources,
   internalRefs,
+  keyFacts = [],
+  includeArticleSchema = false,
+  schemaFaq,
   nav,
 } = Astro.props
 
@@ -78,16 +86,32 @@ const reviewedDate = new Intl.DateTimeFormat('en-GB', {
   year: 'numeric',
   timeZone: 'UTC',
 }).format(new Date(`${reviewedAt}T00:00:00Z`))
+const articleId =
+  Astro.url.pathname
+    .replace(/^\/+|\/+$/g, '')
+    .replace(/[^a-z0-9]+/gi, '-')
+    .toLowerCase() || 'article'
 ---
 
-<BaseLayout title={title} description={description} kind="article" robots={robots} nav={nav}>
+<BaseLayout
+  title={title}
+  description={description}
+  kind="article"
+  robots={robots}
+  nav={nav}
+  articleId={articleId}
+  schemaArticle={robots === 'index' && includeArticleSchema
+    ? { headline: heading, reviewedAt }
+    : undefined}
+  schemaFaq={robots === 'index' ? schemaFaq : undefined}
+>
   <header class="dpx-article__header" slot="page-header">
     <div class="dpx-shell">
       <h1 class="dpx-article__title">{heading}</h1>
 
       <div class="dpx-article__answer">
         <span class="dpx-article__answer-label">{pages.article.answerFirstLabel}</span>
-        {answerFirst}
+        <p class="aeo-bluf">{answerFirst}</p>
       </div>
 
       <p class="dpx-article__meta">
@@ -97,8 +121,28 @@ const reviewedDate = new Intl.DateTimeFormat('en-GB', {
         <span
           >{pages.article.reviewedLabel}{' '}<time datetime={reviewedAt}>{reviewedDate}</time></span
         >
+        <span>
+          {pages.article.updatedLabel}:{' '}<time datetime={reviewedAt}>{reviewedAt}</time>
+        </span>
         {status !== 'published' && <span>{pages.article.awaitingReview}</span>}
       </p>
+
+      {
+        keyFacts.length > 0 && (
+          <aside class="aeo-key-facts" aria-label="Key facts">
+            <ul class="dpx-aeo-facts__list">
+              {keyFacts.map((item) => (
+                <li>
+                  {item.statement}{' '}
+                  <a href={item.sourceUrl} rel="noopener noreferrer" target="_blank">
+                    {item.sourceLabel}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )
+      }
     </div>
   </header>
 
@@ -110,9 +154,16 @@ const reviewedDate = new Intl.DateTimeFormat('en-GB', {
     </div>
   </div>
 
+  <slot name="after-body" />
+
   {
     (resolved.length > 0 || resolvedContext.length > 0 || (internalRefs?.length ?? 0) > 0) && (
-      <section class="dpx-article__sources" aria-labelledby="article-sources">
+      <section
+        class="dpx-article__sources"
+        id="article-sources-list"
+        data-aeo-interactive="true"
+        aria-labelledby="article-sources"
+      >
         <div class="dpx-shell">
           <h2 class="dpx-section__title" id="article-sources">
             {pages.article.sourcesHeading}

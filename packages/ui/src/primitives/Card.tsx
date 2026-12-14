@@ -14,9 +14,12 @@ export interface CardProps {
   readonly as?: 'div' | 'section' | 'article' | 'li'
   /** `flat` drops the fill and keeps the hairline, for a card inside a card. */
   readonly variant?: 'raised' | 'flat'
+  readonly id?: string
+  readonly role?: string
   readonly className?: string
   readonly 'aria-labelledby'?: string
   readonly 'aria-label'?: string
+  readonly 'data-aeo-interactive'?: 'true'
 }
 
 export function Card({

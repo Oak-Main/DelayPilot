@@ -59,7 +59,13 @@ export function AlertTimeline({
   const fixtureSourced = events.some((event) => isFixtureSourced(event.provenance))
 
   return (
-    <Card as="section" aria-labelledby={headingId} className={`dpp-alerts ${className ?? ''}`}>
+    <Card
+      as="section"
+      id={`${idPrefix}-alerts`}
+      aria-labelledby={headingId}
+      data-aeo-interactive="true"
+      className={`dpp-alerts ${className ?? ''}`}
+    >
       <Heading className="dpp-alerts__title" id={headingId}>
         {copy.heading}
       </Heading>

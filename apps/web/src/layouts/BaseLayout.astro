@@ -58,7 +58,13 @@ import { nav } from '../lib/copy/nav.ts'
 import SiteFooter from '../components/SiteFooter.astro'
 import SiteHeader from '../components/SiteHeader.astro'
 import { pages } from '../lib/copy/pages.ts'
-import { pageSchemaJson } from '../lib/seo/schema.ts'
+import {
+  pageSchemaJson,
+  type ArticleInput,
+  type FaqItemInput,
+  type ListItemInput,
+  type WebApplicationInput,
+} from '../lib/seo/schema.ts'
 import { GA4_MEASUREMENT_ID } from '../pages/ga4.js.ts'
 import { COMMITTED_ORIGIN } from '../lib/seo/site-url.mjs'
 import { bingSiteVerification, googleSiteVerification } from '../lib/seo/verification.ts'
@@ -78,6 +84,12 @@ interface Props {
   robots?: 'index' | 'noindex' | undefined
   /** ISO date. Rendered as "Reviewed <date>" for policy and article pages. */
   reviewedAt?: string | undefined
+  /** Canonical article landmark slug wrapped inside `<main><article id="...">`. */
+  articleId?: string | undefined
+  schemaArticle?: ArticleInput | undefined
+  schemaWebApplication?: WebApplicationInput | undefined
+  schemaFaq?: readonly FaqItemInput[] | undefined
+  schemaItemList?: readonly ListItemInput[] | undefined
 }
 
 const {
@@ -87,6 +99,11 @@ const {
   kind = 'marketing',
   robots = 'index',
   reviewedAt,
+  articleId,
+  schemaArticle,
+  schemaWebApplication,
+  schemaFaq,
+  schemaItemList,
 } = Astro.props
 
 /**
@@ -142,7 +159,16 @@ const schemaOrigin = Astro.site ? Astro.site.origin : COMMITTED_ORIGIN
 const schemaJson =
   robots === 'noindex'
     ? undefined
-    : pageSchemaJson({ origin: schemaOrigin, pathname: Astro.url.pathname })
+    : pageSchemaJson({
+        origin: schemaOrigin,
+        pathname: Astro.url.pathname,
+        article: schemaArticle,
+        webApplication: schemaWebApplication,
+        faq: schemaFaq,
+        itemList: schemaItemList,
+      })
+
+const articleSlug = articleId
 
 /**
  * `docs/ACCESSIBILITY.md` F22: both strings baked into the card artwork, as text.
@@ -295,19 +321,38 @@ const reviewedDate =
        */
     }
     <main class="dpx-main" id="main" tabindex="-1">
-      <slot name="page-header" />
       {
-        reviewedDate !== undefined && (
-          <div class="dpx-shell">
-            <p class="dpx-article__meta">
-              <span>
-                {pages.article.reviewedLabel} <time datetime={reviewedAt}>{reviewedDate}</time>
-              </span>
-            </p>
-          </div>
+        articleSlug !== undefined ? (
+          <article id={articleSlug}>
+            <slot name="page-header" />
+            {reviewedDate !== undefined && (
+              <div class="dpx-shell">
+                <p class="dpx-article__meta">
+                  <span>
+                    {pages.article.reviewedLabel} <time datetime={reviewedAt}>{reviewedDate}</time>
+                  </span>
+                </p>
+              </div>
+            )}
+            <slot />
+          </article>
+        ) : (
+          <Fragment>
+            <slot name="page-header" />
+            {reviewedDate !== undefined && (
+              <div class="dpx-shell">
+                <p class="dpx-article__meta">
+                  <span>
+                    {pages.article.reviewedLabel} <time datetime={reviewedAt}>{reviewedDate}</time>
+                  </span>
+                </p>
+              </div>
+            )}
+            <slot />
+          </Fragment>
         )
       }
-      <slot />
+      <slot name="after-article" />
     </main>
 
     <SiteFooter current={current} />

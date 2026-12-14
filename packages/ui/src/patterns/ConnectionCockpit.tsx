@@ -155,7 +155,13 @@ export function ConnectionCockpit({
   ]
 
   return (
-    <Card as="section" aria-labelledby={headingId} className={`dpp-connection ${className ?? ''}`}>
+    <Card
+      as="section"
+      id={`connection-${assessment.id}`}
+      aria-labelledby={headingId}
+      data-aeo-interactive="true"
+      className={`dpp-connection ${className ?? ''}`}
+    >
       {/* `data-fixture`: see `SegmentCard`. The chip word is freshness; this is origin. */}
       <header
         className="dpp-connection__header"
@@ -273,7 +279,11 @@ export function ConnectionCockpit({
       </div>
 
       <div className="dpp-connection__notes">
-        <section className="dpp-connection__note-group">
+        <section
+          id={`connection-${assessment.id}-assumptions`}
+          data-aeo-interactive="true"
+          className="dpp-connection__note-group"
+        >
           <h4 className="dpp-connection__note-heading">{copy.assumptionsHeading}</h4>
           <ul className="dpp-list">
             {assessment.assumptions.map((line) => (
@@ -281,7 +291,11 @@ export function ConnectionCockpit({
             ))}
           </ul>
         </section>
-        <section className="dpp-connection__note-group">
+        <section
+          id={`connection-${assessment.id}-missing-data`}
+          data-aeo-interactive="true"
+          className="dpp-connection__note-group"
+        >
           <h4 className="dpp-connection__note-heading">{copy.missingDataHeading}</h4>
           <ul className="dpp-list">
             {assessment.missingData.map((line) => (

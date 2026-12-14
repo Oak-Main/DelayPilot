@@ -18,6 +18,7 @@ export interface InputProps extends Omit<
 > {
   readonly numeric?: boolean
   readonly className?: string
+  readonly toolparamdescription?: string
 }
 
 export function Input({

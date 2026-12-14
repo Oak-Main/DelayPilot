@@ -233,3 +233,15 @@ Stop and escalate to the orchestrator (rather than deciding alone) when:
 - Achieving a target would require displaying an unvalidated number as if it were validated.
 
 Never resolve any of these by lowering the standard silently.
+
+---
+
+## Master AEO Contract Addendum
+
+This repository also incorporates the Oak & Main Master AEO Contract at `.agent/rules/aeo-contract.md` for Answer Engine Optimization (AEO), Agent Experience (AX) Markdown mirrors, WebMCP public-form instrumentation, and synchronized JSON-LD structured data.
+
+**Strict precedence:** All existing DelayPilot truth, privacy, safety, engineering, monetization, and evidence invariants in `AGENTS.md §1–§7`—especially the binding privacy and safety invariants in `AGENTS.md §2`—take strict precedence over `.agent/rules/aeo-contract.md`. In particular:
+
+- Never collect, log, accept as a WebMCP parameter, or emit any booking code, ticket identifier, passport, government ID, airline login, or payment card detail (`AGENTS.md §2`).
+- Never add `toolautosubmit` to any form, and never output percentages or uncalibrated probabilities on heuristic risk bands in visible DOM, ARIA labels, JSON-LD, or WebMCP responses (`AGENTS.md §1.1`, `§1.2`).
+- Preserve the six provenance labels, the four transfer-component derivation classes, synthetic-only non-indexed demo mode, non-legal-advice/non-claims-agency posture, and strict separation of **Adopted** vs. **Effective** regulatory text (`AGENTS.md §1.2`, `§1.3`, `§1.5`).

@@ -94,6 +94,7 @@ export function FlightLookupFields({ copy, listboxId }: FlightLookupFieldsProps)
             name="airline"
             autoComplete="off"
             data-dp-field="airline"
+            toolparamdescription="Operating airline name or two-letter IATA code (for example, Demo Airline)."
           >
             {/* Empty today: airline reference data is Phase 3. The listbox never opens empty. */}
             <ComboboxListbox id={listboxId} aria-label={copy.airlineListboxLabel} hidden>
@@ -119,6 +120,7 @@ export function FlightLookupFields({ copy, listboxId }: FlightLookupFieldsProps)
             maxLength={4}
             autoComplete="off"
             data-dp-field="flightNumber"
+            toolparamdescription="Public numeric flight number, 1 to 4 digits (for example, 101)."
           />
         )}
       </Field>
@@ -130,7 +132,14 @@ export function FlightLookupFields({ copy, listboxId }: FlightLookupFieldsProps)
         className="dpx-lookup__field dpx-lookup__field--wide"
       >
         {(control) => (
-          <Input {...control} type="date" name="date" autoComplete="off" data-dp-field="date" />
+          <Input
+            {...control}
+            type="date"
+            name="date"
+            autoComplete="off"
+            data-dp-field="date"
+            toolparamdescription="Origin-local departure date in ISO YYYY-MM-DD format."
+          />
         )}
       </Field>
 

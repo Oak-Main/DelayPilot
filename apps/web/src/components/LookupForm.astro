@@ -56,6 +56,8 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
     data-dp-lookup
     aria-labelledby="lookup-title"
     novalidate
+    toolname="lookup_public_flight_disruption_and_slack"
+    tooldescription="Validate a public flight lookup using airline, flight number, and departure date to report data-provider availability, provenance label, and demonstration cockpit reference. No booking code is requested."
     data-message-airline={lookup.validation.airlineRequired}
     data-message-flight={lookup.validation.flightNumberInvalid}
     data-message-date={lookup.validation.dateInvalid}
@@ -246,6 +248,16 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
 
     form.addEventListener('submit', (event) => {
       event.preventDefault()
+      const mcp = event as SubmitEvent & {
+        readonly agentInvoked?: boolean
+        readonly respondWith?: (r: Promise<unknown>) => void
+      }
+      const reply = (data: Record<string, unknown>): void => {
+        if (mcp.agentInvoked === true && typeof mcp.respondWith === 'function') {
+          mcp.respondWith(Promise.resolve(data))
+        }
+      }
+
       const problems = validate()
 
       if (errorBox !== null && errorList !== null) {
@@ -266,6 +278,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
           errorBox.hidden = false
           errorBox.focus()
           show('initial')
+          reply({ status: 'validation_error', errors: problems.map((p) => p.message) })
           return
         }
         errorBox.hidden = true
@@ -274,6 +287,14 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
       // No provider is connected, so the region is busy for exactly one task. It is not padded.
       show('searching')
       const unavailable = states.get('unavailable')
+      reply({
+        status: 'provider_unavailable',
+        provenance: 'Unavailable',
+        airline: field('airline')?.value.trim() ?? '',
+        flight_number: field('flightNumber')?.value.trim() ?? '',
+        departure_date: field('date')?.value ?? '',
+        demo_reference: '#demonstration',
+      })
       setTimeout(() => {
         show('unavailable')
         unavailable?.focus()

@@ -148,18 +148,58 @@ export const proseTablesHastPlugin = {
       },
     },
     {
-      /* The scroll container every DataTable already has. */
+      /* The scroll container every DataTable already has, plus a descriptive caption derived from
+         its column headers when Markdown syntax cannot express one. */
       filter: ['table'],
       visit(node, ctx) {
+        const children = Array.isArray(node.children) ? [...node.children] : []
+        const hasCaption = children.some((child) => isElement(child, 'caption'))
+        let tableNode = node
+        if (!hasCaption) {
+          const textOf = (item) => {
+            if (item === null || typeof item !== 'object') return ''
+            if (item.type === 'text') return String(item.value ?? '')
+            return Array.isArray(item.children) ? item.children.map(textOf).join('') : ''
+          }
+          const thead = children.find((child) => isElement(child, 'thead'))
+          const headers = []
+          const walkHead = (item) => {
+            if (isElement(item, 'th')) {
+              const label = textOf(item).replace(/\s+/g, ' ').trim()
+              if (label !== '') headers.push(label)
+              return
+            }
+            if (Array.isArray(item?.children)) item.children.forEach(walkHead)
+          }
+          if (thead !== undefined) walkHead(thead)
+          const captionText =
+            headers.length > 0 ? `Reference table: ${headers.join(', ')}` : 'Reference table'
+          tableNode = {
+            ...node,
+            children: [
+              {
+                type: 'element',
+                tagName: 'caption',
+                properties: { class: 'dp-table__caption' },
+                children: [{ type: 'text', value: captionText }],
+              },
+              ...children,
+            ],
+          }
+        }
+
         const parent = ctx.parent(node)
         const parentClass = parent === undefined ? undefined : prop(parent, 'class')
-        if (typeof parentClass === 'string' && parentClass.includes('dp-table')) return
+        if (typeof parentClass === 'string' && parentClass.includes('dp-table')) {
+          if (tableNode !== node) ctx.replaceNode(node, tableNode)
+          return
+        }
 
-        ctx.wrapNode(node, {
+        ctx.replaceNode(node, {
           type: 'element',
           tagName: 'div',
           properties: { class: 'dp-table dpx-prose-table', tabindex: '0' },
-          children: [],
+          children: [tableNode],
         })
       },
     },

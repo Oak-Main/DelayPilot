@@ -130,7 +130,14 @@ export function EvidencePacket({
   ]
 
   return (
-    <Card as="section" aria-labelledby={headingId} className={`dpp-evidence ${className ?? ''}`}>
+    <Card
+      as="div"
+      role="region"
+      id={`${idPrefix}-evidence`}
+      aria-labelledby={headingId}
+      data-aeo-interactive="true"
+      className={`dpp-evidence ${className ?? ''}`}
+    >
       {/* `data-fixture`: see `SegmentCard`. */}
       <header
         className="dpp-evidence__header"
@@ -149,7 +156,11 @@ export function EvidencePacket({
         ) : null}
       </header>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-summary`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.summaryHeading}</h4>
         <ul className="dpp-list">
           {summaryLines.map((line) => (
@@ -158,7 +169,11 @@ export function EvidencePacket({
         </ul>
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-schedule`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.scheduleHeading}</h4>
         <ul className="dpp-list">
           {scheduleLines.map((line) => (
@@ -167,7 +182,11 @@ export function EvidencePacket({
         </ul>
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-chronology`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.chronologyHeading}</h4>
         <DataTable
           caption={copy.chronologyCaption}
@@ -177,7 +196,11 @@ export function EvidencePacket({
         />
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-messages`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.messagesHeading}</h4>
         {airlineMessages.length === 0 ? (
           <p className="dpp-evidence__empty" data-state="empty">
@@ -192,7 +215,11 @@ export function EvidencePacket({
         )}
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-expenses`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.expensesHeading}</h4>
         {expenses.length === 0 ? (
           <p className="dpp-evidence__empty" data-state="empty">
@@ -208,7 +235,11 @@ export function EvidencePacket({
         )}
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-rights`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.rightsHeading}</h4>
         <p className="dpp-evidence__rule-set">
           <span className="dpp-row__label">{copy.ruleSetLabel}</span> {ruleSet}
@@ -220,7 +251,11 @@ export function EvidencePacket({
         </ul>
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-missing`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.missingHeading}</h4>
         <ul className="dpp-list">
           {missingEvidence.map((line) => (
@@ -229,7 +264,11 @@ export function EvidencePacket({
         </ul>
       </section>
 
-      <section className="dpp-evidence__section">
+      <section
+        id={`${idPrefix}-evidence-sources`}
+        data-aeo-interactive="true"
+        className="dpp-evidence__section"
+      >
         <h4 className="dpp-evidence__subheading">{copy.sourcesHeading}</h4>
         <ul className="dpp-list">
           {sources.map((source) => (

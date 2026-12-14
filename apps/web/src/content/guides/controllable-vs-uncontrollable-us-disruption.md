@@ -14,8 +14,8 @@ sources:
 internalRefs:
   - 'DIRECTIVE.md §15.1'
   - 'AGENTS.md §1.3'
-reviewedAt: '2026-12-13'
-nextReviewDue: '2027-01-12'
+reviewedAt: '2026-12-14'
+nextReviewDue: '2027-01-13'
 indexable: true
 author: content-editorial-lead
 topics:
