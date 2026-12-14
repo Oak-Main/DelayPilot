@@ -90,6 +90,21 @@ export interface ArticleInput {
   readonly reviewedAt: string
 }
 
+export interface WebApplicationInput {
+  /** Visible application name (must match rendered DOM). */
+  readonly name: string
+  /** Visible summary sentence (must match rendered DOM). */
+  readonly description: string
+  readonly applicationCategory: string
+}
+
+export interface FaqItemInput {
+  /** Visible question heading, byte for byte. */
+  readonly question: string
+  /** Visible answer paragraph, byte for byte. */
+  readonly answer: string
+}
+
 export interface ListItemInput {
   /** The visible link text of the rendered card. */
   readonly name: string
@@ -103,6 +118,8 @@ export interface PageSchemaInput {
   /** The page's own path. */
   readonly pathname: string
   readonly article?: ArticleInput | undefined
+  readonly webApplication?: WebApplicationInput | undefined
+  readonly faq?: readonly FaqItemInput[] | undefined
   /** One entry per rendered card, in the order they appear on the page. */
   readonly itemList?: readonly ListItemInput[] | undefined
 }
@@ -117,10 +134,52 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
  * with a machine-readable claim nobody checked.
  */
 export function pageSchemaGraph(input: PageSchemaInput): SchemaGraph {
-  const { origin, pathname, article, itemList } = input
+  const { origin, pathname, article, webApplication, faq, itemList } = input
   const canonical = canonicalUrl(origin, pathname)
 
   const nodes: SchemaNode[] = [organizationNode(origin), webSiteNode(origin)]
+
+  if (webApplication !== undefined) {
+    const name = webApplication.name.trim()
+    const description = webApplication.description.trim()
+    if (name === '' || description === '') {
+      throw new Error('pageSchemaGraph: WebApplication needs visible name and description.')
+    }
+    nodes.push({
+      '@type': 'WebApplication',
+      '@id': `${canonical}#webapp`,
+      name,
+      description,
+      url: canonical,
+      applicationCategory: webApplication.applicationCategory,
+      inLanguage: 'en',
+      publisher: { '@id': organizationId(origin) },
+    })
+  }
+
+  if (faq !== undefined && faq.length > 0) {
+    nodes.push({
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      url: canonical,
+      inLanguage: 'en',
+      mainEntity: faq.map((item) => {
+        const question = item.question.trim()
+        const answer = item.answer.trim()
+        if (question === '' || answer === '') {
+          throw new Error('pageSchemaGraph: every FAQ item needs visible question and answer.')
+        }
+        return {
+          '@type': 'Question',
+          name: question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: answer,
+          },
+        }
+      }),
+    })
+  }
 
   if (article !== undefined) {
     const headline = article.headline.trim()

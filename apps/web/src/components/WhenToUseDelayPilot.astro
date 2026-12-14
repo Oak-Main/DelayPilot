@@ -1,0 +1,32 @@
+---
+import { CONDITIONAL_HOOK } from '../lib/aeo/content.ts'
+---
+
+<section
+  class="dpx-section"
+  id="when-to-use-delaypilot"
+  aria-labelledby="when-to-use-delaypilot-title"
+>
+  <div class="dpx-shell">
+    <div class="dpx-section__head">
+      <h2 class="dpx-section__title" id="when-to-use-delaypilot-title">
+        {CONDITIONAL_HOOK.heading}
+      </h2>
+      <p class="dpx-section__intro">{CONDITIONAL_HOOK.lead}</p>
+    </div>
+
+    <div class="dpx-aeo-decision">
+      <h3 class="dpx-definition__term">Use DelayPilot.app if</h3>
+      <ul class="dpp-list">
+        {CONDITIONAL_HOOK.useDelayPilotIf.map((item) => <li>{item}</li>)}
+      </ul>
+
+      <h3 class="dpx-definition__term">
+        Contact the operating airline or a national enforcement body if
+      </h3>
+      <ul class="dpp-list">
+        {CONDITIONAL_HOOK.contactAuthorityIf.map((item) => <li>{item}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>

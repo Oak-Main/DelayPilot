@@ -179,7 +179,7 @@ const rightsSummary = demoRightsUnitedStates.lines.map(
   </div>
 
   {/* 1. Title, date, travelers, monitoring state. */}
-  <Card as="section" aria-label={cockpit.headings.trip}>
+  <Card as="section" id="demo-trip" data-aeo-interactive="true" aria-label={cockpit.headings.trip}>
     <h3 class="dpx-cockpit__section-title">{demoTrip.title}</h3>
     <ProvenanceHeader provenance={demoProvenance} demoCaption={cockpit.demoCaption} />
     <dl class="dpx-cockpit__trip">
@@ -201,7 +201,12 @@ const rightsSummary = demoRightsUnitedStates.lines.map(
   </Card>
 
   {/* 2. Overall status. */}
-  <Card as="section" aria-label={cockpit.headings.overallStatus}>
+  <Card
+    as="section"
+    id="demo-overall-status"
+    data-aeo-interactive="true"
+    aria-label={cockpit.headings.overallStatus}
+  >
     <h3 class="dpx-cockpit__section-title">{cockpit.headings.overallStatus}</h3>
     <ProvenanceHeader provenance={demoProvenance} demoCaption={cockpit.demoCaption} />
     <StatusPill status="critical" label={bandLabel('disrupted')} />
@@ -209,7 +214,7 @@ const rightsSummary = demoRightsUnitedStates.lines.map(
   </Card>
 
   {/* 3. Horizontal itinerary on desktop, vertical timeline on mobile — one ordered list. */}
-  <section aria-label={cockpit.headings.timeline}>
+  <section id="demo-timeline" data-aeo-interactive="true" aria-label={cockpit.headings.timeline}>
     <h3 class="dpx-cockpit__section-title">{cockpit.headings.timeline}</h3>
     {
       /*
@@ -224,7 +229,7 @@ const rightsSummary = demoRightsUnitedStates.lines.map(
   </section>
 
   {/* 4. Segment cards. */}
-  <section aria-label={cockpit.headings.segments}>
+  <section id="demo-segments" data-aeo-interactive="true" aria-label={cockpit.headings.segments}>
     <h3 class="dpx-cockpit__section-title">{cockpit.headings.segments}</h3>
     <div class="dpx-cockpit__stack">
       <SegmentCard segment={demoSegmentInbound} copy={segmentCardCopy} headingLevel={4} />
@@ -236,7 +241,12 @@ const rightsSummary = demoRightsUnitedStates.lines.map(
   </section>
 
   {/* 5. Latest meaningful change. */}
-  <Card as="section" aria-label={cockpit.headings.latestChange}>
+  <Card
+    as="section"
+    id="demo-latest-change"
+    data-aeo-interactive="true"
+    aria-label={cockpit.headings.latestChange}
+  >
     <h3 class="dpx-cockpit__section-title">{cockpit.headings.latestChange}</h3>
     <ProvenanceHeader provenance={demoProvenance} demoCaption={cockpit.demoCaption} />
     <p class="dpp-actions__label">{latestChange?.title}</p>
@@ -253,7 +263,12 @@ const rightsSummary = demoRightsUnitedStates.lines.map(
   />
 
   {/* 7. Delay and cancellation assessment. A band and its reasons — never a percentage. */}
-  <Card as="section" aria-label={cockpit.headings.assessment}>
+  <Card
+    as="section"
+    id="demo-assessment"
+    data-aeo-interactive="true"
+    aria-label={cockpit.headings.assessment}
+  >
     <h3 class="dpx-cockpit__section-title">{cockpit.headings.assessment}</h3>
     {
       /*

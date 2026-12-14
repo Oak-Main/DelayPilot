@@ -77,7 +77,13 @@ export function ActionChecklist({
   const ordered = orderActionItems(items)
 
   return (
-    <Card as="section" aria-labelledby={headingId} className={`dpp-actions ${className ?? ''}`}>
+    <Card
+      as="section"
+      id={`${idPrefix}-actions`}
+      aria-labelledby={headingId}
+      data-aeo-interactive="true"
+      className={`dpp-actions ${className ?? ''}`}
+    >
       <Heading className="dpp-actions__title" id={headingId}>
         {copy.heading}
       </Heading>

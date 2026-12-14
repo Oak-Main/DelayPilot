@@ -1,0 +1,33 @@
+---
+import type { AeoHeaderMeta } from '../lib/aeo/content.ts'
+
+interface Props {
+  meta: AeoHeaderMeta
+  /** When true, omits the shell wrapper (for embedding inside an existing `.dpx-shell`). */
+  compact?: boolean
+}
+
+const { meta, compact = false } = Astro.props
+---
+
+<div class:list={['dpx-aeo-header', !compact && 'dpx-shell']}>
+  <p class="dpx-aeo-header__stamp">
+    Last updated: <time datetime={meta.lastUpdated}>{meta.lastUpdated}</time>
+    {meta.changelogNote !== '' && ` — ${meta.changelogNote}`}
+  </p>
+  {meta.bluf !== '' && <p class="aeo-bluf">{meta.bluf}</p>}
+  <aside class="aeo-key-facts" aria-label="Key facts">
+    <ul class="dpx-aeo-facts__list">
+      {
+        meta.keyFacts.map((item) => (
+          <li>
+            {item.statement}{' '}
+            <a href={item.sourceUrl} rel="noopener noreferrer" target="_blank">
+              {item.sourceLabel}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </aside>
+</div>

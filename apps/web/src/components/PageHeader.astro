@@ -6,19 +6,24 @@
  * one — an eyebrow above it. Nothing here animates: the heading is the first thing a reader needs,
  * and ADR 0003 rule 3 forbids motion a user must wait through before content is readable.
  */
+import type { AeoHeaderMeta } from '../lib/aeo/content.ts'
+import AeoKeyFacts from './AeoKeyFacts.astro'
+
 interface Props {
   title: string
   intro: string
   eyebrow?: string | undefined
+  aeo?: AeoHeaderMeta | undefined
 }
 
-const { title, intro, eyebrow } = Astro.props
+const { title, intro, eyebrow, aeo } = Astro.props
 ---
 
 <header class="dpx-page-header">
   <div class="dpx-shell">
     {eyebrow !== undefined && <p class="dpx-section__eyebrow">{eyebrow}</p>}
     <h1 class="dpx-page-header__title">{title}</h1>
-    <p class="dpx-page-header__intro">{intro}</p>
+    <p class:list={['dpx-page-header__intro', aeo !== undefined && 'aeo-bluf']}>{intro}</p>
+    {aeo !== undefined && <AeoKeyFacts meta={aeo} compact />}
   </div>
 </header>

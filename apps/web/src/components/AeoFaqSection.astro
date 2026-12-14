@@ -1,0 +1,39 @@
+---
+import type { FaqEntry } from '../lib/aeo/content.ts'
+
+interface Props {
+  items: readonly FaqEntry[]
+  intro?: string
+}
+
+const {
+  items,
+  intro = 'DelayPilot answers core traveler questions about public flight lookups, heuristic risk bands, statutory passenger-rights baselines, and adopted-versus-effective rule handling. Every visible answer below matches this page JSON-LD structured data and avoids legal overclaims or uncalibrated probabilities.',
+} = Astro.props
+---
+
+<section
+  class="dpx-section"
+  id="frequently-asked-questions"
+  aria-labelledby="frequently-asked-questions-title"
+>
+  <div class="dpx-shell">
+    <div class="dpx-section__head">
+      <h2 class="dpx-section__title" id="frequently-asked-questions-title">
+        Frequently asked questions
+      </h2>
+      <p class="dpx-section__intro">{intro}</p>
+    </div>
+
+    <dl class="dpx-definitions">
+      {
+        items.map((item) => (
+          <div class="dpx-definition">
+            <dt class="dpx-definition__term">{item.question}</dt>
+            <dd class="dpx-definition__body">{item.answer}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+</section>

@@ -96,7 +96,13 @@ export function RightsCard({
   const headingId = `${idPrefix}-rights-title`
 
   return (
-    <Card as="section" aria-labelledby={headingId} className={`dpp-rights ${className ?? ''}`}>
+    <Card
+      as="section"
+      id={`${idPrefix}-rights`}
+      aria-labelledby={headingId}
+      data-aeo-interactive="true"
+      className={`dpp-rights ${className ?? ''}`}
+    >
       {/* `data-fixture`: see `SegmentCard`. */}
       <header
         className="dpp-rights__header"
@@ -127,12 +133,20 @@ export function RightsCard({
       </header>
 
       {/* Answer first. */}
-      <section className="dpp-rights__answer">
+      <section
+        id={`${idPrefix}-rights-answer`}
+        data-aeo-interactive="true"
+        className="dpp-rights__answer"
+      >
         <h4 className="dpp-rights__subheading">{copy.whatMayApplyLabel}</h4>
         <p className="dpp-rights__lede">{assessment.whatMayApply}</p>
       </section>
 
-      <section className="dpp-rights__entitlements">
+      <section
+        id={`${idPrefix}-rights-entitlements`}
+        data-aeo-interactive="true"
+        className="dpp-rights__entitlements"
+      >
         <h4 className="dpp-rights__subheading">{copy.entitlementsLabel}</h4>
         <ul className="dpp-rights__lines">
           {assessment.lines.map((line) => (
@@ -170,7 +184,11 @@ export function RightsCard({
       </Disclosure>
 
       {assessment.futureRule === undefined ? null : (
-        <section className="dpp-rights__future">
+        <section
+          id={`${idPrefix}-rights-future`}
+          data-aeo-interactive="true"
+          className="dpp-rights__future"
+        >
           <h4 className="dpp-rights__subheading">{copy.futureRuleLabel}</h4>
           <div className="dpp-rights__line-head">
             <span className="dpp-rights__line-label">{assessment.futureRule.label}</span>
@@ -184,7 +202,11 @@ export function RightsCard({
       )}
 
       {assessment.voluntaryCommitments === undefined ? null : (
-        <section className="dpp-rights__voluntary">
+        <section
+          id={`${idPrefix}-rights-voluntary`}
+          data-aeo-interactive="true"
+          className="dpp-rights__voluntary"
+        >
           <h4 className="dpp-rights__subheading">{copy.voluntaryLabel}</h4>
           {/* The payload's own label is rendered only when it says something the heading does
               not — a specific commitment set, rather than a second copy of "Voluntary airline
@@ -196,7 +218,11 @@ export function RightsCard({
         </section>
       )}
 
-      <section className="dpp-rights__sources">
+      <section
+        id={`${idPrefix}-rights-sources`}
+        data-aeo-interactive="true"
+        className="dpp-rights__sources"
+      >
         <h4 className="dpp-rights__subheading">{copy.sourcesLabel}</h4>
         <ul className="dpp-list">
           {assessment.sources.map((source) => (
@@ -222,7 +248,11 @@ export function RightsCard({
         value, so this cannot become a link by editing markup; it would have to change a type.
        */}
       {assessment.contextSources === undefined || assessment.contextSources.length === 0 ? null : (
-        <section className="dpp-rights__context">
+        <section
+          id={`${idPrefix}-rights-context`}
+          data-aeo-interactive="true"
+          className="dpp-rights__context"
+        >
           <h4 className="dpp-rights__subheading">{copy.contextHeading}</h4>
           <p className="dpp-rights__line-detail">{copy.contextIntro}</p>
           <ul className="dpp-list">

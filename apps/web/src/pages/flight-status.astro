@@ -35,6 +35,7 @@ import PageHeader from '../components/PageHeader.astro'
 import Section from '../components/Section.astro'
 import { segmentCardCopy } from '../components/pattern-copy.ts'
 
+import { ROUTE_AEO_META } from '../lib/aeo/content.ts'
 import { cockpit } from '../lib/copy/cockpit.ts'
 import { disclaimers } from '../lib/copy/disclaimers.ts'
 import { lookup } from '../lib/copy/lookup.ts'
@@ -49,12 +50,18 @@ import {
 } from '../demo/itinerary.ts'
 
 const page = pages.flightStatus
+const pageAeo = ROUTE_AEO_META.flightStatus
 ---
 
-<BaseLayout title={page.title} description={page.description} nav="flight-status">
-  <PageHeader slot="page-header" title={page.h1} intro={page.intro} />
+<BaseLayout
+  title={page.title}
+  description={page.description}
+  nav="flight-status"
+  articleId="flight-status"
+>
+  <PageHeader slot="page-header" title={page.h1} intro={page.intro} aeo={pageAeo} />
 
-  <Section heading={page.sections.whatYouSee.heading} reveal>
+  <Section id="what-status-shows" heading={page.sections.whatYouSee.heading} reveal>
     <p class="dpx-section__intro">{page.sections.whatYouSee.body}</p>
     <div class="dpx-cockpit__stack">
       <SegmentCard segment={demoSegmentOnward} copy={segmentCardCopy} headingLevel={3} />
@@ -74,34 +81,44 @@ const page = pages.flightStatus
     <Disclaimer label={disclaimers.labels.flightData}>{page.disclaimer}</Disclaimer>
   </Section>
 
-  <Section heading={page.sections.whatItDoesNotTell.heading} reveal>
+  <Section id="what-status-omits" heading={page.sections.whatItDoesNotTell.heading} reveal>
     <p class="dpx-section__intro">{page.sections.whatItDoesNotTell.body}</p>
     <p class="dpx-lookup__note">{cockpit.rights.causeNote}</p>
   </Section>
 
-  <Section heading={page.sections.whenDataIsMissing.heading}>
+  <Section id="when-a-value-is-missing" heading={page.sections.whenDataIsMissing.heading}>
     <p class="dpx-section__intro">{page.sections.whenDataIsMissing.body}</p>
-
-    <div class="dpx-cockpit__stack">
-      {/* §17 stale: shown, and shown AS stale. Context, never confirmation. */}
-      <div>
-        <p class="dpx-lookup__note">{results.stale}</p>
-        <SegmentCard segment={demoSegmentStale} copy={segmentCardCopy} headingLevel={3} />
-      </div>
-
-      {/* §17 partial data: the fields that exist are shown, the rest name what is missing. */}
-      <SegmentCard segment={demoSegmentPartial} copy={segmentCardCopy} headingLevel={3} />
-
-      {/* §17 conflicting providers: both snapshots, the newest named, confidence lowered. */}
-      <SegmentCard segment={demoSegmentConflicting} copy={segmentCardCopy} headingLevel={3} />
-    </div>
-    {/* The same note for the second group: this stack is where confidence is LOWERED, and why. */}
-    <p class="dpx-lookup__note" role="note">{cockpit.segment.confidenceNote}</p>
-    {/* `page.disclaimer` IS `disclaimers.flightData`; see pages.ts. One reference per page. */}
-    <Disclaimer label={disclaimers.labels.flightData}>{page.disclaimer}</Disclaimer>
   </Section>
 
-  <Section heading={page.sections.today.heading}>
+  <div
+    class="dpx-section"
+    role="region"
+    aria-label="Missing, stale, and conflicting flight examples"
+  >
+    <div class="dpx-shell">
+      <div class="dpx-cockpit__stack">
+        {/* §17 stale: shown, and shown AS stale. Context, never confirmation. */}
+        <div>
+          <p class="dpx-lookup__note">{results.stale}</p>
+          <SegmentCard segment={demoSegmentStale} copy={segmentCardCopy} headingLevel={3} />
+        </div>
+
+        {/* §17 partial data: the fields that exist are shown, the rest name what is missing. */}
+        <SegmentCard segment={demoSegmentPartial} copy={segmentCardCopy} headingLevel={3} />
+
+        {/* §17 conflicting providers: both snapshots, the newest named, confidence lowered. */}
+        <SegmentCard segment={demoSegmentConflicting} copy={segmentCardCopy} headingLevel={3} />
+      </div>
+      {
+        /* The same note for the second group: this stack is where confidence is LOWERED, and why. */
+      }
+      <p class="dpx-lookup__note" role="note">{cockpit.segment.confidenceNote}</p>
+      {/* `page.disclaimer` IS `disclaimers.flightData`; see pages.ts. One reference per page. */}
+      <Disclaimer label={disclaimers.labels.flightData}>{page.disclaimer}</Disclaimer>
+    </div>
+  </div>
+
+  <Section id="connected-today" heading={page.sections.today.heading}>
     <p class="dpx-section__intro">{page.sections.today.body}</p>
 
     <div class="dpx-cockpit__stack">

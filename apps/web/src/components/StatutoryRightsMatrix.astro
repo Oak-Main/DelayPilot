@@ -1,0 +1,67 @@
+---
+import matrix from '../../../../data/rights/sources/statutory-reference-matrix.json'
+import { Disclaimer } from '../../../../packages/ui/src/patterns/index.ts'
+import { disclaimers } from '../lib/copy/disclaimers.ts'
+
+interface Props {
+  idPrefix?: string
+}
+
+const { idPrefix = 'rights-matrix' } = Astro.props
+const captionId = `${idPrefix}-caption`
+const headingId = 'air-passenger-rights-frameworks-compared-title'
+---
+
+<section
+  class="dpx-section"
+  id="air-passenger-rights-frameworks-compared"
+  aria-labelledby={headingId}
+>
+  <div class="dpx-shell">
+    <div class="dpx-section__head">
+      <div class="dpx-section__eyebrow">
+        Statutory reference baseline · Version {matrix.version} · Reviewed{' '}
+        <time datetime={matrix.reviewedAt}>{matrix.reviewedAt}</time>
+      </div>
+      <h2 class="dpx-section__title" id={headingId}>
+        Air passenger-rights frameworks compared (currently effective baselines)
+      </h2>
+      <p class="dpx-section__intro">{matrix.leadAnswer}</p>
+    </div>
+
+    <div class="dp-table" role="region" aria-labelledby={captionId} tabindex="0">
+      <table class="dp-table__table">
+        <caption class="dp-table__caption" id={captionId}>{matrix.caption}</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="dp-table__head">Framework</th>
+            <th scope="col" class="dp-table__head">Effective status</th>
+            <th scope="col" class="dp-table__head">Baseline rule summary</th>
+            <th scope="col" class="dp-table__head">Primary source</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            matrix.rows.map((row) => (
+              <tr>
+                <th scope="row" class="dp-table__cell dp-table__cell--row-header">
+                  {row.framework}
+                </th>
+                <td class="dp-table__cell">{row.effectiveStatus}</td>
+                <td class="dp-table__cell">{row.baselineSummary}</td>
+                <td class="dp-table__cell">
+                  <a href={row.sourceUrl} rel="noopener noreferrer" target="_blank">
+                    {row.sourceLabel}
+                  </a>
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <p class="dpx-lookup__note">{matrix.adoptedVsEffectiveNote}</p>
+    <Disclaimer label={disclaimers.labels.rights}>{disclaimers.rights}</Disclaimer>
+  </div>
+</section>

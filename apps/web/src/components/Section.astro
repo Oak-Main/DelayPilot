@@ -17,16 +17,30 @@ interface Props {
   eyebrow?: string | undefined
   id?: string | undefined
   reveal?: boolean
+  interactive?: boolean
   headingLevel?: 2 | 3
   labelledBy?: string | undefined
 }
 
-const { heading, intro, eyebrow, id, reveal = false, headingLevel = 2 } = Astro.props
+const {
+  heading,
+  intro,
+  eyebrow,
+  id,
+  reveal = false,
+  interactive = false,
+  headingLevel = 2,
+} = Astro.props
 const headingId = id === undefined ? undefined : `${id}-title`
 const Heading = headingLevel === 2 ? 'h2' : 'h3'
 ---
 
-<section class:list={['dpx-section', reveal && 'dpx-reveal']} id={id} aria-labelledby={headingId}>
+<section
+  class:list={['dpx-section', reveal && 'dpx-reveal']}
+  id={id}
+  aria-labelledby={headingId}
+  data-aeo-interactive={interactive ? 'true' : undefined}
+>
   <div class="dpx-shell">
     <div class="dpx-section__head">
       {eyebrow !== undefined && <p class="dpx-section__eyebrow">{eyebrow}</p>}

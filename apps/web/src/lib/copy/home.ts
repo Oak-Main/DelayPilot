@@ -73,7 +73,7 @@ export const home = {
   tells: {
     heading: 'What DelayPilot tells you',
     intro:
-      'Four answers, each one carrying the thing that makes it usable: where it came from, and how confident anyone should be about it.',
+      'DelayPilot organizes every disrupted itinerary into four source-linked answers: flight status with response freshness, a labeled heuristic risk band without uncalibrated percentages, connection slack broken down by component provenance, and versioned passenger-rights rules that may apply based on the facts entered.',
     items: [
       {
         title: 'The status, and how much to trust it',
@@ -217,7 +217,7 @@ export const home = {
   methodologyStrip: {
     heading: 'How this works, in detail',
     intro:
-      'None of the rules above is a slogan. Each one is written down, and each page below says how the thing is actually computed.',
+      'DelayPilot documents every provenance rule, connection-slack formula, regulatory source record, and privacy boundary in plain public specifications rather than marketing slogans. Each page below explains how values are labeled, what data is connected today, and how unknown states fail closed.',
     links: {
       '/methodology/': 'Methodology',
       '/data-sources/': 'Data sources',
@@ -240,7 +240,7 @@ export const home = {
   guidesStrip: {
     heading: 'Guides',
     intro:
-      'Plain-language explanations of the disruptions where a decision costs money, each one sourced and dated.',
+      'DelayPilot publishes plain-language disruption guides covering provenance labels, realistic connection slack, heuristic risk bands, evidence checklists, and airline commitments where a gate decision carries financial consequences. Every published guide displays its last review date and links directly to its governing sources.',
     readMore: 'Read the guide',
   },
 } as const

@@ -50,7 +50,7 @@ export const pages = {
       },
       today: {
         heading: 'What is connected today',
-        body: 'No licensed flight-data provider is connected in this deployment, so live status is unavailable and the lookup says so. The demonstration itinerary shows the finished surface with fixture data behind it.',
+        body: 'No licensed flight-data provider is connected in this deployment, so every live status lookup fails closed and reports the labeled Unavailable state rather than inventing a gate, delay, or arrival estimate. The demonstration itinerary below illustrates the complete interface using synthetic fixture data clearly marked as Demo.',
       },
     },
     disclaimer: disclaimers.flightData,
@@ -326,7 +326,7 @@ export const pages = {
       'Plain-language guides to disruption, refunds, connections, evidence, and the terms airlines use, each one sourced, dated, and reviewed.',
     h1: 'Guides',
     intro:
-      'Written for the moment you need them: short, specific, sourced, and dated. Each guide says when it was last reviewed and links to the official text it is built on.',
+      'DelayPilot guides explain flight provenance labels, realistic connection-slack math, heuristic disruption risk bands, evidence capture, and U.S. airline disruption rules in plain language. Every published guide carries an explicit review date and cites the official regulatory text or internal specification behind each statement.',
     readMore: 'Read the guide',
     reviewedLabel: 'Last reviewed',
   },

@@ -21,6 +21,7 @@
 import { getEntry, render } from 'astro:content'
 
 import ArticleLayout from '../../layouts/ArticleLayout.astro'
+import StatutoryRightsMatrix from '../../components/StatutoryRightsMatrix.astro'
 import {
   entryRobots,
   servedJurisdictions,
@@ -29,6 +30,7 @@ import {
 } from '../../components/routes.ts'
 import { assertNoUnresolvedRuleSlots } from '../../components/rule-slots.ts'
 
+import { ROUTE_AEO_META } from '../../lib/aeo/content.ts'
 import { pages } from '../../lib/copy/pages.ts'
 
 export async function getStaticPaths() {
@@ -61,6 +63,7 @@ const { Content } = await render(article)
 
 const siblings = isIndex ? await servedJurisdictions() : []
 const index = pages.passengerRightsIndex
+const rightsKeyFacts = ROUTE_AEO_META.passengerRightsOverview.keyFacts
 ---
 
 <ArticleLayout
@@ -74,6 +77,8 @@ const index = pages.passengerRightsIndex
   sources={article.data.sources}
   contextSources={article.data.contextSources}
   internalRefs={article.data.internalRefs}
+  keyFacts={rightsKeyFacts}
+  includeArticleSchema={isIndex}
   nav={isIndex ? 'passenger-rights' : `passenger-rights-${article.data.jurisdiction}`}
 >
   <Content />
@@ -96,6 +101,14 @@ const index = pages.passengerRightsIndex
             </ul>
           </Fragment>
         )}
+      </Fragment>
+    )
+  }
+
+  {
+    isIndex && (
+      <Fragment slot="after-body">
+        <StatutoryRightsMatrix idPrefix="pr-rights-matrix" />
       </Fragment>
     )
   }

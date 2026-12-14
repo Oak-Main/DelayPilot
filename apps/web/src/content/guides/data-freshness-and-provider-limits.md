@@ -15,8 +15,8 @@ internalRefs:
   - 'DIRECTIVE.md §16'
   - 'DIRECTIVE.md §28'
   - 'docs/PROVIDER_LICENSING.md'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2027-03-11'
+reviewedAt: '2026-12-14'
+nextReviewDue: '2027-06-12'
 indexable: true
 author: content-editorial-lead
 topics:

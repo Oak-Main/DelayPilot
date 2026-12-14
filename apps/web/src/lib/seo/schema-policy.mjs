@@ -38,6 +38,10 @@ export const SCHEMA_CONTEXT = 'https://schema.org'
 export const ALLOWED_TYPES = Object.freeze([
   'Organization',
   'WebSite',
+  'WebApplication',
+  'FAQPage',
+  'Question',
+  'Answer',
   'ImageObject',
   'Article',
   'ItemList',
@@ -52,12 +56,8 @@ export const ALLOWED_TYPES = Object.freeze([
 export const DEFERRED_TYPES = Object.freeze({
   BreadcrumbList:
     'no page renders a breadcrumb trail; a BreadcrumbList would describe navigation that is not on the page.',
-  FAQPage:
-    'no page renders a question-and-answer block whose text this could byte-match (DIRECTIVE.md §19 permits FAQPage only for visible FAQs).',
-  WebApplication:
-    'the flight lookup reports the provider-unavailable state by design — no licensed provider is connected (AGENTS.md §1.5) — so an application claim would assert a capability that is not shipped.',
   SoftwareApplication:
-    'same as WebApplication, and Google grants the software-app rich result only with offers, aggregateRating and review, every one of which this site is forbidden to fabricate.',
+    'Google grants the software-app rich result only with offers, aggregateRating and review, every one of which this site is forbidden to fabricate.',
 })
 
 /**

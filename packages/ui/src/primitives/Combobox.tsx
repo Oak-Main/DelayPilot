@@ -49,6 +49,7 @@ export interface ComboboxProps extends Omit<
   /** The listbox. Rendered inside the shell so the popup is adjacent to the input in the DOM. */
   readonly children: ReactNode
   readonly className?: string
+  readonly toolparamdescription?: string
 }
 
 export function Combobox({

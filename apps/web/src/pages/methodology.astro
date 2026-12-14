@@ -15,29 +15,43 @@ import PageHeader from '../components/PageHeader.astro'
 import Section from '../components/Section.astro'
 import { rightsCopy } from '../components/pattern-copy.ts'
 
+import { ROUTE_AEO_META } from '../lib/aeo/content.ts'
 import { pages } from '../lib/copy/pages.ts'
 import { demoRightsEuropeanUnion } from '../demo/itinerary.ts'
 
 const page = pages.methodology
+const pageAeo = ROUTE_AEO_META.methodology
 const sections = Object.entries(page.sections)
 ---
 
-<BaseLayout title={page.title} description={page.description} nav="methodology">
-  <PageHeader slot="page-header" title={page.h1} intro={page.intro} />
+<BaseLayout
+  title={page.title}
+  description={page.description}
+  nav="methodology"
+  articleId="methodology"
+>
+  <PageHeader slot="page-header" title={page.h1} intro={page.intro} aeo={pageAeo} />
 
   {
     sections.map(([key, section]) => (
-      <Section heading={section.heading} reveal>
+      <Section
+        id={key.replace(/[A-Z]/g, (m) => `-${m.toLowerCase()}`)}
+        heading={section.heading}
+        reveal
+      >
         <p class="dpx-section__intro">{section.body}</p>
-        {key === 'rights' && (
-          <RightsCard
-            assessment={demoRightsEuropeanUnion}
-            copy={rightsCopy({ demo: true })}
-            headingLevel={3}
-            idPrefix="methodology-eu"
-          />
-        )}
       </Section>
     ))
   }
+
+  <div class="dpx-section" slot="after-article">
+    <div class="dpx-shell">
+      <RightsCard
+        assessment={demoRightsEuropeanUnion}
+        copy={rightsCopy({ demo: true })}
+        headingLevel={3}
+        idPrefix="methodology-eu"
+      />
+    </div>
+  </div>
 </BaseLayout>

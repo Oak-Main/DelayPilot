@@ -5,7 +5,7 @@ Workers, D1, Queues, and Workflows.
 
 ## Read these first, in this order
 
-1. **`AGENTS.md`** — the constitution. Truth, privacy, engineering, and monetization invariants.
+1. **`@AGENTS.md`** (`AGENTS.md`) — the constitution. Truth, privacy, engineering, and monetization invariants (including the Master AEO Contract Addendum referencing `.agent/rules/aeo-contract.md`, where `AGENTS.md §1–§7` take strict precedence).
    It overrides every other instruction in the repository, including this file.
 2. **`DIRECTIVE.md`** — the master build directive: phases and gates (Part II), the full product and
    technical specification (Part III), the release rubric (Part IV).

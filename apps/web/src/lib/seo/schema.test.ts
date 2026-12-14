@@ -112,6 +112,32 @@ describe('the item list', () => {
   })
 })
 
+describe('the web application and FAQ nodes', () => {
+  const graph = pageSchemaGraph({
+    origin,
+    pathname: '/',
+    webApplication: {
+      name: 'DelayPilot',
+      description: 'Track a flight and understand connection risk.',
+      applicationCategory: 'TravelApplication',
+    },
+    faq: [
+      {
+        question: 'Does DelayPilot require a booking code?',
+        answer: 'No. DelayPilot uses only public flight details.',
+      },
+    ],
+  })
+
+  it('emits WebApplication and FAQPage synchronized with visible DOM text', () => {
+    const webApp = graph['@graph'].find((node) => node['@type'] === 'WebApplication')
+    const faqPage = graph['@graph'].find((node) => node['@type'] === 'FAQPage')
+    expect(webApp?.['name']).toBe('DelayPilot')
+    expect(webApp?.['applicationCategory']).toBe('TravelApplication')
+    expect(faqPage?.['@type']).toBe('FAQPage')
+  })
+})
+
 describe('the policy', () => {
   it('refuses a type that is not on the allowlist', () => {
     const findings = validateSchemaNode({

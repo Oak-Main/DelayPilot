@@ -26,6 +26,7 @@ import UsDisruptionUpdate from '../../components/UsDisruptionUpdate.astro'
 import { entryRobots, servedGuides, type GuideEntry } from '../../components/routes.ts'
 import { assertNoUnresolvedRuleSlots } from '../../components/rule-slots.ts'
 
+import { ROUTE_AEO_META } from '../../lib/aeo/content.ts'
 import { pages } from '../../lib/copy/pages.ts'
 
 export async function getStaticPaths() {
@@ -54,13 +55,14 @@ if (article !== undefined) {
 const rendered = article === undefined ? undefined : await render(article)
 const Content = rendered?.Content
 const index = pages.guidesIndex
+const guidesAeo = ROUTE_AEO_META.guidesIndex
 ---
 
 {
   article === undefined || Content === undefined ? (
-    <BaseLayout title={index.title} description={index.description} nav="guides">
-      <PageHeader slot="page-header" title={index.h1} intro={index.intro} />
-      <Section heading={index.h1} intro={index.intro}>
+    <BaseLayout title={index.title} description={index.description} nav="guides" articleId="guides">
+      <PageHeader slot="page-header" title={index.h1} intro={index.intro} aeo={guidesAeo} />
+      <Section id="published-guides" heading="Published guides" interactive>
         <ul class="dpx-card-list">
           {guides.map((guide) => (
             <li class="dpx-entry-card">

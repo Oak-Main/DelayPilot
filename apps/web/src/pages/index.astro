@@ -32,6 +32,8 @@ import { Card, ProvenanceChip, StatusPill } from '@delaypilot/ui'
 import { severityToStatusTone } from '@delaypilot/ui'
 
 import BaseLayout from '../layouts/BaseLayout.astro'
+import AeoFaqSection from '../components/AeoFaqSection.astro'
+import AeoKeyFacts from '../components/AeoKeyFacts.astro'
 import Chronology from '../components/Chronology.astro'
 import DemoCockpit from '../components/DemoCockpit.astro'
 import HeroMotif from '../components/HeroMotif.astro'
@@ -39,14 +41,18 @@ import LookupForm from '../components/LookupForm.astro'
 import ProvenanceLegend from '../components/ProvenanceLegend.astro'
 import RouteGlobe from '../components/RouteGlobe.astro'
 import Section from '../components/Section.astro'
+import WhenToUseDelayPilot from '../components/WhenToUseDelayPilot.astro'
 import { contactRoutesEnabled, servedGuides } from '../components/routes.ts'
 
+import { HOME_FAQ, ROUTE_AEO_META } from '../lib/aeo/content.ts'
 import { chronology } from '../lib/copy/chronology.ts'
 import { cockpit } from '../lib/copy/cockpit.ts'
 import { home } from '../lib/copy/home.ts'
+import { nav } from '../lib/copy/nav.ts'
 import { pages } from '../lib/copy/pages.ts'
 
 const guides = await servedGuides()
+const homeAeo = ROUTE_AEO_META.home
 
 /**
  * `/accessibility/` is emitted only when `PUBLIC_CONTACT_EMAIL` is configured, so the methodology
@@ -59,12 +65,23 @@ const strip = Object.entries(home.methodologyStrip.links).filter(
 const severityTone = severityToStatusTone
 ---
 
-<BaseLayout title={pages.home.title} description={pages.home.description} nav="home">
+<BaseLayout
+  title={pages.home.title}
+  description={pages.home.description}
+  nav="home"
+  articleId="delaypilot-home"
+  schemaWebApplication={{
+    name: nav.brand,
+    description: home.support,
+    applicationCategory: 'TravelApplication',
+  }}
+  schemaFaq={HOME_FAQ}
+>
   {
     /* 2. Hero with the primary lookup. The lookup is visible at 375px without scrolling past
        marketing: the heading, the support line and the form are the first three blocks. */
   }
-  <section class="dpx-hero" aria-labelledby="hero-title">
+  <header class="dpx-hero" aria-labelledby="hero-title">
     <HeroMotif />
     <div class="dpx-shell">
       <div class="dpx-hero__grid">
@@ -98,8 +115,9 @@ const severityTone = severityToStatusTone
       </ul>
 
       <p class="dpx-lookup__note dpx-hero__availability">{home.hero.availabilityNote}</p>
+      <AeoKeyFacts meta={homeAeo} compact />
     </div>
-  </section>
+  </header>
 
   {/* 3. Trust line and source/freshness explanation — the six labels, as the real chips. */}
   <Section heading={home.sources.heading} intro={home.sources.intro} id="provenance" reveal>
@@ -108,9 +126,15 @@ const severityTone = severityToStatusTone
   </Section>
 
   {/* 4. The interactive demo result. */}
-  <Section heading={home.demo.heading} intro={home.demo.intro} id="demonstration">
-    <DemoCockpit />
-  </Section>
+  <div class="dpx-section" id="demonstration" role="region" aria-labelledby="demonstration-title">
+    <div class="dpx-shell">
+      <div class="dpx-section__head">
+        <h2 class="dpx-section__title" id="demonstration-title">{home.demo.heading}</h2>
+        <p class="dpx-section__intro">{home.demo.intro}</p>
+      </div>
+      <DemoCockpit />
+    </div>
+  </div>
 
   {/* 5. What DelayPilot tells you — exactly four tiles. */}
   <Section heading={home.tells.heading} intro={home.tells.intro} id="what-it-tells-you" reveal>
@@ -203,7 +227,17 @@ const severityTone = severityToStatusTone
     <p class="dpx-section__intro">{home.rights.currentVsFuture}</p>
 
     <p class="dpx-lookup__note">{home.rights.disclaimer}</p>
+    <p class="dpx-lookup__note">
+      <a href="/passenger-rights/#air-passenger-rights-frameworks-compared">
+        Compare currently effective U.S. DOT Part 260, EU261/UK261, Canada APPR, and Montreal
+        Convention baselines
+      </a>
+    </p>
   </Section>
+
+  {/* 7b. Conditional decision hook and synchronized FAQ. */}
+  <WhenToUseDelayPilot />
+  <AeoFaqSection items={HOME_FAQ} />
 
   {
     /* 8. Monitoring and alert demonstration. The §28 alert timeline itself is rendered inside the
