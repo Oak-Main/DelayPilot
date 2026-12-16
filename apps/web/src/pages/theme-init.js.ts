@@ -36,9 +36,7 @@ const SOURCE = `(function () {
     if (choice === 'light' || choice === 'dark') {
       document.documentElement.setAttribute('data-theme', choice)
     }
-  } catch (error) {
-    /* Storage unavailable: the system preference in tokens.css is already the right answer. */
-  }
+  } catch {}
 })()
 `
 

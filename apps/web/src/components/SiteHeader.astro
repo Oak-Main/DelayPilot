@@ -20,7 +20,7 @@
  * `PUBLIC_CONTACT_EMAIL`. A menu whose group has no served items is not rendered at all
  * (`AGENTS.md §1.6`).
  */
-import { Icon } from '@delaypilot/ui'
+
 import { nav } from '../lib/copy/nav.ts'
 import InlineSvg from './InlineSvg.astro'
 import ThemeToggle from './ThemeToggle.astro'
@@ -114,7 +114,6 @@ const contactVisible = contactRoutesEnabled
             <li class="dpx-nav__item" data-dp-menu>
               <a class="dpx-nav__link" href={menu.items[0]?.href} data-dp-menu-fallback>
                 {menu.label}
-                <Icon name="chevron-down" decorative className="dpx-nav__marker" />
               </a>
               <button
                 class="dpx-nav__trigger"
@@ -125,7 +124,6 @@ const contactVisible = contactRoutesEnabled
                 data-dp-menu-trigger
               >
                 {menu.label}
-                <Icon name="chevron-down" decorative className="dpx-nav__marker" />
               </button>
               <ul class="dpx-nav__panel" id={`menu-${menu.id}`} hidden data-dp-menu-panel>
                 {menu.items.map((item) => (
@@ -235,6 +233,8 @@ const contactVisible = contactRoutesEnabled
 </dialog>
 
 <script>
+  import './theme-controls'
+  import './transfer-time'
   /* ----------------------------------------------------------------------------------------- */
   /* Mega-nav disclosures.                                                                      */
   /* ----------------------------------------------------------------------------------------- */

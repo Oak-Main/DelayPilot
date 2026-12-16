@@ -1,9 +1,5 @@
 ---
 import Section from './Section.astro'
-interface Props {
-  connection?: boolean
-}
-const { connection = false } = Astro.props
 ---
 
 <Section
@@ -13,12 +9,12 @@ const { connection = false } = Astro.props
   interactive
 >
   <div class="desk">
-    <details open={connection} id="connection-time">
+    <details>
       <summary>Can I reach my next gate?</summary>
-      <div class="steps">
+      <div id="connection-time" class="steps">
         <p>
-          Use the time from your expected arrival at the gate until the next gate closes. Check both
-          times with the airline.
+          Count from arrival at the gate until the next gate closes. Confirm both times with the
+          airline.
         </p>
         <div class="buffer" data-buffer>
           <label
@@ -41,7 +37,7 @@ const { connection = false } = Astro.props
               placeholder="e.g. 30"
             /></label
           >
-          <output>Subtract the transfer time from the time available.</output>
+          <output>Enter both times in minutes.</output>
         </div>
         <p>
           Include getting off the plane, changing terminals, security and any bag recheck. This
@@ -97,102 +93,3 @@ const { connection = false } = Astro.props
     <a href="/data-sources/#october-2026">Compare October 2026 airline records</a>
   </p>
 </Section>
-
-<script>
-  for (const box of document.querySelectorAll('[data-buffer]')) {
-    const fields = box.querySelectorAll('input')
-    const available = fields.item(0)
-    const transfer = fields.item(1)
-    const result = box.querySelector('output')
-    if (!result) continue
-    const update = () => {
-      const difference = available.valueAsNumber - transfer.valueAsNumber
-      if (!available.validity.valid || !transfer.validity.valid) {
-        result.textContent = 'Enter whole minutes from 0 to 1,440.'
-      } else if (!Number.isFinite(difference)) {
-        result.textContent = 'Enter both times in minutes.'
-      } else if (difference === 0) {
-        result.textContent = 'No time to spare. Check with the gate agent.'
-      } else {
-        const duration =
-          Math.abs(difference) + (Math.abs(difference) === 1 ? ' minute' : ' minutes')
-        result.textContent =
-          difference > 0
-            ? duration + ' to spare with these estimates.'
-            : duration + ' short. Ask the airline about alternatives.'
-      }
-    }
-    box.addEventListener('input', update)
-    update()
-  }
-</script>
-<style>
-  .desk {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-    gap: var(--space-12);
-    align-items: start;
-  }
-  details {
-    background: var(--surface-elevated);
-    border: 1px solid var(--border-hairline);
-    border-radius: var(--radius-card);
-    overflow-wrap: anywhere;
-  }
-  details[open] {
-    border-color: var(--border-accent);
-  }
-  summary {
-    cursor: pointer;
-    padding: var(--space-16);
-    font-weight: var(--font-weight-semibold);
-    min-height: var(--target-min);
-  }
-  .steps p,
-  .steps .buffer {
-    margin-bottom: var(--space-12);
-  }
-  .steps {
-    padding: 0 var(--space-16) var(--space-16);
-    color: var(--text-secondary);
-    line-height: 1.55;
-  }
-  ol {
-    padding-inline-start: 1.2em;
-    margin-top: 0;
-  }
-  li + li,
-  label {
-    margin-block-start: var(--space-12);
-  }
-  label,
-  output {
-    display: block;
-    color: var(--text-primary);
-  }
-  input {
-    display: block;
-    margin-top: var(--space-8);
-    width: 100%;
-    min-height: var(--target-min);
-    border-radius: var(--radius-control);
-    background: var(--surface-sunken);
-    border: 1px solid var(--border-hairline);
-    padding: var(--space-8);
-    font: inherit;
-    color: inherit;
-  }
-  output {
-    background: var(--accent-subtle-bg);
-    padding: var(--space-12);
-    border-radius: var(--radius-control);
-    margin-top: var(--space-12);
-    font-weight: var(--font-weight-semibold);
-  }
-  .links {
-    display: flex;
-    gap: var(--space-16);
-    flex-wrap: wrap;
-    margin: var(--space-16) 0 0;
-  }
-</style>

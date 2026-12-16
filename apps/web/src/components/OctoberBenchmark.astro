@@ -20,7 +20,7 @@ const report =
   id="october-2026"
   heading="How U.S. airlines performed in October 2026"
   eyebrow="Historical data · U.S. DOT"
-  intro="These domestic records describe a past month. They cannot tell you whether your flight will arrive on time or your bag will reach its destination."
+  intro="Past U.S. domestic results cannot predict your next flight or bag delivery."
 >
   <div class="benchmark">
     <div tabindex="0" role="region" aria-labelledby="october-2026-title" class="scroll-table">
@@ -60,9 +60,8 @@ const report =
         DOT recorded 142,178 mishandled bags out of 39,008,584 loaded. Lower is better.
       </p>
       <p>
-        Route mix and conditions vary. These tables stay separate from flight status and risk
-        estimates. The report’s oversales figures cover July through September and are excluded
-        here.
+        These figures stay separate from flight status and forecasts. July–September oversales are
+        excluded.
       </p>
       <p>
         <a href={report + '#page=6'}>December 2026 DOT report, page 6 (PDF)</a> · <a
@@ -72,62 +71,3 @@ const report =
     </div>
   </div>
 </Section>
-<style>
-  .scroll-table {
-    min-width: 0;
-    overflow-x: auto;
-  }
-  .benchmark {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
-    align-items: start;
-    gap: var(--space-24);
-  }
-  table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
-    font-variant-numeric: tabular-nums;
-    background: var(--surface-elevated);
-  }
-  th,
-  td {
-    padding: var(--space-12) var(--space-8);
-    text-align: right;
-    border-block-end: 1px solid var(--border-hairline);
-    overflow-wrap: anywhere;
-  }
-  th:first-child,
-  caption {
-    text-align: left;
-    width: 37%;
-  }
-  th:nth-child(2) {
-    width: 25%;
-  }
-  th,
-  caption {
-    font-weight: var(--font-weight-semibold);
-  }
-  caption {
-    width: auto;
-    padding-bottom: var(--space-12);
-  }
-  thead,
-  tfoot {
-    background: var(--accent-subtle-bg);
-    font-weight: var(--font-weight-semibold);
-  }
-  h3 {
-    margin: 0;
-  }
-  p {
-    color: var(--text-secondary);
-    line-height: 1.6;
-  }
-  @media (max-width: 420px) {
-    table {
-      font-size: var(--font-size-14);
-    }
-  }
-</style>
