@@ -1,83 +1,194 @@
 ---
 import Section from './Section.astro'
-interface Props { connection?: boolean }
-const {connection=false} = Astro.props
+interface Props {
+  connection?: boolean
+}
+const { connection = false } = Astro.props
 ---
-<Section heading="What do you need right now?" id="travel-desk" eyebrow="At the airport" interactive>
+
+<Section
+  heading="What do you need right now?"
+  id="travel-desk"
+  eyebrow="At the airport"
+  interactive
+>
   <div class="desk">
     <details open={connection} id="connection-time">
       <summary>Can I reach my next gate?</summary>
       <div class="steps">
-        <p>Use the time from your expected arrival at the gate until the next gate closes. Check both times with the airline.</p>
+        <p>
+          Use the time from your expected arrival at the gate until the next gate closes. Check both
+          times with the airline.
+        </p>
         <div class="buffer" data-buffer>
-          <label>Minutes until gate closes after arrival<input type="number" min="0" max="1440" step="1" inputmode="numeric" placeholder="e.g. 45" /></label>
-          <label>Minutes to get there, including checks<input type="number" min="0" max="1440" step="1" inputmode="numeric" placeholder="e.g. 30" /></label>
+          <label
+            >Minutes until gate closes after arrival<input
+              type="number"
+              min="0"
+              max="1440"
+              step="1"
+              inputmode="numeric"
+              placeholder="e.g. 45"
+            /></label
+          >
+          <label
+            >Minutes to get there, including checks<input
+              type="number"
+              min="0"
+              max="1440"
+              step="1"
+              inputmode="numeric"
+              placeholder="e.g. 30"
+            /></label
+          >
           <output aria-live="polite">Subtract the transfer time from the time available.</output>
         </div>
-        <p>Include getting off the plane, changing terminals, security and any bag recheck. This estimate uses only your entries and cannot predict whether you will board.</p>
-        <a href="/guides/missed-connection-on-one-ticket/">One ticket</a> · <a href="/guides/self-transfer-risk/">Separate tickets</a>
+        <p>
+          Include getting off the plane, changing terminals, security and any bag recheck. This
+          estimate uses only your entries and cannot predict whether you will board.
+        </p>
+        <a href="/guides/minimum-connection-time-vs-realistic-connection/"
+          >Plan a realistic transfer</a
+        >
       </div>
     </details>
     <details>
       <summary>My flight changed or was canceled</summary>
       <div class="steps">
         <ol>
-          <li>Check your operating airline’s app and the gate display. Save the original itinerary and the new times.</li>
-          <li>Ask the airline what changed, which alternatives it offers and whether your bags will follow.</li>
+          <li>
+            Check your operating airline’s app and the gate display. Save the original itinerary and
+            the new times.
+          </li>
+          <li>
+            Ask the airline what changed, which alternatives it offers and whether your bags will
+            follow.
+          </li>
           <li>Compare the options before accepting a new itinerary or voucher. Keep receipts.</li>
         </ol>
-        <a href="/guides/flight-cancelled-what-to-do/">Cancellation guide</a> · <a href="https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard">U.S. airline commitments</a>
+        <a href="/passenger-rights/">Passenger rights</a> · <a
+          href="https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard"
+          >U.S. airline commitments</a
+        >
       </div>
     </details>
     <details>
       <summary>My checked bag is missing</summary>
       <div class="steps">
         <ol>
-          <li>Report the missing bag to your airline as soon as possible. Ask for the report number and tracking link.</li>
-          <li>Save your bag tag, boarding pass and receipts for essentials. Confirm delivery details with the airline.</li>
+          <li>
+            Report the missing bag to your airline as soon as possible. Ask for the report number
+            and tracking link.
+          </li>
+          <li>
+            Save your bag tag, boarding pass and receipts for essentials. Confirm delivery details
+            with the airline.
+          </li>
           <li>Ask the airline about its claim deadlines and the documents it needs.</li>
         </ol>
-        <a href="https://www.transportation.gov/lost-delayed-or-damaged-baggage">U.S. DOT baggage guidance</a> · <a href="/guides/saving-receipts-and-evidence/">What to save</a>
+        <a href="https://www.transportation.gov/lost-delayed-or-damaged-baggage"
+          >U.S. DOT baggage guidance</a
+        > · <a href="/guides/saving-receipts-and-evidence/">What to save</a>
       </div>
     </details>
   </div>
-  <p class="links"><a href="https://nasstatus.faa.gov/">FAA airport conditions</a> <a href="/data-sources/#october-2026">Compare October 2026 airline records</a></p>
+  <p class="links">
+    <a href="https://nasstatus.faa.gov/">FAA airport conditions</a>
+    <a href="/data-sources/#october-2026">Compare October 2026 airline records</a>
+  </p>
 </Section>
 
 <script>
   for (const box of document.querySelectorAll('[data-buffer]')) {
-    const fields=box.querySelectorAll('input')
-    const available=fields.item(0)
-    const transfer=fields.item(1)
-    const result=box.querySelector('output')
-    if(!result) continue
-    const update=()=>{
-      const difference=available.valueAsNumber-transfer.valueAsNumber
+    const fields = box.querySelectorAll('input')
+    const available = fields.item(0)
+    const transfer = fields.item(1)
+    const result = box.querySelector('output')
+    if (!result) continue
+    const update = () => {
+      const difference = available.valueAsNumber - transfer.valueAsNumber
       if (!available.validity.valid || !transfer.validity.valid) {
-        result.textContent='Enter whole minutes from 0 to 1,440.'
+        result.textContent = 'Enter whole minutes from 0 to 1,440.'
       } else if (!Number.isFinite(difference)) {
-        result.textContent='Enter both times in minutes.'
-      } else if (difference===0) {
-        result.textContent='No time to spare. Check with the gate agent.'
+        result.textContent = 'Enter both times in minutes.'
+      } else if (difference === 0) {
+        result.textContent = 'No time to spare. Check with the gate agent.'
       } else {
-        const duration=Math.abs(difference)+(Math.abs(difference)===1?' minute':' minutes')
-        result.textContent=difference>0 ? duration+' to spare with these estimates.' : duration+' short. Ask the airline about alternatives.'
+        const duration =
+          Math.abs(difference) + (Math.abs(difference) === 1 ? ' minute' : ' minutes')
+        result.textContent =
+          difference > 0
+            ? duration + ' to spare with these estimates.'
+            : duration + ' short. Ask the airline about alternatives.'
       }
     }
-    box.addEventListener('input',update)
+    box.addEventListener('input', update)
     update()
   }
 </script>
 <style>
-  .desk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:var(--space-12);align-items:start}
-  details{background:var(--surface-elevated);border:1px solid var(--border-hairline);border-radius:var(--radius-card);overflow-wrap:anywhere}
-  details[open]{border-color:var(--border-accent)}
-  summary{cursor:pointer;padding:var(--space-16);font-weight:var(--font-weight-semibold);min-height:var(--target-min)}
-  .steps{padding:0 var(--space-16) var(--space-16);color:var(--text-secondary);line-height:1.55}
-  ol{padding-inline-start:1.2em;margin-top:0}
-  li+li,label{margin-block-start:var(--space-12)}
-  label,output{display:block;color:var(--text-primary)}
-  input{display:block;margin-top:var(--space-8);width:100%;min-height:var(--target-min);border-radius:var(--radius-control);background:var(--surface-sunken);border:1px solid var(--border-hairline);padding:var(--space-8);font:inherit;color:inherit}
-  output{background:var(--accent-subtle-bg);padding:var(--space-12);border-radius:var(--radius-control);margin-top:var(--space-12);font-weight:var(--font-weight-semibold)}
-  .links{display:flex;gap:var(--space-16);flex-wrap:wrap;margin:var(--space-16) 0 0}
+  .desk {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-12);
+    align-items: start;
+  }
+  details {
+    background: var(--surface-elevated);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-card);
+    overflow-wrap: anywhere;
+  }
+  details[open] {
+    border-color: var(--border-accent);
+  }
+  summary {
+    cursor: pointer;
+    padding: var(--space-16);
+    font-weight: var(--font-weight-semibold);
+    min-height: var(--target-min);
+  }
+  .steps {
+    padding: 0 var(--space-16) var(--space-16);
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  ol {
+    padding-inline-start: 1.2em;
+    margin-top: 0;
+  }
+  li + li,
+  label {
+    margin-block-start: var(--space-12);
+  }
+  label,
+  output {
+    display: block;
+    color: var(--text-primary);
+  }
+  input {
+    display: block;
+    margin-top: var(--space-8);
+    width: 100%;
+    min-height: var(--target-min);
+    border-radius: var(--radius-control);
+    background: var(--surface-sunken);
+    border: 1px solid var(--border-hairline);
+    padding: var(--space-8);
+    font: inherit;
+    color: inherit;
+  }
+  output {
+    background: var(--accent-subtle-bg);
+    padding: var(--space-12);
+    border-radius: var(--radius-control);
+    margin-top: var(--space-12);
+    font-weight: var(--font-weight-semibold);
+  }
+  .links {
+    display: flex;
+    gap: var(--space-16);
+    flex-wrap: wrap;
+    margin: var(--space-16) 0 0;
+  }
 </style>
