@@ -1,0 +1,45 @@
+---
+import Section from './Section.astro'
+// U.S. DOT ATCR, December 2026, pp. 6 and 35. Use only the marketing rows;
+// the indented operating carriers are already included in each network.
+const records=[
+ ['Delta network','86.4%','0.27'],
+ ['United network','83.4%','0.46'],
+ ['JetBlue','81.3%','0.26'],
+ ['Alaska network','79.7%','0.44'],
+ ['American network','78.9%','0.47'],
+ ['Frontier','76.9%','0.45'],
+ ['Allegiant','76.2%','0.15'],
+ ['Southwest','70.2%','0.27'],
+] as const
+const report='https://www.transportation.gov/sites/dot.gov/files/2026-12/December%202026%20ATCR%2012-8-2026.pdf'
+---
+<Section id="october-2026" heading="How U.S. airlines performed in October 2026" eyebrow="Historical data · U.S. DOT" intro="These domestic records describe a past month. They cannot tell you whether your flight will arrive on time or your bag will reach its destination.">
+  <div class="benchmark">
+    <table>
+      <caption>October 2026 · Reporting U.S. marketing carriers</caption>
+      <thead><tr><th scope="col">Airline</th><th scope="col">On time</th><th scope="col">Mishandled per 100 bags</th></tr></thead>
+      <tbody>{records.map(([name,time,bags])=><tr><th scope="row">{name}</th><td>{time}</td><td>{bags}</td></tr>)}</tbody>
+      <tfoot><tr><th scope="row">All reporting</th><td>79.8%</td><td>0.36</td></tr></tfoot>
+    </table>
+    <div>
+      <h3>How to read the numbers</h3>
+      <p>On time means arriving less than 15 minutes after schedule. The percentage uses reported flight operations. A network includes branded codeshare partners.</p>
+      <p>The baggage column counts mishandled bags per 100 bags loaded. Across the eight carriers, DOT recorded 142,178 mishandled bags out of 39,008,584 loaded. Lower is better.</p>
+      <p>Route mix and conditions vary. These tables stay separate from flight status and risk estimates. The report’s oversales figures cover July through September and are excluded here.</p>
+      <p><a href={report+'#page=6'}>December 2026 DOT report, page 6 (PDF)</a> · <a href={report+'#page=35'}>Baggage, page 35</a></p>
+    </div>
+  </div>
+</Section>
+<style>
+.benchmark{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));align-items:start;gap:var(--space-24)}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;background:var(--surface-elevated)}
+th,td{padding:var(--space-12) var(--space-8);text-align:right;border-block-end:1px solid var(--border-hairline);overflow-wrap:anywhere}
+th:first-child,caption{text-align:left;width:37%}
+th:nth-child(2){width:25%}
+th,caption{font-weight:var(--font-weight-semibold)}
+caption{width:auto;padding-bottom:var(--space-12)}
+thead,tfoot{background:var(--accent-subtle-bg);font-weight:var(--font-weight-semibold)}
+h3{margin:0}p{color:var(--text-secondary);line-height:1.6}
+@media(max-width:420px){table{font-size:var(--font-size-14)}}
+</style>

@@ -11,6 +11,7 @@
  * The six provenance labels are rendered as the real chips with their meanings, because this is the
  * page a reader lands on when they want to know what "Stale" means.
  */
+import OctoberBenchmark from '../components/OctoberBenchmark.astro'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import PageHeader from '../components/PageHeader.astro'
 import ProvenanceLegend from '../components/ProvenanceLegend.astro'
@@ -28,6 +29,8 @@ const page = pages.dataSources
   <Section heading={page.sections.today.heading}>
     <p class="dpx-section__intro">{page.sections.today.body}</p>
   </Section>
+
+  <OctoberBenchmark />
 
   <Section heading={page.sections.candidates.heading} reveal>
     <p class="dpx-section__intro">{page.sections.candidates.body}</p>
