@@ -1,0 +1,67 @@
+---
+const carriers = [
+  ['Alaska', 'https://www.alaskaair.com/schedule'],
+  ['Allegiant', 'https://www.allegiantair.com/flight-status'],
+  ['American', 'https://www.aa.com/travelInformation/flights/status'],
+  ['Delta', 'https://www.delta.com/flightstatus/'],
+  ['Frontier', 'https://www.flyfrontier.com/travel/my-trips/flight-status'],
+  ['JetBlue', 'https://www.jetblue.com/flight-tracker-and-status'],
+  ['Southwest', 'https://www.southwest.com/air/flight-status/'],
+  ['United', 'https://www.united.com/en/us/flightstatus'],
+] as const
+---
+
+<div class="direct" id="official-flight-status">
+  <p>Live status is unavailable here. Check directly with the airline operating your flight.</p>
+  <details>
+    <summary>Open an airline’s flight tracker</summary>
+    <ul>
+      {
+        carriers.map(([name, url]) => (
+          <li>
+            <a href={url} referrerpolicy="no-referrer">
+              {name}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p>
+      Enter your flight number and date on the airline’s site. If the tracker is unavailable, check
+      the airline’s app or airport display.
+    </p>
+  </details>
+</div>
+<style>
+  .direct {
+    margin-block: var(--space-12);
+    padding: var(--space-12);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+    background: var(--surface-elevated);
+    color: var(--text-primary);
+    line-height: 1.5;
+  }
+  summary {
+    padding-block: var(--space-12);
+    cursor: pointer;
+    font-weight: var(--font-weight-semibold);
+    min-height: var(--target-min);
+  }
+  ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+    padding: 0;
+    margin: 0 0 var(--space-12);
+  }
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--target-min);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+  }
+</style>

@@ -37,6 +37,7 @@ import {
   LoadingBlock,
 } from '../../../../packages/ui/src/patterns/index.ts'
 import { disclaimers } from '../lib/copy/disclaimers.ts'
+import AirlineLinks from './AirlineLinks.astro'
 import { lookup } from '../lib/copy/lookup.ts'
 
 interface Props {
@@ -50,6 +51,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
 
 <div class="dpx-lookup" id="track-a-flight" tabindex="-1">
   <Heading class="dpx-lookup__title" id="lookup-title">{lookup.heading}</Heading>
+  <AirlineLinks />
   <p class="dpx-lookup__intro">{lookup.intro}</p>
 
   <form
@@ -148,6 +150,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
         <ProvenanceChip kind="unavailable" />
         <p class="dpx-lookup__note">{lookup.states.providerUnavailable}</p>
         <p class="dpx-lookup__note">{lookup.states.providerUnavailableNextStep}</p>
+        <a href="#official-flight-status">Airline flight trackers</a>
         <p class="dpx-lookup__actions">
           <a class="dp-button dp-button--secondary" href="#demonstration">
             {lookup.demoShortcut.label}

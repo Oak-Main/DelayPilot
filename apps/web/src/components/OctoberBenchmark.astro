@@ -23,30 +23,37 @@ const report =
   intro="These domestic records describe a past month. They cannot tell you whether your flight will arrive on time or your bag will reach its destination."
 >
   <div class="benchmark">
-    <table>
-      <caption>October 2026 · Reporting U.S. marketing carriers</caption>
-      <thead
-        ><tr
-          ><th scope="col">Airline</th><th scope="col">On time</th><th scope="col"
-            >Mishandled per 100 bags</th
-          ></tr
-        ></thead
-      >
-      <tbody
-        >{
-          records.map(([name, time, bags]) => (
-            <tr>
-              <>
-                <th scope="row">{name}</th>
-                <td>{time}</td>
-                <td>{bags}</td>
-              </>
-            </tr>
-          ))
-        }</tbody
-      >
-      <tfoot><tr><th scope="row">All reporting</th><td>79.8%</td><td>0.36</td></tr></tfoot>
-    </table>
+    <div
+      tabindex="0"
+      role="region"
+      aria-label="October 2026 domestic airline comparison"
+      class="scroll-table"
+    >
+      <table>
+        <caption>October 2026 · Reporting U.S. marketing carriers</caption>
+        <thead
+          ><tr
+            ><th scope="col">Airline</th><th scope="col">On time</th><th scope="col"
+              >Mishandled per 100 bags</th
+            ></tr
+          ></thead
+        >
+        <tbody
+          >{
+            records.map(([name, time, bags]) => (
+              <tr>
+                <>
+                  <th scope="row">{name}</th>
+                  <td>{time}</td>
+                  <td>{bags}</td>
+                </>
+              </tr>
+            ))
+          }</tbody
+        >
+        <tfoot><tr><th scope="row">All reporting</th><td>79.8%</td><td>0.36</td></tr></tfoot>
+      </table>
+    </div>
     <div>
       <h3>How to read the numbers</h3>
       <p>
@@ -71,6 +78,10 @@ const report =
   </div>
 </Section>
 <style>
+  .scroll-table {
+    min-width: 0;
+    overflow-x: auto;
+  }
   .benchmark {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));

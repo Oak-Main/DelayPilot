@@ -41,7 +41,7 @@ const { connection = false } = Astro.props
               placeholder="e.g. 30"
             /></label
           >
-          <output aria-live="polite">Subtract the transfer time from the time available.</output>
+          <output>Subtract the transfer time from the time available.</output>
         </div>
         <p>
           Include getting off the plane, changing terminals, security and any bag recheck. This
@@ -147,6 +147,10 @@ const { connection = false } = Astro.props
     padding: var(--space-16);
     font-weight: var(--font-weight-semibold);
     min-height: var(--target-min);
+  }
+  .steps p,
+  .steps .buffer {
+    margin-bottom: var(--space-12);
   }
   .steps {
     padding: 0 var(--space-16) var(--space-16);
