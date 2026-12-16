@@ -31,6 +31,7 @@
 import { Card, ProvenanceChip, StatusPill } from '@delaypilot/ui'
 import { severityToStatusTone } from '@delaypilot/ui'
 
+import TravelDesk from '../components/TravelDesk.astro'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import AeoFaqSection from '../components/AeoFaqSection.astro'
 import AeoKeyFacts from '../components/AeoKeyFacts.astro'
@@ -90,6 +91,8 @@ const severityTone = severityToStatusTone
           <p class="dpx-hero__support">{home.hero.intro}</p>
 
           <p class="dpx-hero__ctas">
+            <a class="dp-button dp-button--secondary" href="#travel-desk">Get help at the airport</a
+            >
             <a class="dp-button dp-button--primary" href="#track-a-flight" data-dp-focus-lookup>
               {home.ctas.primary}
             </a>
@@ -118,6 +121,8 @@ const severityTone = severityToStatusTone
       <AeoKeyFacts meta={homeAeo} compact />
     </div>
   </header>
+
+  <TravelDesk />
 
   {/* 3. Trust line and source/freshness explanation — the six labels, as the real chips. */}
   <Section heading={home.sources.heading} intro={home.sources.intro} id="provenance" reveal>

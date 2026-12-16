@@ -1,0 +1,162 @@
+#travel-desk {
+  .desk {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--space-12);
+    align-items: start;
+  }
+  details {
+    background: var(--surface-elevated);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-card);
+    overflow-wrap: anywhere;
+  }
+  details[open] {
+    border-color: var(--border-accent);
+  }
+  summary {
+    cursor: pointer;
+    padding: var(--space-16);
+    font-weight: var(--font-weight-semibold);
+    min-height: var(--target-min);
+  }
+  .steps p,
+  .steps .buffer {
+    margin-bottom: var(--space-12);
+  }
+  .steps {
+    padding: 0 var(--space-16) var(--space-16);
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  ol {
+    padding-inline-start: 1.2em;
+    margin-top: 0;
+  }
+  li + li,
+  label {
+    margin-block-start: var(--space-12);
+  }
+  label,
+  output {
+    display: block;
+    color: var(--text-primary);
+  }
+  input {
+    display: block;
+    margin-top: var(--space-8);
+    width: 100%;
+    min-height: var(--target-min);
+    border-radius: var(--radius-control);
+    background: var(--surface-sunken);
+    border: 1px solid var(--border-hairline);
+    padding: var(--space-8);
+    font: inherit;
+    color: inherit;
+  }
+  output {
+    background: var(--accent-subtle-bg);
+    padding: var(--space-12);
+    border-radius: var(--radius-control);
+    margin-top: var(--space-12);
+    font-weight: var(--font-weight-semibold);
+  }
+  .links {
+    display: flex;
+    gap: var(--space-16);
+    flex-wrap: wrap;
+    margin: var(--space-16) 0 0;
+  }
+}
+#october-2026 {
+  .scroll-table {
+    min-width: 0;
+    overflow-x: auto;
+  }
+  .benchmark {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    align-items: start;
+    gap: var(--space-24);
+  }
+  table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+    background: var(--surface-elevated);
+  }
+  th,
+  td {
+    padding: var(--space-12) var(--space-8);
+    text-align: right;
+    border-block-end: 1px solid var(--border-hairline);
+    overflow-wrap: anywhere;
+  }
+  th:first-child,
+  caption {
+    text-align: left;
+    width: 37%;
+  }
+  th:nth-child(2) {
+    width: 25%;
+  }
+  th,
+  caption {
+    font-weight: var(--font-weight-semibold);
+  }
+  caption {
+    width: auto;
+    padding-bottom: var(--space-12);
+  }
+  thead,
+  tfoot {
+    background: var(--accent-subtle-bg);
+    font-weight: var(--font-weight-semibold);
+  }
+  h3 {
+    margin: 0;
+  }
+  p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+  @media (max-width: 420px) {
+    table {
+      font-size: var(--font-size-14);
+    }
+  }
+}
+#official-flight-status {
+  & {
+    margin-block: var(--space-12);
+    padding: var(--space-12);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+    background: var(--surface-elevated);
+    color: var(--text-primary);
+    line-height: 1.5;
+  }
+  summary {
+    padding-block: var(--space-12);
+    cursor: pointer;
+    font-weight: var(--font-weight-semibold);
+    min-height: var(--target-min);
+  }
+  ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+    padding: 0;
+    margin: 0 0 var(--space-12);
+  }
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--target-min);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+  }
+}

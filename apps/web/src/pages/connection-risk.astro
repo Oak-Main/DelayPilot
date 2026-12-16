@@ -46,6 +46,10 @@ const minutesOf = (value: Maybe<number>): number | null => (value.known ? value.
 <BaseLayout title={page.title} description={page.description} nav="connection-risk">
   <PageHeader slot="page-header" title={page.h1} intro={page.intro} />
 
+  <p class="dpx-shell dpx-lookup__note">
+    <a href="/#connection-time">Calculate time between gates</a>
+  </p>
+
   <Section heading={page.sections.decomposition.heading} reveal>
     <p class="dpx-section__intro">{page.sections.decomposition.body}</p>
     <ConnectionCockpit

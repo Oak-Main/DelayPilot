@@ -38,6 +38,10 @@ const TONE = {
 <BaseLayout title={page.title} description={page.description} nav="delay-risk">
   <PageHeader slot="page-header" title={page.h1} intro={page.intro} />
 
+  <p class="dpx-shell dpx-lookup__note">
+    <a href="/#travel-desk">Get help at the airport</a>
+  </p>
+
   <Section heading={page.sections.whyABand.heading} reveal>
     <p class="dpx-section__intro">{page.sections.whyABand.body}</p>
     <p><ProvenanceChip kind="heuristic" freshness={unavailableReasons.noCalibratedModel.fact} /></p>

@@ -1,0 +1,95 @@
+---
+import Section from './Section.astro'
+---
+
+<Section
+  heading="What do you need right now?"
+  id="travel-desk"
+  eyebrow="At the airport"
+  interactive
+>
+  <div class="desk">
+    <details>
+      <summary>Can I reach my next gate?</summary>
+      <div id="connection-time" class="steps">
+        <p>
+          Count from arrival at the gate until the next gate closes. Confirm both times with the
+          airline.
+        </p>
+        <div class="buffer" data-buffer>
+          <label
+            >Minutes until gate closes after arrival<input
+              type="number"
+              min="0"
+              max="1440"
+              step="1"
+              inputmode="numeric"
+              placeholder="e.g. 45"
+            /></label
+          >
+          <label
+            >Minutes to get there, including checks<input
+              type="number"
+              min="0"
+              max="1440"
+              step="1"
+              inputmode="numeric"
+              placeholder="e.g. 30"
+            /></label
+          >
+          <output>Enter both times in minutes.</output>
+        </div>
+        <p>
+          Include getting off the plane, changing terminals, security and any bag recheck. This
+          estimate uses only your entries and cannot predict whether you will board.
+        </p>
+        <a href="/guides/minimum-connection-time-vs-realistic-connection/"
+          >Plan a realistic transfer</a
+        >
+      </div>
+    </details>
+    <details>
+      <summary>My flight changed or was canceled</summary>
+      <div class="steps">
+        <ol>
+          <li>
+            Check your operating airline’s app and the gate display. Save the original itinerary and
+            the new times.
+          </li>
+          <li>
+            Ask the airline what changed, which alternatives it offers and whether your bags will
+            follow.
+          </li>
+          <li>Compare the options before accepting a new itinerary or voucher. Keep receipts.</li>
+        </ol>
+        <a href="/passenger-rights/">Passenger rights</a> · <a
+          href="https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard"
+          >U.S. airline commitments</a
+        >
+      </div>
+    </details>
+    <details>
+      <summary>My checked bag is missing</summary>
+      <div class="steps">
+        <ol>
+          <li>
+            Report the missing bag to your airline as soon as possible. Ask for the report number
+            and tracking link.
+          </li>
+          <li>
+            Save your bag tag, boarding pass and receipts for essentials. Confirm delivery details
+            with the airline.
+          </li>
+          <li>Ask the airline about its claim deadlines and the documents it needs.</li>
+        </ol>
+        <a href="https://www.transportation.gov/lost-delayed-or-damaged-baggage"
+          >U.S. DOT baggage guidance</a
+        > · <a href="/guides/saving-receipts-and-evidence/">What to save</a>
+      </div>
+    </details>
+  </div>
+  <p class="links">
+    <a href="https://nasstatus.faa.gov/">FAA airport conditions</a>
+    <a href="/data-sources/#october-2026">Compare October 2026 airline records</a>
+  </p>
+</Section>
