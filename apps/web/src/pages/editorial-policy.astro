@@ -64,6 +64,7 @@ import PageHeader from '../components/PageHeader.astro'
  */
 import { nav } from '../lib/copy/nav.ts'
 import { pages } from '../lib/copy/pages.ts'
+import { contactEmail } from '../components/routes.ts'
 
 const title = 'Editorial policy — DelayPilot'
 const description =
@@ -437,11 +438,19 @@ const workflow = [
           </li>
         </ul>
 
-        <p>
-          DelayPilot publishes no contact address today, so there is currently no route for a reader
-          to report an error. That is a gap, it is stated rather than papered over, and this page
-          will name the address on the day one exists.
-        </p>
+        {
+          contactEmail === undefined ? (
+            <p>
+              No contact email is configured for this build yet, so there is currently no email route
+              for a reader to report an error. That is a gap, it is stated rather than papered over,
+              and this page will name the address as soon as the build has one.
+            </p>
+          ) : (
+            <p>
+              To report an error, email <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+            </p>
+          )
+        }
 
         <h2>How this writing is produced</h2>
 
