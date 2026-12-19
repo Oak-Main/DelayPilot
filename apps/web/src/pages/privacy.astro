@@ -62,6 +62,8 @@ import PageHeader from '../components/PageHeader.astro'
  */
 import { nav } from '../lib/copy/nav.ts'
 import { pages } from '../lib/copy/pages.ts'
+import { operator } from '../lib/copy/operator.ts'
+import { contactEmail } from '../components/routes.ts'
 
 const title = 'Privacy — DelayPilot'
 const description =
@@ -317,10 +319,22 @@ const REVIEWED_AT = '2026-09-26'
         <h2>Reaching us about this page</h2>
 
         <p>
-          DelayPilot publishes no contact address today. Printing one that nobody monitors would be
-          worse than saying so: there is currently no address to write to about this page, and this
-          page will name one on the day it exists.
+          DelayPilot is operated by {operator.legalName}, {operator.postalAddress}.
         </p>
+
+        {
+          contactEmail === undefined ? (
+            <p>
+              No contact email is configured for this build yet, so for now the postal address above
+              is the only way to write to us about this page or about your data.
+            </p>
+          ) : (
+            <p>
+              For a question about this page or a request about your data, email{' '}
+              <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+            </p>
+          )
+        }
 
         <h2>{pages.policy.relatedHeading}</h2>
 

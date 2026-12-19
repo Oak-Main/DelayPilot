@@ -20,10 +20,10 @@
  * that reformatting cannot reflow them, and they are not paraphrasable: AGENTS.md §7 requires
  * escalation rather than an edit if one reads badly.
  *
- * The liability and governing-law section is deliberately unwritten. Naming a jurisdiction the
- * operator has not designated would be an invented fact (AGENTS.md §1.1), and a limitation of
- * liability that no lawyer has read is worth less than the honesty of saying so. Human legal review
- * of this page is Blocked (external).
+ * Governing law and the operator are now stated: the operator designated both on 2026-12-19
+ * (apps/web/src/lib/copy/operator.ts). The limitation of liability is still deliberately unwritten:
+ * a liability clause that no lawyer has read is worth less than the honesty of saying so. Human
+ * legal review of that clause is Blocked (external).
  *
  * THE NAME OF THIS DOCUMENT. It is "Terms of use" — in the title, in the h1, and in every sentence
  * on the five policy pages that names it. The footer calls the same route "Terms"
@@ -45,6 +45,7 @@ import { results } from '../lib/copy/results.ts'
  */
 import { nav } from '../lib/copy/nav.ts'
 import { pages } from '../lib/copy/pages.ts'
+import { operator } from '../lib/copy/operator.ts'
 
 const title = 'Terms of use — DelayPilot'
 const description =
@@ -224,15 +225,25 @@ const DEMO_LABEL = results.demo
           with its operation for other readers.
         </p>
 
-        <h2>Liability and governing law</h2>
+        <h2>Who operates DelayPilot</h2>
 
         <p>
-          <strong>This section is deliberately incomplete.</strong> The operator has not yet designated
-          a governing jurisdiction, and no limitation of liability has been through legal review. Rather
-          than copy a clause from elsewhere and present it as agreed, DelayPilot states the position plainly:
-          no such clause is asserted here, and nothing on this page is intended to remove a consumer protection
-          that the law of your country gives you. This section will be written once a jurisdiction is
-          designated and a lawyer has reviewed the result.
+          DelayPilot is operated by {operator.legalName}, {operator.postalAddress}. "We" and "us" on
+          this page mean that company.
+        </p>
+
+        <h2>Governing law and liability</h2>
+
+        <p>
+          These terms are governed by the laws of {operator.governingLaw}, without regard to its
+          conflict-of-law rules. Nothing on this page is intended to remove a consumer protection
+          that the law of your own country gives you.
+        </p>
+
+        <p>
+          No limitation of liability is asserted here. None has been through legal review yet, and
+          rather than copy a clause from elsewhere and present it as agreed, this page says so
+          plainly. That paragraph will be written once a lawyer has reviewed it.
         </p>
 
         <h2>Changes to these terms</h2>
