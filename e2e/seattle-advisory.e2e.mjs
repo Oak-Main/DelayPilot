@@ -2,7 +2,9 @@ import { test, expect } from './harness.mjs'
 
 const advisory = '/guides/seattle-weather-waivers-2026-12-21/'
 
-test('dated Seattle advisory separates carrier terms and remains discoverable', async ({ page }) => {
+test('dated Seattle advisory separates carrier terms and remains discoverable', async ({
+  page,
+}) => {
   await page.goto('/guides/')
   await page
     .getByRole('link', { name: 'Seattle weather waivers: Alaska and Delta, December 21, 2026' })
