@@ -336,3 +336,11 @@ badge, logo, or claimed partnership on a user-facing surface (`AGENTS.md §1.4`)
 5. **Fail closed.** An unverified source, an expired rule set, a missing licence, or an undefined
    cache window degrades to a designed, labelled state. Production readiness fails rather than
    quietly serving fixtures.
+
+## December 21, 2026 – Dated Seattle waiver sources
+
+The three Seattle records in registry version 2026-12-21.1 support the dated advisory at
+`/guides/seattle-weather-waivers-2026-12-21/` only. Alaska and Delta are primary sources for their own voluntary waiver terms. The Port
+of Seattle statement is operational context. The sources were checked December 21, 2026 and are
+attributed in the article. This is manually reviewed editorial content with no runtime provider
+integration or cache window. It supplies no flight-instance status and activates no rights rule set.

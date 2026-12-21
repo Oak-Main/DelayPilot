@@ -375,6 +375,22 @@ Two kinds of number, two kinds of headroom.
 `routeCount` is the only floor in the manifest, and it exists because a build that emits fewer
 routes than it did is the cheapest possible way to make every byte budget pass.
 
+**December 21, 2026 — owner-approved dated advisory route.** The table above records the
+original 20-route measurement. A comparison of the frozen production-origin builds of
+`2d13cde` (21 routes) and `9c142e5` (22 routes), using Node 24.23.0 and the same
+`measureDist` gzip model, records the following intentional expansion:
+
+- New advisory document: 7,035 B gz; existing homepage discovery link: +151 B gz;
+  existing guides index discovery link: +134 B gz.
+- Aggregate HTML: 174,955 → 182,275 B gz, an increase of 7,320 B. Raise the ceiling
+  from 175,000 to 182,320 B, retaining exactly 45 B of measured headroom.
+- Aggregate build: 292,751 → 300,071 B gz, an increase of 7,320 B. Raise the ceiling
+  from 300,000 to 307,320 B, retaining exactly 7,249 B of measured headroom.
+
+The owner explicitly approved this measured route-count-only adjustment and release.
+No per-route ceiling, shared-resource limit, accessibility threshold, or test requirement
+changes. These are the only two budget changes.
+
 `inlineExecutableScripts` counts `<script>` elements with a body whose `type` is empty, `module`,
 `text/javascript`, `application/javascript` or `importmap`. An inline `application/ld+json` data
 block is **not** counted: it is not executable, search engines require it in the page, and its

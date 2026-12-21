@@ -1314,6 +1314,97 @@
         "{{rule:us:refund.triggers}}"
       ],
       "blocker": "source-unreachable-no-egress"
+    },
+    {
+      "slug": "guides/seattle-weather-waivers-2026-12-21",
+      "status": "published",
+      "sources": ["alaska-seattle-weather-2026-12-21", "delta-seattle-weather-2026-12-21"],
+      "contextSources": ["port-seattle-recovery-2026-12-20"],
+      "internalRefs": [],
+      "externalClaims": [
+        {
+          "claim": "Alaska applies its waiver to Alaska-issued 027 stock bought through December 20, for travel to or from SEA December 20–22.",
+          "sourceId": "alaska-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Ticket purchase cutoff, original travel, ticket stock."
+        },
+        {
+          "claim": "Alaska requires change or cancellation before original departure, with eligible same-cabin replacement travel completed by December 25. Additional taxes may apply.",
+          "sourceId": "alaska-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Exception Policy; travel completion and tax conditions."
+        },
+        {
+          "claim": "Alaska limits replacement flights to Alaska, Hawaiian, Horizon or SkyWest sold as Alaska flights and refers third-party purchases to the seller.",
+          "sourceId": "alaska-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Exception Policy; booking carrier and third-party purchase terms."
+        },
+        {
+          "claim": "Alaska lists no-fee changes and wallet or credit-certificate voluntary cancellation options for specified nonrefundable and award fares.",
+          "sourceId": "alaska-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Exception Policy; traveler options."
+        },
+        {
+          "claim": "Delta applies the waiver to tickets issued through December 19, for SEA to/from/through travel December 20–21.",
+          "sourceId": "delta-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Affected cities, impacted dates, Terms and Conditions."
+        },
+        {
+          "claim": "Delta requires the change and replacement departure by December 24; same-cabin relief is subject to inventory terms and fare differences can apply to new origins/destinations or travel outside the window.",
+          "sourceId": "delta-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Manage Your Trip and Terms and Conditions."
+        },
+        {
+          "claim": "Delta lists cancellation for future eCredit and states calendar dates without a cutoff hour or time zone.",
+          "sourceId": "delta-seattle-weather-2026-12-21",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "Manage Your Trip, new departure and change dates."
+        },
+        {
+          "claim": "Port of Seattle reported December 20 that runway operations were resuming and flight schedules remained affected.",
+          "sourceId": "port-seattle-recovery-2026-12-20",
+          "evidenceClass": "secondary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-21T18:08:47Z",
+          "provision": "December 20 airport operations statement."
+        }
+      ],
+      "ruleSlots": [],
+      "blocker": null
     }
   ]
 }

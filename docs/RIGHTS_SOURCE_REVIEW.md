@@ -460,3 +460,13 @@ noindex, awaiting the owner's I-6 promotion) remain exactly as they were.
 ## December 13, 2026 – US flight disruption guide
 
 Reviewed the DOT cancellation and delay dashboard and its refund guidance, Federal Register documents 2026-18040, 2026-21058, and 2026-13675. Section 511(b) covers reporting for flights from January 1, 2027, with a February 1, 2027 effective date. The separate renumbering enforcement notice expires July 7, 2027 and requires successful rebooking without a significant change or delay. These source checks support the guide’s reporting and enforcement update. Next review January 12, 2027.
+
+## December 21, 2026 – Seattle dated weather advisory
+
+Reviewer: GPT/Codex, acting under the explicit owner authorization for the dated advisory. Checked official pages at 2026-12-21T18:08:47Z.
+
+- Alaska traveler advisory: https://www.alaskaair.com/content/advisories/travel-advisories. Opened and read the Seattle Weather exception, including the ticket issuance restriction, original dates, change/cancel requirement, completion deadline, same-cabin conditions, taxes and voluntary cancellation options.
+- Delta traveler advisory: https://www.delta.com/us/en/advisories/weather-alerts/seattle-weather-flexibility. Opened and read the impacted dates, ticket issue cutoff, change and replacement-departure deadlines, booking conditions and eCredit option. The separately dated agent bulletin returned an error on this review; the traveler notice supplies the terms used here.
+- Port of Seattle: https://portseattle.org/news/sea-operations-recovering-after-winter-weather-event. Opened the December 20 statement; runway operations were resuming while flight schedules remained affected. Airport context only.
+
+The entries in the claim map apply to this dated carrier advisory only. The published guide records a snapshot, remains outside the search index and sitemap, and identifies the end of both waiver windows. Editorial review due December 24, 2026. The owner expressly authorized this dated publication in the December 21 DelayPilot handoff.
