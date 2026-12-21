@@ -881,6 +881,25 @@
       ],
       "claimCount": 9,
       "unsourcedClaimCount": 0
+    },
+    {
+      "slug": "guides/seattle-weather-waivers-2026-12-21",
+      "path": "apps/web/src/content/guides/seattle-weather-waivers-2026-12-21.md",
+      "route": "/guides/seattle-weather-waivers-2026-12-21/",
+      "pageType": "guide",
+      "status": "published",
+      "indexable": false,
+      "servedThisBuild": true,
+      "inSitemap": false,
+      "reviewedAt": "2026-12-21",
+      "nextReviewDue": "2026-12-24",
+      "sources": ["alaska-seattle-weather-2026-12-21", "delta-seattle-weather-2026-12-21"],
+      "contextSources": ["port-seattle-recovery-2026-12-20"],
+      "internalRefs": [],
+      "ruleSetRefs": [],
+      "ruleSlots": [],
+      "claimCount": 8,
+      "unsourcedClaimCount": 0
     }
   ]
 }
