@@ -1,5 +1,7 @@
 # Dependencies
 node_modules/
+# This is a pnpm workspace: an npm lockfile at the root only goes stale and raises alerts.
+/package-lock.json
 .pnpm-store/
 
 # Build output

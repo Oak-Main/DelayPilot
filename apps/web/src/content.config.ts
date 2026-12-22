@@ -78,7 +78,7 @@ const base = z.object({
  */
 const cited = base.refine(
   (entry) => entry.sources.length > 0 || (entry.internalRefs?.length ?? 0) > 0,
-  { message: 'An entry with no `sources` must list at least one `internalRefs` entry.' },
+  { error: 'An entry with no `sources` must list at least one `internalRefs` entry.' },
 )
 
 const guides = defineCollection({
@@ -91,7 +91,7 @@ const passengerRights = defineCollection({
   schema: base
     .extend({ jurisdiction: z.enum(jurisdictions) })
     .refine((entry) => entry.sources.length > 0 || (entry.internalRefs?.length ?? 0) > 0, {
-      message: 'An entry with no `sources` must list at least one `internalRefs` entry.',
+      error: 'An entry with no `sources` must list at least one `internalRefs` entry.',
     }),
 })
 
