@@ -470,3 +470,21 @@ Reviewer: GPT/Codex, acting under the explicit owner authorization for the dated
 - Port of Seattle: https://portseattle.org/news/sea-operations-recovering-after-winter-weather-event. Opened the December 20 statement; runway operations were resuming while flight schedules remained affected. Airport context only.
 
 The entries in the claim map apply to this dated carrier advisory only. The published guide records a snapshot, remains outside the search index and sitemap, and identifies the end of both waiver windows. Editorial review due December 24, 2026. The owner expressly authorized this dated publication in the December 21 DelayPilot handoff.
+
+## December 22, 2026 – Holiday weather advisory, four carriers
+
+Reviewer: Claude, acting under the explicit owner authorization for the dated advisory. Official pages
+read 2026-12-22 (about 18:13Z):
+
+- American: https://www.aa.com/i18n/travel-info/travel-alerts.html. DFW and East Coast notices, both
+  "current as of December 21". The owner's handoff reported that American's page versions disagreed on
+  whether the DFW replacement window starts December 21 or 22. The page read here said December 21;
+  the guide publishes only the December 25 end date and asks the reader to confirm the start.
+- Delta: the Northeast/Mid-Atlantic and Southeast/Midwest traveler notices. Agency bulletins were not
+  opened in this review.
+- JetBlue: https://www.jetblue.com/travel-alerts, last updated December 22, 11:00am ET.
+- Southwest: https://www.southwest.com/travel-advisory/.
+
+United lists an East Coast waiver, but its full eligibility terms were not retrieved, so the guide
+names only the four carriers above. The guide is noindex, out of the sitemap, and due for review
+December 24, 2026. The December 21 Seattle record is unchanged. No refund logic or rule set changed.

@@ -1405,6 +1405,113 @@
       ],
       "ruleSlots": [],
       "blocker": null
+    },
+    {
+      "slug": "guides/holiday-weather-waivers-2026-12-22",
+      "status": "published",
+      "sources": [
+        "american-weather-2026-12-22",
+        "delta-northeast-weather-2026-12-22",
+        "delta-southeast-midwest-weather-2026-12-22",
+        "jetblue-weather-2026-12-22",
+        "southwest-weather-2026-12-22"
+      ],
+      "contextSources": [],
+      "internalRefs": [],
+      "externalClaims": [
+        {
+          "claim": "American’s DFW and East Coast waivers require a ticket bought by December 20, unchanged origin and destination, and the same cabin or payment of the difference.",
+          "sourceId": "american-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Both notices, waiver conditions."
+        },
+        {
+          "claim": "American DFW: travel December 22, change booked by December 22, replacement travel through December 25.",
+          "sourceId": "american-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Dallas-Fort Worth notice."
+        },
+        {
+          "claim": "American East Coast: listed airports, travel December 23–24, change by December 24, replacement December 22–27.",
+          "sourceId": "american-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "U.S. East Coast notice."
+        },
+        {
+          "claim": "Delta Northeast and Mid-Atlantic: listed airports, travel December 23–24, issued by December 21, change and new departure by December 27.",
+          "sourceId": "delta-northeast-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Affected cities, dates, terms."
+        },
+        {
+          "claim": "Delta Southeast and Midwest: listed airports, travel December 23–24, issued by December 21, change and new departure by December 27.",
+          "sourceId": "delta-southeast-midwest-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Affected cities, dates, terms."
+        },
+        {
+          "claim": "Delta states same-cabin fare-difference relief with booking-class and origin or destination conditions, and an eCredit for cancellation.",
+          "sourceId": "delta-northeast-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Manage Your Trip; Terms and Conditions."
+        },
+        {
+          "claim": "JetBlue: 18 listed airports, December 24 travel booked before December 21, change before departure for travel through December 30, fees and fare differences waived, refund option for cancelled flights.",
+          "sourceId": "jetblue-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "East Coast storm fee waiver."
+        },
+        {
+          "claim": "Southwest: listed airports and dates, rebooking or standby within 14 days between the original city pair without a change in airfare.",
+          "sourceId": "southwest-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Rebooking eligibility in each section."
+        },
+        {
+          "claim": "Southwest says a refund may be available if it cancels or significantly delays the flight and the customer cancels as a result.",
+          "sourceId": "southwest-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "provision": "Refund eligibility in each section."
+        }
+      ],
+      "ruleSlots": [],
+      "blocker": null
     }
   ]
 }

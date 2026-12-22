@@ -391,6 +391,18 @@ The owner explicitly approved this measured route-count-only adjustment and rele
 No per-route ceiling, shared-resource limit, accessibility threshold, or test requirement
 changes. These are the only two budget changes.
 
+**December 22, 2026 — owner-approved dated advisory route (holiday weather waivers).**
+Measured with `scripts/perf/check-budgets.mjs --json`, Node 22.24.0, on main `68f7219`
+(22 routes) and on the advisory change (23 routes):
+
+- New advisory document 6,291 B gz; the rest of the growth is the homepage and guides index
+  discovery links.
+- Aggregate HTML: 179,795 → 186,297 B gz (+6,502). Raise the ceiling from 182,320 to
+  188,822 B, retaining the 2,525 B of headroom main had.
+- Aggregate build: 297,591 → 304,093 B gz (+6,502), inside the unchanged 307,320 B ceiling.
+
+The owner approved this release. No per-route, shared-resource or accessibility threshold changes.
+
 `inlineExecutableScripts` counts `<script>` elements with a body whose `type` is empty, `module`,
 `text/javascript`, `application/javascript` or `importmap`. An inline `application/ld+json` data
 block is **not** counted: it is not executable, search engines require it in the page, and its

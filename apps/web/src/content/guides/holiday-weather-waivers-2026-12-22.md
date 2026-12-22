@@ -1,0 +1,87 @@
+---
+title: 'Holiday weather waivers: four airlines, December 22, 2026'
+description: 'American, Delta, JetBlue and Southwest weather waivers for December 21–24, 2026: listed airports, travel dates, ticket cutoffs and rebooking deadlines.'
+pageType: guide
+status: published
+intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
+answerFirst: 'American, Delta, JetBlue and Southwest list weather waivers for trips between December 21 and 24, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s Dallas-Fort Worth changes must be booked on December 22. Match your original ticket to the carrier’s list before changing anything.'
+sources:
+  - american-weather-2026-12-22
+  - delta-northeast-weather-2026-12-22
+  - delta-southeast-midwest-weather-2026-12-22
+  - jetblue-weather-2026-12-22
+  - southwest-weather-2026-12-22
+reviewedAt: '2026-12-22'
+nextReviewDue: '2026-12-24'
+indexable: false
+author: content-editorial-lead
+topics:
+  - weather-waivers
+  - holiday-travel
+  - united-states
+---
+
+Find the airline that issued your ticket, then check your airport and original travel date against that carrier’s entry below. A waiver from one airline does not apply to another airline’s ticket.
+
+**Dated advisory — December 22, 2026.** This page records the airline notices reviewed on that date. Some deadlines fall on December 22 itself. If you are reading later, check the carrier’s current notice. It covers only the four carriers named here. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+
+A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
+
+## American Airlines
+
+Both notices below apply to American flights to, through or from the listed airports, in any fare class including Basic Economy. The ticket must have been bought by **December 20, 2026**. Keep the same origin and destination, and rebook in the same cabin or pay the difference. Travel outside the notice can involve a fare difference.
+
+### Dallas-Fort Worth
+
+- **Airport:** DFW.
+- **Original travel:** December 22, 2026.
+- **Book the change by:** December 22, 2026.
+- **Replacement travel:** through December 25, 2026. Confirm the earliest eligible replacement date with American before choosing an earlier departure.
+
+### East Coast
+
+- **Airports:** BOS, BWI, CLT, DCA, EWR, FLL, HPN, IAD, JFK, LGA, MIA, PHL.
+- **Original travel:** December 23–24, 2026.
+- **Book the change by:** December 24, 2026.
+- **Replacement travel:** December 22–27, 2026.
+
+## Delta Air Lines
+
+Delta publishes two separate airport lists. Both cover travel to, from or through the airport on **December 23–24, 2026**, on tickets issued on or before **December 21, 2026**. Change the flight and begin the new trip on or before **December 27, 2026**. Delta waives the fare difference for the same cabin within that window, but a difference may apply if the original booking class is not available, or if you change the origin or destination. Voluntary cancellation is listed as an eCredit for future travel. The notices give dates without a cutoff hour or time zone.
+
+### Northeast and Mid-Atlantic
+
+ALB, BDL, BOS, BUF, BWI, CLT, DCA, EWR, FAY, GSO, HPN, IAD, JFK, LGA, MDT, ORF, PHL, PVD, PWM, RDU, RIC, ROA, ROC, YYZ.
+
+### Southeast and Midwest
+
+AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, HSV, IAH, ICT, INL, JAN, JAX, LFT, LIT, MCI, MEM, MLU, MSP, MSY, MYR, OKC, OMA, RST, SAV, SHV, TLH, TUL.
+
+## JetBlue
+
+- **Airports:** ALB, ATL, BDL, BOS, BWI, CHS, CLT, DCA, EWR, HPN, ISP, JFK, LGA, ORH, PHL, PQI, PVD, PWM.
+- **Original travel:** JetBlue-operated flights to or from these cities on Thursday, December 24, 2026.
+- **Booked:** before Monday, December 21, 2026.
+- **Book the change:** before the originally scheduled flight departs.
+- **Replacement travel:** through Wednesday, December 30, 2026.
+
+JetBlue says it will waive change and cancellation fees and fare differences. Its notice separately says customers whose flights are cancelled may opt for a refund to the original form of payment. Groups of ten or more must call JetBlue to make changes.
+
+## Southwest Airlines
+
+Southwest lists travel to, from or through the airports below. Eligible customers may rebook or travel standby between the original city pair, within 14 days of the original travel date, without paying a change in airfare. The notice reviewed states no ticket purchase cutoff.
+
+- **Seattle (SEA):** December 21–22, 2026.
+- **Midwest — DSM, ICT, MCI, MSP, OMA:** December 22–24, 2026.
+- **Northeast — ALB, BDL, BOS, BUF, BWI, DCA, ISP, LGA, MHT, ORF, PHL, PVD, PWM, RIC, ROC:** December 22–24, 2026.
+- **Houston Hobby (HOU):** December 22, 2026.
+
+The notice also says a refund may be available if Southwest cancels or significantly delays your flight and you cancel for that reason.
+
+## Before you change or cancel
+
+Save the notice and your original itinerary. Check the ticket issue date, the airport, the travel date and who sold the ticket. If you booked through an agency, ask the seller how the waiver is applied.
+
+Compare the offered flight’s route, cabin, dates and total price with the original before accepting. If you would rather cancel, ask whether the result is a refund or a credit, and read the conditions on any credit first. Airline notices can change during a weather event, so use each official link below to confirm the current terms. A listed waiver does not show that your flight will be delayed or cancelled.
+
+Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

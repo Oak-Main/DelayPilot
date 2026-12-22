@@ -344,3 +344,11 @@ The three Seattle records in registry version 2026-12-21.1 support the dated adv
 of Seattle statement is operational context. The sources were checked December 21, 2026 and are
 attributed in the article. This is manually reviewed editorial content with no runtime provider
 integration or cache window. It supplies no flight-instance status and activates no rights rule set.
+
+## December 22, 2026 – Dated holiday weather waiver sources
+
+The five carrier records in registry version 2026-12-22.1 (American, two Delta notices, JetBlue,
+Southwest) support the dated advisory at `/guides/holiday-weather-waivers-2026-12-22/` only. Each is a
+primary source for that carrier's own voluntary waiver terms. They were checked December 22, 2026.
+This is manually reviewed editorial content with no runtime provider integration or cache window. It
+supplies no flight-instance status and activates no rights rule set.

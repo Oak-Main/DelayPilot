@@ -900,6 +900,31 @@
       "ruleSlots": [],
       "claimCount": 8,
       "unsourcedClaimCount": 0
+    },
+    {
+      "slug": "guides/holiday-weather-waivers-2026-12-22",
+      "path": "apps/web/src/content/guides/holiday-weather-waivers-2026-12-22.md",
+      "route": "/guides/holiday-weather-waivers-2026-12-22/",
+      "pageType": "guide",
+      "status": "published",
+      "indexable": false,
+      "servedThisBuild": true,
+      "inSitemap": false,
+      "reviewedAt": "2026-12-22",
+      "nextReviewDue": "2026-12-24",
+      "sources": [
+        "american-weather-2026-12-22",
+        "delta-northeast-weather-2026-12-22",
+        "delta-southeast-midwest-weather-2026-12-22",
+        "jetblue-weather-2026-12-22",
+        "southwest-weather-2026-12-22"
+      ],
+      "contextSources": [],
+      "internalRefs": [],
+      "ruleSetRefs": [],
+      "ruleSlots": [],
+      "claimCount": 9,
+      "unsourcedClaimCount": 0
     }
   ]
 }
