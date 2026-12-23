@@ -488,3 +488,18 @@ read 2026-12-22 (about 18:13Z):
 United lists an East Coast waiver, but its full eligibility terms were not retrieved, so the guide
 names only the four carriers above. The guide is noindex, out of the sitemap, and due for review
 December 24, 2026. The December 21 Seattle record is unchanged. No refund logic or rule set changed.
+
+## December 22, 2026 – Air Canada holiday nonstop switch
+
+Reviewer: Claude, acting under the owner's December 22 instruction to verify, integrate, merge and deploy
+the daily brief. The notice, dated December 17, 2026, was opened in a browser at about 06:41Z on
+December 23 (10:41 p.m. PT, December 22) and read in full. The page needs JavaScript, so plain web
+retrieval returned no notice text.
+
+The guide publishes only what the notice says: connection at YYZ or YUL, ticket bought by December 17,
+travel December 18–24, a free voluntary change to a nonstop flight operated by Air Canada, the same
+origin, destination and cabin, subject to availability. Trade press also reports a limit of one change
+and a two-hour cutoff before departure. The carrier's notice states neither, so the guide omits both.
+
+The section is labelled as not a weather waiver. The guide stays noindex, out of the sitemap and due for
+review December 24, 2026. No refund logic or rule set changed.

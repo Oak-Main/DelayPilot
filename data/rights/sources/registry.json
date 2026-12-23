@@ -1,13 +1,13 @@
 {
-  "registryVersion": "2026-12-22.1",
+  "registryVersion": "2026-12-22.2",
   "cycle": "2026-10-05",
   "owner": "regulatory-source-steward",
   "recordShape": "data/rights/sources/README.md",
   "reviewLog": "docs/RIGHTS_SOURCE_REVIEW.md",
   "usageDoc": "docs/DATA_SOURCES.md",
-  "sourceCount": 38,
-  "verifiedSourceCount": 35,
-  "activeSourceCount": 35,
+  "sourceCount": 39,
+  "verifiedSourceCount": 36,
+  "activeSourceCount": 36,
   "publicationGate": {
     "state": "closed",
     "reason": "No source in this registry has been opened. Every record is status unreachable with lastVerifiedAt null, so no rule value, amount, threshold, or effective date has a verified primary source behind it.",
@@ -784,6 +784,26 @@
       "lastFetchAttemptAt": "2026-12-22T18:13:00Z",
       "lastFetchOutcome": "Official page opened and relied-on text read via web retrieval.",
       "notes": "Winter Storm Arabella (SEA Dec. 21–22), Midwest and Northeast lists (Dec. 22–24) and Houston Hobby (Dec. 22); rebook or standby within 14 days between original city pairs without a change in airfare; refund eligibility stated for Southwest cancellation or significant delay. No purchase cutoff stated in the text read."
+    },
+    {
+      "id": "air-canada-nonstop-2026-12-22",
+      "authority": "Air Canada — Flexible rebooking policy during peak holiday travel period",
+      "jurisdiction": "CA",
+      "canonicalUrl": "https://www.aircanada.com/ca/en/aco/home/fly/flight-information/flight-disruption-guide.html?advisory=holiday-rebooking",
+      "type": "voluntary_commitment",
+      "evidenceClass": "primary",
+      "citableForRuleValues": true,
+      "publishedDate": "2026-12-17",
+      "effectiveDate": null,
+      "lastVerifiedAt": "2026-12-23T06:41:00Z",
+      "nextReviewDue": "2027-01-22",
+      "reviewIntervalDays": 30,
+      "checksum": null,
+      "etag": null,
+      "status": "active",
+      "lastFetchAttemptAt": "2026-12-23T06:41:00Z",
+      "lastFetchOutcome": "Official notice opened in a browser and read in full. The page needs JavaScript; plain web retrieval returned no notice text.",
+      "notes": "Not a weather waiver. Connection at YYZ or YUL, ticket bought by Dec. 17, travel Dec. 18–24, free voluntary change to a nonstop flight operated by Air Canada, same origin, destination and cabin, subject to availability. The travel-news URL for this notice redirects to the canonical URL recorded here."
     }
   ]
 }

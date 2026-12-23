@@ -352,3 +352,10 @@ Southwest) support the dated advisory at `/guides/holiday-weather-waivers-2026-1
 primary source for that carrier's own voluntary waiver terms. They were checked December 22, 2026.
 This is manually reviewed editorial content with no runtime provider integration or cache window. It
 supplies no flight-instance status and activates no rights rule set.
+
+## December 22, 2026 – Air Canada nonstop switch source
+
+The Air Canada record in registry version 2026-12-22.2 supports one section of the dated advisory at
+`/guides/holiday-weather-waivers-2026-12-22/` only. It is a primary source for that carrier's own
+voluntary rebooking terms, which are not a weather waiver. It supplies no flight-instance status and
+activates no rights rule set.
