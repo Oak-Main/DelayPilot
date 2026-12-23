@@ -29,9 +29,9 @@ export const pages = {
   },
 
   flightStatus: {
-    title: 'Flight status — DelayPilot',
+    title: 'How to read a flight status and delay — DelayPilot',
     description:
-      'Look up a flight and read its status together with the source it came from, how old that response is, and what the answer does not cover.',
+      'Read a sample flight status card, compare scheduled and updated times, and see how the source and age of a report affect what you can trust.',
     h1: 'Flight status',
     intro:
       'A flight status is only as good as the response behind it. DelayPilot shows the status, the scheduled and current times with their airport code and time zone, the delay against schedule, and the label that says how much to trust all of it.',
@@ -85,9 +85,9 @@ export const pages = {
   },
 
   connectionRisk: {
-    title: 'Connection risk — DelayPilot',
+    title: 'Flight connection risk and layover time — DelayPilot',
     description:
-      'Available time, required transfer time, and the slack between them, with every component labeled as measured, policy-derived, airport-derived, or estimated.',
+      'Learn how to compare your layover with the time needed to change flights. See how much time is left and which parts of the transfer are estimates.',
     h1: 'Connection risk',
     intro:
       'A tight connection is not one number. It is the time you have, the time the transfer needs, and the gap between them — and knowing which of the three is the problem is what tells you what to do about it.',
@@ -182,9 +182,9 @@ export const pages = {
   },
 
   dataSources: {
-    title: 'Data sources — DelayPilot',
+    title: 'Flight delay data sources and coverage — DelayPilot',
     description:
-      'The official and operational sources DelayPilot reads, what each one is used for, and the plain statement that no licensed flight-data provider is connected today.',
+      'See which sources DelayPilot uses for flight disruptions, when they were checked and where coverage ends. No licensed flight data feed is connected.',
     h1: 'Data sources',
     intro:
       'DelayPilot prefers a primary source over a summary of one, and records when each source was last checked. Where a source has not been connected, this page says so rather than leaving the impression that it has.',
