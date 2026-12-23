@@ -761,6 +761,12 @@ describe('route metadata', () => {
     }
   })
 
+  it('names the flight tools and distinguishes examples from live coverage', () => {
+    expect(pages.connectionRisk.title).toMatch(/flight connection.*layover/i)
+    expect(pages.flightStatus.description).toContain('sample flight status')
+    expect(pages.dataSources.description).toContain('No licensed flight data feed')
+  })
+
   it('keeps descriptions to a usable length', () => {
     for (const [key, page] of routes) {
       expect(page.description.length, `${key} description too short`).toBeGreaterThan(60)
