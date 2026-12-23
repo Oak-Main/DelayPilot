@@ -4,13 +4,14 @@ description: 'American, Delta, JetBlue and Southwest weather waivers for Decembe
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'American, Delta, JetBlue and Southwest list weather waivers for trips between December 21 and 24, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s Dallas-Fort Worth changes must be booked on December 22. Match your original ticket to the carrier’s list before changing anything.'
+answerFirst: 'American, Delta, JetBlue and Southwest list weather waivers for trips between December 21 and 24, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s Dallas-Fort Worth changes must be booked on December 22. Air Canada has a separate offer, not tied to weather, for some Toronto and Montréal connections. Match your original ticket to the carrier’s terms before changing anything.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
   - delta-southeast-midwest-weather-2026-12-22
   - jetblue-weather-2026-12-22
   - southwest-weather-2026-12-22
+  - air-canada-nonstop-2026-12-22
 reviewedAt: '2026-12-22'
 nextReviewDue: '2026-12-24'
 indexable: false
@@ -23,7 +24,7 @@ topics:
 
 Find the airline that issued your ticket, then check your airport and original travel date against that carrier’s entry below. A waiver from one airline does not apply to another airline’s ticket.
 
-**Dated advisory — December 22, 2026.** This page records the airline notices reviewed on that date. Some deadlines fall on December 22 itself. If you are reading later, check the carrier’s current notice. It covers only the four carriers named here. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+**Dated advisory — December 22, 2026.** This page records the airline notices reviewed on that date. Some deadlines fall on December 22 itself. If you are reading later, check the carrier’s current notice. It covers only the four weather waivers and the separate Air Canada offer named here. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
 
 A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
 
@@ -77,6 +78,18 @@ Southwest lists travel to, from or through the airports below. Eligible customer
 - **Houston Hobby (HOU):** December 22, 2026.
 
 The notice also says a refund may be available if Southwest cancels or significantly delays your flight and you cancel for that reason.
+
+## Air Canada: nonstop switch, not a weather waiver
+
+Air Canada’s notice, dated December 17, 2026, covers a holiday rebooking option. It does not depend on weather or a disrupted flight.
+
+- **Who it covers:** travelers booked on an Air Canada flight with a connection at Toronto Pearson (YYZ) or Montréal-Trudeau (YUL).
+- **Bought by:** December 17, 2026.
+- **Original travel:** December 18–24, 2026.
+- **What you can change:** the connecting trip to a nonstop flight, free of charge, if seats are available.
+- **Conditions:** the same origin and destination, a flight operated by Air Canada, and the same cabin as originally ticketed.
+
+The notice describes a voluntary change. It does not mention a refund. If you booked with Air Canada Vacations, the airline asks you to contact them directly.
 
 ## Before you change or cancel
 

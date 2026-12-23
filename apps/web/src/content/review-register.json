@@ -917,13 +917,14 @@
         "delta-northeast-weather-2026-12-22",
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
-        "southwest-weather-2026-12-22"
+        "southwest-weather-2026-12-22",
+        "air-canada-nonstop-2026-12-22"
       ],
       "contextSources": [],
       "internalRefs": [],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 9,
+      "claimCount": 12,
       "unsourcedClaimCount": 0
     }
   ]

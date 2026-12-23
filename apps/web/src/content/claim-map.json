@@ -1414,7 +1414,8 @@
         "delta-northeast-weather-2026-12-22",
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
-        "southwest-weather-2026-12-22"
+        "southwest-weather-2026-12-22",
+        "air-canada-nonstop-2026-12-22"
       ],
       "contextSources": [],
       "internalRefs": [],
@@ -1508,6 +1509,36 @@
           "needs": null,
           "lastVerifiedAt": "2026-12-22T18:13:00Z",
           "provision": "Refund eligibility in each section."
+        },
+        {
+          "claim": "Air Canada tickets bought by December 17 for travel December 18–24 with a connection at YYZ or YUL can be changed free of charge to a nonstop flight, subject to availability.",
+          "sourceId": "air-canada-nonstop-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-23T06:41:00Z",
+          "provision": "Notice dated December 17, 2026; eligibility and change terms."
+        },
+        {
+          "claim": "The Air Canada option keeps the original origin and destination and applies only to flights operated by Air Canada in the same cabin as originally ticketed.",
+          "sourceId": "air-canada-nonstop-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-23T06:41:00Z",
+          "provision": "Notice dated December 17, 2026; conditions."
+        },
+        {
+          "claim": "Air Canada describes the option as a voluntary change and directs Air Canada Vacations customers to contact Air Canada Vacations.",
+          "sourceId": "air-canada-nonstop-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-23T06:41:00Z",
+          "provision": "Notice dated December 17, 2026; opening and closing paragraphs."
         }
       ],
       "ruleSlots": [],
