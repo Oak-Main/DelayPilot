@@ -546,3 +546,29 @@ replaces the 12:05Z time recorded earlier that day, which was an estimate.
 - Delta, Southeast and Midwest; American; JetBlue (page updated December 24, 11:20am ET); Southwest; United:
   no change to the terms shown.
 - Air Canada was not reread.
+
+## December 24, 2026 – Source review of the 13 guides and four country pages
+
+Reviewer: Claude, under the owner's December 24 instruction to run all fixes and publish. No lawyer took
+part. The values are in `data/rights/values/reference-values.json`. Provisions read:
+
+- 14 CFR Part 260: triggers, significant change, timing (7 business days, 20 calendar days), form, automatic
+  refunds. The DOT refunds page says "20 business days" once; the regulation says calendar days and is used.
+- 14 CFR 250.5: 200% up to $1,075 and 400% up to $2,150, by planned arrival of the replacement. The DOT
+  oversales explanation was not read.
+- 91 FR 41556: enforcement pause for renumbered flights, July 7, 2026 to July 7, 2027.
+- DOT dashboard: commitment categories only. Per-airline cells are not repeated on our pages.
+- Regulation (EC) No 261/2004, Articles 3 to 9, and Your Europe. The 3-hour arrival delay comes from Your
+  Europe and the case law, not from the text. Your Europe prints 3,000 km for one care band; the regulation
+  says 3,500 km and is used.
+- Regulation (EU) 2026/2202, Article 1: read and shown as future rules. Footnote 2 gives the Council decision
+  of 13 July 2026.
+- UK Regulation (EC) No 261/2004 and the CAA delays page, whose address has moved: bands, sums, notice, and
+  the treatment of flights booked as one unit and of self-transfers.
+- APPR sections 10 to 19 and the two CTA pages: categories, updates every 30 minutes, care after 2 hours,
+  9-hour and 48-hour rebooking windows, sums, the 1-year limit and the 30-day answer.
+- ICAO table of revised limits: 6,303 SDR for delay and 1,519 SDR for baggage from 28 December 2024. This
+  closes finding R-3.
+- FAA Order JO 7210.3, chapter 18, and the Aviation Weather Center help page.
+
+`guides/family-monitoring-without-sharing-a-password` stays a draft, because the feature does not exist.

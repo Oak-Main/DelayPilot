@@ -1,6 +1,6 @@
 {
   "recordedAt": "2026-12-24",
-  "recordedFrom": "apps/web/dist, 24 emitted route(s), axe-core 4.13.0",
+  "recordedFrom": "apps/web/dist, 41 emitted route(s), axe-core 4.13.0",
   "routes": [
     "/",
     "/404.html",
@@ -14,16 +14,33 @@
     "/editorial-policy/",
     "/flight-status/",
     "/guides/",
+    "/guides/canada-appr-delay-and-cancellation/",
     "/guides/controllable-vs-uncontrollable-us-disruption/",
     "/guides/data-freshness-and-provider-limits/",
+    "/guides/eu-2026-reform-timeline/",
+    "/guides/eu-rights-under-the-current-rule/",
+    "/guides/flight-cancelled-what-to-do/",
     "/guides/holiday-weather-waivers-2026-12-22/",
     "/guides/how-delaypilot-estimates-connection-risk/",
     "/guides/how-delaypilot-estimates-disruption-risk/",
+    "/guides/metar-taf-terms/",
     "/guides/minimum-connection-time-vs-realistic-connection/",
+    "/guides/missed-connection-on-one-ticket/",
     "/guides/saving-receipts-and-evidence/",
     "/guides/seattle-weather-waivers-2026-12-21/",
+    "/guides/self-transfer-risk/",
+    "/guides/travel-insurance-timing-and-pre-existing-disruption/",
+    "/guides/uk261-delay-and-cancellation/",
+    "/guides/us-automatic-refund-rules/",
+    "/guides/voluntary-commitments-vs-legal-rights/",
+    "/guides/what-an-faa-ground-stop-means/",
+    "/guides/when-a-schedule-change-may-qualify-for-a-refund/",
     "/methodology/",
     "/passenger-rights/",
+    "/passenger-rights/canada/",
+    "/passenger-rights/eu/",
+    "/passenger-rights/uk/",
+    "/passenger-rights/us/",
     "/privacy/",
     "/terms/"
   ],
@@ -71,7 +88,7 @@
       "hidden-attribute": 4
     },
     "/": {
-      "body-elements": 383,
+      "body-elements": 394,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -85,20 +102,6 @@
       "hidden-attribute": 4
     },
     "/404.html": {
-      "body-elements": 164,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/about/": {
       "body-elements": 180,
       "progressbar": 0,
       "progressbar-readout": 0,
@@ -112,8 +115,22 @@
       "status-pill": 0,
       "hidden-attribute": 4
     },
+    "/about/": {
+      "body-elements": 196,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
     "/advertising-policy/": {
-      "body-elements": 220,
+      "body-elements": 236,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -127,7 +144,7 @@
       "hidden-attribute": 4
     },
     "/affiliate-disclosure/": {
-      "body-elements": 213,
+      "body-elements": 229,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -141,7 +158,7 @@
       "hidden-attribute": 4
     },
     "/connection-risk/": {
-      "body-elements": 670,
+      "body-elements": 686,
       "progressbar": 3,
       "progressbar-readout": 3,
       "table": 3,
@@ -155,7 +172,7 @@
       "hidden-attribute": 4
     },
     "/data-sources/": {
-      "body-elements": 301,
+      "body-elements": 317,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 1,
@@ -169,7 +186,7 @@
       "hidden-attribute": 4
     },
     "/delay-risk/": {
-      "body-elements": 262,
+      "body-elements": 278,
       "progressbar": 1,
       "progressbar-readout": 1,
       "table": 0,
@@ -183,7 +200,7 @@
       "hidden-attribute": 4
     },
     "/demo/": {
-      "body-elements": 1374,
+      "body-elements": 1390,
       "progressbar": 2,
       "progressbar-readout": 2,
       "table": 2,
@@ -197,7 +214,7 @@
       "hidden-attribute": 4
     },
     "/editorial-policy/": {
-      "body-elements": 283,
+      "body-elements": 300,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -211,7 +228,7 @@
       "hidden-attribute": 4
     },
     "/flight-status/": {
-      "body-elements": 723,
+      "body-elements": 739,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -225,7 +242,7 @@
       "hidden-attribute": 4
     },
     "/guides/": {
-      "body-elements": 210,
+      "body-elements": 319,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -238,8 +255,22 @@
       "status-pill": 0,
       "hidden-attribute": 5
     },
+    "/guides/canada-appr-delay-and-cancellation/": {
+      "body-elements": 249,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
     "/guides/controllable-vs-uncontrollable-us-disruption/": {
-      "body-elements": 216,
+      "body-elements": 232,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -253,7 +284,7 @@
       "hidden-attribute": 4
     },
     "/guides/data-freshness-and-provider-limits/": {
-      "body-elements": 257,
+      "body-elements": 273,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 1,
@@ -266,8 +297,50 @@
       "status-pill": 0,
       "hidden-attribute": 4
     },
+    "/guides/eu-2026-reform-timeline/": {
+      "body-elements": 280,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 2,
+      "th": 15,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/eu-rights-under-the-current-rule/": {
+      "body-elements": 242,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/flight-cancelled-what-to-do/": {
+      "body-elements": 250,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
     "/guides/holiday-weather-waivers-2026-12-22/": {
-      "body-elements": 276,
+      "body-elements": 306,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -281,7 +354,7 @@
       "hidden-attribute": 5
     },
     "/guides/how-delaypilot-estimates-connection-risk/": {
-      "body-elements": 231,
+      "body-elements": 247,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -295,6 +368,20 @@
       "hidden-attribute": 4
     },
     "/guides/how-delaypilot-estimates-disruption-risk/": {
+      "body-elements": 258,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/metar-taf-terms/": {
       "body-elements": 242,
       "progressbar": 0,
       "progressbar-readout": 0,
@@ -309,7 +396,21 @@
       "hidden-attribute": 4
     },
     "/guides/minimum-connection-time-vs-realistic-connection/": {
-      "body-elements": 211,
+      "body-elements": 227,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/missed-connection-on-one-ticket/": {
+      "body-elements": 254,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -323,7 +424,7 @@
       "hidden-attribute": 4
     },
     "/guides/saving-receipts-and-evidence/": {
-      "body-elements": 219,
+      "body-elements": 235,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -337,7 +438,105 @@
       "hidden-attribute": 4
     },
     "/guides/seattle-weather-waivers-2026-12-21/": {
-      "body-elements": 216,
+      "body-elements": 232,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/self-transfer-risk/": {
+      "body-elements": 244,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/travel-insurance-timing-and-pre-existing-disruption/": {
+      "body-elements": 236,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/uk261-delay-and-cancellation/": {
+      "body-elements": 241,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/us-automatic-refund-rules/": {
+      "body-elements": 249,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/voluntary-commitments-vs-legal-rights/": {
+      "body-elements": 235,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/what-an-faa-ground-stop-means/": {
+      "body-elements": 228,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/when-a-schedule-change-may-qualify-for-a-refund/": {
+      "body-elements": 269,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -351,7 +550,7 @@
       "hidden-attribute": 4
     },
     "/methodology/": {
-      "body-elements": 313,
+      "body-elements": 329,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -365,7 +564,7 @@
       "hidden-attribute": 4
     },
     "/passenger-rights/": {
-      "body-elements": 334,
+      "body-elements": 362,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 2,
@@ -378,8 +577,64 @@
       "status-pill": 0,
       "hidden-attribute": 4
     },
+    "/passenger-rights/canada/": {
+      "body-elements": 265,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 1,
+      "th": 6,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/passenger-rights/eu/": {
+      "body-elements": 251,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/passenger-rights/uk/": {
+      "body-elements": 253,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/passenger-rights/us/": {
+      "body-elements": 295,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 1,
+      "th": 9,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
     "/privacy/": {
-      "body-elements": 245,
+      "body-elements": 261,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -393,7 +648,7 @@
       "hidden-attribute": 4
     },
     "/terms/": {
-      "body-elements": 206,
+      "body-elements": 222,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,

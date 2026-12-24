@@ -2,19 +2,19 @@
 title: 'Your flight was cancelled: what to do, in order'
 description: 'A cancellation is a sequence of decisions, and some cannot be undone. The order that keeps your options open, whatever framework applies to you.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Give a disrupted passenger a reversibility-ordered sequence of actions for a cancellation, before they know which jurisdiction applies.'
 answerFirst: 'Get yourself onto a new flight first, then deal with money, then deal with rights. The decision to be careful about at the desk is accepting a voucher or a changed itinerary before you know what else was available, because acceptance is the step you usually cannot take back. Everything else on this page can be done later; that decision cannot.'
 sources:
-  - dot-refunds
-  - eu-your-europe-air
+  - us-14cfr-260
+  - eu-reg-261-2004
   - uk-caa-delays
-  - cta-rebooking-refunds-compensation
+  - ca-appr-sor-2019-150
 internalRefs:
   - 'DIRECTIVE.md §15'
   - 'DIRECTIVE.md §26'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-10-12'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-23'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -62,7 +62,7 @@ The order below runs from reversible to irreversible. Do the early items even if
 
 7. **Ask for the reason in writing.** One sentence by email: please confirm the reason recorded for the cancellation of this flight. The answer is an assertion, not a finding, and it is still where every framework's cause test starts.
 
-8. **File with the airline first, then escalate.** Every framework expects you to ask the airline before you ask anyone else. If the airline's answer does not match its own published position, the regulator's complaint route is the next step, and it is free.
+8. **File with the airline first, then escalate.** Every framework expects you to ask the airline before you ask anyone else. If the airline's answer does not match its own published position, the regulator's complaint route is the next step.
 
 ## Two things that quietly cost people money
 
@@ -72,11 +72,11 @@ The order below runs from reversible to irreversible. Do the early items even if
 
 ## Sources
 
-- `dot-refunds` — the US federal refund layer.
-- `eu-your-europe-air` — the official EU summary of air passenger rights.
-- `uk-caa-delays` — UK Civil Aviation Authority guidance on delays and cancellations.
-- `cta-rebooking-refunds-compensation` — the Canadian regulator on rebooking, refunds, and compensation.
+- 14 CFR Part 260: the US refund rule.
+- Regulation (EC) No 261/2004: the EU rule.
+- UK Civil Aviation Authority: guidance on delays and cancellations.
+- Air Passenger Protection Regulations (SOR/2019-150): the Canadian rule.
 
-Every regulatory claim on this page is mapped to one of those entries in `apps/web/src/content/claim-map.json`. None has been opened and verified in the build environment that produced this page, so it is held at source review and is not published. No figure, threshold, or deadline is written into this text; those render from the rule set on the jurisdiction pages.
+Each source was opened and checked on December 24, 2026. The amounts and time limits are on the four country pages linked in step 5.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

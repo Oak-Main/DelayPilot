@@ -2,25 +2,28 @@
 title: 'The schedule change email: read it before you tap accept'
 description: 'Schedule changes arrive quietly, weeks ahead, with a friendly accept button. What changed and whether you accept it decide whether a refund stays available.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Turn a schedule-change notification into a deliberate decision by showing what to compare, what significance tests exist, and why accepting closes options.'
 answerFirst: 'A schedule change is the one disruption you get to think about before it happens. Compare the new itinerary with the one you bought — times, airports, connections, cabin — because whether the change is significant enough to open a refund is a defined test, not a feeling. Tapping accept is a decision, and it is usually the one that closes the question.'
 sources:
+  - us-14cfr-260
+  - eu-reg-261-2004
+  - ca-appr-sor-2019-150
+  - dot-renumbered-flight-enforcement
   - dot-refunds
-  - dot-whats-new
   - eu-your-europe-air
   - cta-rebooking-refunds-compensation
 ruleSetRefs:
   - jurisdiction: us
-    version: none-in-force
+    version: '2026-12-24.1'
   - jurisdiction: eu
-    version: none-in-force
+    version: '2026-12-24.1'
   - jurisdiction: canada
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §15'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-10-12'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-23'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -41,13 +44,20 @@ Before anything else, put the original and the new version side by side. The ori
 - **The cabin.** A downgrade is a change to what you paid for.
 - **The operating carrier and the flight number.**
 
-Whether any of that is significant enough to open a refund is a defined test with effective dates, and it differs by jurisdiction. Those tests render from the rule set rather than from this sentence: {{rule:us:refund.significantChange}}, {{rule:eu:cancellation.noticeBands}}, {{rule:canada:refund.conditions}}.
+Whether any of that is significant enough to open a refund is a defined test, and it differs by jurisdiction.
+
+- **United States: what counts as significant.** {{rule:us:refund.significantChange}}
+- **European Union: notice and the fixed sum after a cancellation.** {{rule:eu:cancellation.noticeBands}}
+- **Canada: when a refund is due.** {{rule:canada:refund.conditions}}
 
 ## The flight-number-only change
 
 One case deserves separate treatment because it is where a rule, a piece of guidance, and an airline's system all meet. Sometimes nothing changes except the number on the flight — same airports, same times, same aircraft, different digits.
 
-In 2026 the US regulator issued guidance extending limited enforcement discretion for certain renumbered flights, with a defined scope and a defined window: {{rule:us:enforcementDiscretion.scope}}, {{rule:us:enforcementDiscretion.window}}.
+In 2026 the US regulator announced a pause in enforcement for certain renumbered flights.
+
+- **What it covers.** {{rule:us:enforcementDiscretion.scope}}
+- **How long it lasts.** {{rule:us:enforcementDiscretion.window}}
 
 Enforcement discretion describes where an agency directs its attention. It is not a repeal of the underlying obligation and it is not a statement that nothing happened. If your change is of this kind, the honest position is that the rule still says what it says while the regulator has said where it is enforcing — which is different from "you have no case" and different from "nothing has changed". Read it alongside [US refund rules](/guides/us-automatic-refund-rules/).
 
@@ -85,11 +95,11 @@ Four facts: what exactly changed, measured against the original; when the airlin
 
 ## Sources
 
-- `dot-refunds` — the US refund layer and its significance tests.
-- `dot-whats-new` — the 2026 US enforcement-discretion guidance on renumbered flights.
-- `eu-your-europe-air` — the EU material on cancellation, notice, and the passenger's choice.
-- `cta-rebooking-refunds-compensation` — the Canadian regulator on refund conditions.
+- 14 CFR Part 260: the US refund rule and its significance tests.
+- Regulation (EC) No 261/2004: the EU notice bands.
+- Air Passenger Protection Regulations (SOR/2019-150): the Canadian refund conditions.
+- Federal Register notice on renumbered flights: the enforcement pause.
 
-Each claim is mapped to one of those entries in `apps/web/src/content/claim-map.json`. None has been opened and verified in the build environment that produced this page, so it is held at source review and is not published.
+Each source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

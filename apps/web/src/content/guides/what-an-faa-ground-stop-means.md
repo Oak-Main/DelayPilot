@@ -2,17 +2,17 @@
 title: 'Ground stops, ground delay programs, and what they mean for you'
 description: 'Air traffic measures are decisions about the system, not about your flight. Here is what the common ones do, where to read them, and what they do not prove.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Explain US air traffic management measures as system-level operational context, and warn against reading a published measure as the verified cause of an individual disruption.'
-answerFirst: 'A ground stop holds aircraft bound for a particular airport at the places they are departing from. A ground delay program spaces arrivals out instead of stopping them. Both are decisions about traffic flow at an airport or in a region — they describe the system you are flying into, they do not describe your flight, and they never establish the legal cause of any individual disruption.'
+answerFirst: 'A ground stop keeps aircraft that meet set criteria, such as every flight bound for one airport, on the ground where they are. A ground delay program spaces arrivals out instead of stopping them. Both are decisions about traffic flow at an airport or in a region — they describe the system you are flying into, they do not describe your flight, and they never establish the legal cause of any individual disruption.'
 sources:
+  - faa-order-ground-stops
   - faa-nas-status
-  - awc-data-api
 internalRefs:
   - 'AGENTS.md §1.3'
   - 'DIRECTIVE.md §13'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-12-11'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-06-22'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -24,15 +24,15 @@ When something goes wrong at a large US airport, the explanation you get at the 
 
 ## The measures, in plain terms
 
-**Ground stop.** Aircraft heading for a particular airport are held on the ground where they currently are. If your aircraft is somewhere else, it is not coming yet. The effect on you is indirect and delayed: the aircraft that becomes your flight is somewhere in the system, not moving.
+**Ground stop.** Aircraft that meet set criteria must stay on the ground. The criteria can be an airport, an area of airspace or a type of equipment. It usually comes with little or no warning, and it overrides every other traffic measure. If the aircraft for your flight is somewhere else, it may not be coming yet.
 
-**Ground delay program.** Rather than stopping traffic, arrivals into an airport are spaced out, and departures elsewhere are assigned later times to fit that spacing. Flights depart, but later and in a managed order.
+**Ground delay program.** Rather than stopping traffic, the FAA gives each flight an arrival slot at the busy airport and holds it at its origin until it fits. Flights depart, but later and in a managed order.
 
 **Airspace flow measures and reroutes.** Traffic is moved around a constrained region — weather, volume, or an airspace restriction — which lengthens flights and consumes aircraft time without necessarily showing up as a published delay.
 
 **Airport closures and runway configuration changes.** Physical constraints at the airport itself, which reduce how many aircraft can land per hour regardless of how many want to.
 
-The authoritative descriptions of these measures, and what is in effect right now, come from the national airspace status service rather than from an airline's app or from a summary like this one.
+The authoritative descriptions of these measures, and what is in effect right now, come from the FAA rather than from an airline's app. [Its status page](https://nasstatus.faa.gov/) lists what is in effect now.
 
 ## Why they arrive at your gate late
 
@@ -48,7 +48,7 @@ A measure in effect at your airport is context. It is not a determination of the
 
 Three specific errors are worth naming. A ground stop somewhere does not mean every delayed flight at that airport was delayed by it. A measure attributed to weather does not mean that a given cancellation was outside a carrier's control — an aircraft grounded by a measure is a different story from an aircraft on the ground with no crew left to fly it. And the absence of a measure does not prove the opposite either; plenty of disruptions happen in a perfectly healthy system.
 
-DelayPilot stores airspace status as observed context in its own field, separate from an airline-stated cause and separate from a provider-stated cause. We show it because it helps you predict the shape of your day, and we never promote it into a finding. Nothing about the rules changes because you can see a measure on a map.
+DelayPilot shows no live airspace status today. The FAA status page helps you predict the shape of your day, and nothing about the rules changes because you can see a measure on a map.
 
 ## What it is reasonable to conclude
 
@@ -65,15 +65,15 @@ Whether your specific flight's aircraft is affected, which you establish by look
 1. **Check where the inbound aircraft is,** not just your departure time. It is public information, and it tells you what the departure board does not.
 2. **Rebook early if a measure is in effect and your trip has a hard deadline.** Capacity is consumed in the order people ask for it.
 3. **Prefer an earlier alternative over a better one** in a constrained system. The later flight is more exposed to the accumulating constraint.
-4. **Ask for care as the wait lengthens,** and keep receipts. This does not depend on who caused the constraint.
+4. **Ask for care as the wait lengthens,** and keep receipts. In the US it depends on the airline's own commitments, which usually cover only what the airline controls.
 5. **Ask the airline in writing for the reason recorded for your flight.** "There was a ground stop" is an observation about the airport, not an answer about you.
 6. **Do not argue cause at the desk.** Nobody there can resolve it, and the conversation costs you the time you need for rebooking.
 
 ## Sources
 
-- `faa-nas-status` — the national airspace system status service; the authority for what measures exist and what is in effect.
-- `awc-data-api` — the aviation weather data service, cited for observed conditions used as context only.
+- FAA Order JO 7210.3, chapter 18: how ground stops, ground delay programs and airspace flow programs work.
+- FAA National Airspace System Status: what is in effect now.
 
-Each claim about the measures above is mapped to one of those entries in `apps/web/src/content/claim-map.json`. Neither has been opened and verified in the build environment that produced this page, so it is held at source review and is not published.
+Each source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

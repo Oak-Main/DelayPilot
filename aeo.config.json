@@ -95,6 +95,125 @@
       "file": "guides/saving-receipts-and-evidence/index.html",
       "title": "What to save during a disruption, and in what order — DelayPilot",
       "description": "Evidence capture checklist ordered by decay speed without storing sensitive identity or card data."
+    },
+    {
+      "id": "guide-canada-appr-delay-and-cancellation",
+      "path": "/guides/canada-appr-delay-and-cancellation/",
+      "file": "guides/canada-appr-delay-and-cancellation/index.html",
+      "title": "Canada: the written question that decides your APPR claim — DelayPilot",
+      "description": "In Canada the airline assigns the reason category, and that assignment drives everything. Ask for it in writing on the day, and keep every notification."
+    },
+    {
+      "id": "guide-eu-2026-reform-timeline",
+      "path": "/guides/eu-2026-reform-timeline/",
+      "file": "guides/eu-2026-reform-timeline/index.html",
+      "title": "The 2026 EU reform: adopted is not the same as in effect — DelayPilot",
+      "description": "A reform of the EU air passenger rules was cleared in 2026. It has not taken effect, does not apply to a flight today, and will not apply backwards."
+    },
+    {
+      "id": "guide-eu-rights-under-the-current-rule",
+      "path": "/guides/eu-rights-under-the-current-rule/",
+      "file": "guides/eu-rights-under-the-current-rule/index.html",
+      "title": "EU rights under the rule in force: a step-by-step guide — DelayPilot",
+      "description": "Five facts decide an EC 261 assessment. Here is how to establish each one from your own itinerary and messages, before anyone quotes a figure at you."
+    },
+    {
+      "id": "guide-flight-cancelled-what-to-do",
+      "path": "/guides/flight-cancelled-what-to-do/",
+      "file": "guides/flight-cancelled-what-to-do/index.html",
+      "title": "Your flight was cancelled: what to do, in order — DelayPilot",
+      "description": "A cancellation is a sequence of decisions, and some cannot be undone. The order that keeps your options open, whatever framework applies to you."
+    },
+    {
+      "id": "guide-metar-taf-terms",
+      "path": "/guides/metar-taf-terms/",
+      "file": "guides/metar-taf-terms/index.html",
+      "title": "Reading a METAR and a TAF without over-reading them — DelayPilot",
+      "description": "One is an observation at a station, the other a forecast for the airport. What each contains, and the conclusions neither one supports."
+    },
+    {
+      "id": "guide-missed-connection-on-one-ticket",
+      "path": "/guides/missed-connection-on-one-ticket/",
+      "file": "guides/missed-connection-on-one-ticket/index.html",
+      "title": "You missed a connection on one ticket: what that changes — DelayPilot",
+      "description": "On one reservation the delay that counts is measured at your final destination, and the airline that made you late usually rebooks you."
+    },
+    {
+      "id": "guide-self-transfer-risk",
+      "path": "/guides/self-transfer-risk/",
+      "file": "guides/self-transfer-risk/index.html",
+      "title": "Self-transfer: what you are actually buying with two tickets — DelayPilot",
+      "description": "Two tickets joined by a gap you chose is not one journey. Nothing assumes you get rebooked, your bag usually stops short, and you are recorded as a no-show."
+    },
+    {
+      "id": "guide-travel-insurance-timing-and-pre-existing-disruption",
+      "path": "/guides/travel-insurance-timing-and-pre-existing-disruption/",
+      "file": "guides/travel-insurance-timing-and-pre-existing-disruption/index.html",
+      "title": "Travel insurance, timing, and a disruption that has already started — DelayPilot",
+      "description": "Insurance is a contract, and its own definitions decide whether an event counts as already known. Buying after the news breaks raises that question."
+    },
+    {
+      "id": "guide-uk261-delay-and-cancellation",
+      "path": "/guides/uk261-delay-and-cancellation/",
+      "file": "guides/uk261-delay-and-cancellation/index.html",
+      "title": "UK261 as your delay lengthens: what changes, and when — DelayPilot",
+      "description": "A UK delay is a sequence, not a single event. Care comes first, a refund choice can open later, and a fixed sum depends on how late you finally arrived."
+    },
+    {
+      "id": "guide-us-automatic-refund-rules",
+      "path": "/guides/us-automatic-refund-rules/",
+      "file": "guides/us-automatic-refund-rules/index.html",
+      "title": "US refund rules and what \"automatic\" actually means — DelayPilot",
+      "description": "The US federal refund layer: which events trigger it, why declining the alternative matters, and what automatic does and does not promise."
+    },
+    {
+      "id": "guide-voluntary-commitments-vs-legal-rights",
+      "path": "/guides/voluntary-commitments-vs-legal-rights/",
+      "file": "guides/voluntary-commitments-vs-legal-rights/index.html",
+      "title": "Is that a rule or a promise? Four questions that tell you — DelayPilot",
+      "description": "Voluntary airline commitments and binding rules look identical on a help page. Four questions separate them before you need the difference."
+    },
+    {
+      "id": "guide-what-an-faa-ground-stop-means",
+      "path": "/guides/what-an-faa-ground-stop-means/",
+      "file": "guides/what-an-faa-ground-stop-means/index.html",
+      "title": "Ground stops, ground delay programs, and what they mean for you — DelayPilot",
+      "description": "Air traffic measures are decisions about the system, not about your flight. Here is what the common ones do, where to read them, and what they do not prove."
+    },
+    {
+      "id": "guide-when-a-schedule-change-may-qualify-for-a-refund",
+      "path": "/guides/when-a-schedule-change-may-qualify-for-a-refund/",
+      "file": "guides/when-a-schedule-change-may-qualify-for-a-refund/index.html",
+      "title": "The schedule change email: read it before you tap accept — DelayPilot",
+      "description": "Schedule changes arrive quietly, weeks ahead, with a friendly accept button. What changed and whether you accept it decide whether a refund stays available."
+    },
+    {
+      "id": "passenger-rights-canada",
+      "path": "/passenger-rights/canada/",
+      "file": "passenger-rights/canada/index.html",
+      "title": "Canada APPR: the three control categories that decide everything — DelayPilot",
+      "description": "How the Air Passenger Protection Regulations sort a disruption into within control, within control for safety, or outside control, and what each changes."
+    },
+    {
+      "id": "passenger-rights-eu",
+      "path": "/passenger-rights/eu/",
+      "file": "passenger-rights/eu/index.html",
+      "title": "EU air passenger rights under the rule currently in force — DelayPilot",
+      "description": "How EC 261 is structured: coverage, care, rerouting, cancellation notice, arrival delay at the final destination, and extraordinary circumstances."
+    },
+    {
+      "id": "passenger-rights-uk",
+      "path": "/passenger-rights/uk/",
+      "file": "passenger-rights/uk/index.html",
+      "title": "UK air passenger rights: how UK261 is structured — DelayPilot",
+      "description": "UK261 read from CAA guidance: which flights it reaches, care while you wait, the reroute-or-refund choice, and why separate tickets are not one journey."
+    },
+    {
+      "id": "passenger-rights-us",
+      "path": "/passenger-rights/us/",
+      "file": "passenger-rights/us/index.html",
+      "title": "US air passenger rights: five layers, not one rule — DelayPilot",
+      "description": "US refund rules, voluntary commitments, denied-boarding rules, enforcement guidance and the contract of carriage are five separate things."
     }
   ]
 }

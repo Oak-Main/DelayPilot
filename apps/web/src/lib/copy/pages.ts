@@ -325,9 +325,16 @@ export const pages = {
       'Plain-language guides to disruption, refunds, connections, evidence, and the terms airlines use, each one sourced, dated, and reviewed.',
     h1: 'Guides',
     intro:
-      'DelayPilot guides explain flight provenance labels, realistic connection-slack math, heuristic disruption risk bands, evidence capture, and U.S. airline disruption rules in plain language. Every published guide carries an explicit review date and cites the official regulatory text or internal specification behind each statement.',
+      'DelayPilot guides explain what to do when a flight changes, how much time a connection needs, and the refund and passenger-rights rules in the United States, the European Union, the United Kingdom and Canada. Every published guide carries an explicit review date and cites the official regulatory text or internal specification behind each statement.',
     readMore: 'Read the guide',
     reviewedLabel: 'Last reviewed',
+    /** Headings of the groups in `components/guide-lists.ts`. */
+    groupHeadings: {
+      'when-your-flight-changes': 'When your flight changes',
+      connections: 'Connections',
+      'refunds-and-rights': 'Refunds and passenger rights',
+      'flight-information': 'Reading flight information',
+    },
   },
 
   /**
@@ -563,6 +570,8 @@ export const pages = {
   article: {
     answerFirstLabel: 'The short answer',
     reviewedLabel: 'Reviewed',
+    /** Above an article that shows regulatory values; followed by a date and the laws. */
+    ruleValuesLabel: 'Amounts and time limits checked on',
     sourcesHeading: 'Sources',
     sourcesIntro:
       'The registry entries this page is built on. Each one is checked against the publisher before any rule that depends on it is published.',

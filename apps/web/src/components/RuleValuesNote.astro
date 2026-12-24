@@ -1,0 +1,23 @@
+---
+/** Names the law and the check date behind the rule values an article shows. */
+import { pages } from '../lib/copy/pages.ts'
+import { ruleValuesReviewedAt } from './rule-slots.ts'
+
+interface Props {
+  instruments: readonly string[]
+}
+
+const { instruments } = Astro.props
+---
+
+{
+  instruments.length > 0 && (
+    <p class="dpx-article__meta">
+      <span>
+        {pages.article.ruleValuesLabel}{' '}
+        <time datetime={ruleValuesReviewedAt}>{ruleValuesReviewedAt}</time>.{' '}
+        {instruments.join('. ')}.
+      </span>
+    </p>
+  )
+}

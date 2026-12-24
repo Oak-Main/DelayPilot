@@ -2,17 +2,17 @@
 title: 'Reading a METAR and a TAF without over-reading them'
 description: 'One is an observation at a station, the other a forecast for the airport. What each contains, and the conclusions neither one supports.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Teach the observation-versus-forecast distinction in aviation weather products and set hard limits on what a passenger may infer from either.'
 answerFirst: 'A METAR reports conditions observed at a specific station at a specific moment. A TAF is a forecast for an airport, covering a defined period and revised as conditions change. Both describe operational conditions and nothing else — they do not say whether a flight is safe, whether it will be cancelled, or who is responsible when it is.'
 sources:
-  - awc-data-api
+  - awc-product-help
 internalRefs:
   - 'AGENTS.md §1.3'
   - 'AGENTS.md §2'
   - 'DIRECTIVE.md §13'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-12-11'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-06-22'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -26,9 +26,9 @@ Airport weather products look cryptic and are not. They are a compressed, standa
 
 The distinction does all the work.
 
-A **METAR** is an observation. It is a record of what was measured at a particular station at a particular time, usually issued on a regular cycle with additional reports when something changes materially. It tells you what happened; it makes no claim about what happens next.
+A **METAR** is an observation. It is a record of what was measured at a particular station at a particular time, usually issued once an hour, with an extra report (a SPECI) when something changes materially. It tells you what happened; it makes no claim about what happens next.
 
-A **TAF** is a forecast. It is issued for an airport, covers a defined period, and is amended when the forecaster's expectation changes. It uses change groups to express the difference between a condition expected to persist, a condition expected to arrive gradually, and a condition expected only temporarily or with some probability.
+A **TAF** is a forecast. It covers the area within 5 statute miles of the center of an airport's runways. In the United States most run for 24 hours, some for 30, and new ones come out at least four times a day. A forecast is amended when the forecaster's expectation changes. It uses change groups to express the difference between a condition expected to persist, a condition expected to arrive gradually, and a condition expected only temporarily or with some probability.
 
 Confusing the two produces both classic errors: treating a snapshot as a prediction, and treating a forecast as a fact that has already occurred.
 
@@ -44,13 +44,13 @@ Without decoding the exact syntax, the fields are the same ones you would want i
 - **Pressure** — the altimeter setting.
 - **Remarks** — additional detail, which varies by country and station.
 
-The exact abbreviations, the units each field uses, the reporting cadence, and the meaning of each change group are defined by the issuing authority. This page deliberately does not restate them from memory, because a weather code restated wrongly is worse than one not restated at all. Read them from the data service that publishes them.
+The exact abbreviations and units are defined by the issuing authority, and some vary by country. Look them up on the [Aviation Weather Center help page](https://aviationweather.gov/help/data/) rather than guessing, because a weather code read wrongly is worse than one not read at all.
 
 ## Why the station matters
 
 A METAR belongs to a station, not to a city. That station is usually at the airport, which is what makes it useful, and it is still a point measurement: fog can sit over one end of an airfield and not the other, and a thunderstorm a short distance away is not at the station at all.
 
-DelayPilot names the station it is using for an airport, rather than presenting weather as an ambient property of the place. When the nearest usable station is not the airport itself, that is a fact worth showing rather than hiding.
+When you look up a report, check which station it is. When the nearest usable station is not the airport itself, treat the report as a guide to the area.
 
 ## The conclusions neither product supports
 
@@ -62,11 +62,11 @@ This is the section that matters, and it is short.
 
 **Neither proves a legal cause.** This is the misreading this page exists to prevent. A dramatic forecast does not establish that a specific disruption was outside an airline's control, and it says nothing about whether all reasonable measures were taken. Weather near an airport is context. It is never, on its own, a determination.
 
-## How DelayPilot uses them
+## What DelayPilot does with them
 
-As operational context with visible provenance. Observed and forecast conditions are stored in their own fields, separate from an airline-stated cause and separate from a provider-stated cause, and they are displayed with the station used, the time of the observation or the forecast issue, and a freshness label. Where the most recent data is older than we would like, it is labelled stale rather than quietly shown as current.
+DelayPilot shows no live weather today. When you read a report elsewhere, note the station, the time of the observation or the forecast issue, and how old it is.
 
-We do not convert weather into a probability of disruption. Where an assessment rests on weather at all, it is labelled as a heuristic risk band rather than as a calibrated figure, which is explained in [how DelayPilot estimates disruption risk](/guides/how-delaypilot-estimates-disruption-risk/).
+We do not convert weather into a probability of disruption either. How we describe risk without a percentage is explained in [how DelayPilot estimates disruption risk](/guides/how-delaypilot-estimates-disruption-risk/).
 
 ## What you still need to know
 
@@ -82,8 +82,8 @@ To connect weather to your own flight you need two things the weather products c
 
 ## Sources
 
-- `awc-data-api` — the aviation weather data service that publishes observations and forecasts, and the authority for every field and abbreviation described above.
+- Aviation Weather Center: the U.S. service that publishes observations and forecasts.
 
-Each claim is mapped to that entry in `apps/web/src/content/claim-map.json`. It has not been opened and verified in the build environment that produced this page, so the page is held at source review and is not published. No code, unit, cadence, or threshold is restated here from memory.
+The source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

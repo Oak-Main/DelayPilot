@@ -145,5 +145,6 @@ export const home = {
     intro:
       'Short, plain guides for the decisions you may face at the gate: what to ask the airline for, what to keep, how much time a transfer really needs, and what a holiday waiver covers. Every guide shows the date it was last reviewed and links to the sources behind it.',
     readMore: 'Read the guide',
+    allLabel: 'See all guides',
   },
 } as const

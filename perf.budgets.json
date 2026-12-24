@@ -110,18 +110,18 @@
       "why": "Measured 56912 B gz across 18 files: the icon set, both Open Graph renditions, and eight standalone brand/motif SVGs that no page references because the motifs are inlined into the HTML. 12.5% headroom."
     },
     "documentWireBytesTotal": {
-      "budget": 188822,
+      "budget": 319500,
       "comparison": "max",
       "unit": "byte",
       "owner": "frontend-ui-engineer",
-      "why": "Original measurement 154507 B gz across 20 documents. Owner-approved 2026-12-21 route addition raises this ceiling by exactly 7320 B gz: 174955 B on the pre-advisory main revision to 182275 B on the advisory revision, preserving 45 B of measured headroom. Owner-approved 2026-12-22 route addition raises it by exactly the 6502 B gz growth (179795 B to 186297 B), preserving 2525 B. See docs/PERFORMANCE.md. This is the budget that catches the regression per-route ceilings miss — every page getting a little heavier at once, which is what a layout or footer change does."
+      "why": "Original measurement 154507 B gz across 20 documents. Owner-approved 2026-12-21 route addition raises this ceiling by exactly 7320 B gz: 174955 B on the pre-advisory main revision to 182275 B on the advisory revision, preserving 45 B of measured headroom. Owner-approved 2026-12-22 route addition raises it by exactly the 6502 B gz growth (179795 B to 186297 B), preserving 2525 B. Owner-approved 2026-12-24 route addition (13 guides and 4 country pages, DP-4): measured 317872 B. See docs/PERFORMANCE.md. This is the budget that catches the regression per-route ceilings miss — every page getting a little heavier at once, which is what a layout or footer change does."
     },
     "buildWireBytesTotal": {
-      "budget": 307320,
+      "budget": 438500,
       "comparison": "max",
       "unit": "byte",
       "owner": "frontend-ui-engineer",
-      "why": "Original measurement 270163 B gz over 52 emitted files. Owner-approved 2026-12-21 route addition raises this ceiling by exactly 7320 B gz: 292751 B on the pre-advisory main revision to 300071 B on the advisory revision, preserving 7249 B of measured headroom. See docs/PERFORMANCE.md. Deploy weight, not wire weight: it also covers files no page requests."
+      "why": "Original measurement 270163 B gz over 52 emitted files. Owner-approved 2026-12-21 route addition raises this ceiling by exactly 7320 B gz: 292751 B on the pre-advisory main revision to 300071 B on the advisory revision, preserving 7249 B of measured headroom. Owner-approved 2026-12-24 route addition (13 guides and 4 country pages, DP-4): measured 434810 B. See docs/PERFORMANCE.md. Deploy weight, not wire weight: it also covers files no page requests."
     },
     "routeCount": {
       "budget": 20,

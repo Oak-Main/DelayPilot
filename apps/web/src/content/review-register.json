@@ -153,6 +153,31 @@
       "gate": "EDITORIAL_POLICY §§2.2–2.4",
       "entries": ["guides/controllable-vs-uncontrollable-us-disruption"],
       "note": "The regulatory review verified the DOT dashboard and refund guidance, the Section 511(b) final rule and effective-date notice, and the renumbering notice. The owner authorized publication for this named topic after verification. This entry contains no eligibility rule slots."
+    },
+    {
+      "date": "2026-12-24",
+      "raisedBy": "owner (explicit instruction: run all fixes and deploy end to end)",
+      "gate": "EDITORIAL_POLICY §§2.2–2.4",
+      "entries": [
+        "guides/canada-appr-delay-and-cancellation",
+        "guides/eu-2026-reform-timeline",
+        "guides/eu-rights-under-the-current-rule",
+        "guides/flight-cancelled-what-to-do",
+        "guides/metar-taf-terms",
+        "guides/missed-connection-on-one-ticket",
+        "guides/self-transfer-risk",
+        "guides/travel-insurance-timing-and-pre-existing-disruption",
+        "guides/uk261-delay-and-cancellation",
+        "guides/us-automatic-refund-rules",
+        "guides/voluntary-commitments-vs-legal-rights",
+        "guides/what-an-faa-ground-stop-means",
+        "guides/when-a-schedule-change-may-qualify-for-a-refund",
+        "passenger-rights/canada",
+        "passenger-rights/eu",
+        "passenger-rights/uk",
+        "passenger-rights/us"
+      ],
+      "note": "An AI reviewer (Claude) reread every cited source on December 24, 2026, corrected or confirmed each mapped claim, and wrote the regulatory values once in data/rights/values/reference-values.json. The owner authorized publication. No lawyer has reviewed these entries, and the editorial policy page says so."
     }
   ],
   "entries": [
@@ -161,19 +186,23 @@
       "path": "apps/web/src/content/guides/canada-appr-delay-and-cancellation.md",
       "route": "/guides/canada-appr-delay-and-cancellation/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["cta-delays-cancellations", "cta-rebooking-refunds-compensation"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": [
+        "ca-appr-sor-2019-150",
+        "cta-delays-cancellations",
+        "cta-rebooking-refunds-compensation"
+      ],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.4"],
       "ruleSetRefs": [
         {
           "jurisdiction": "canada",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -248,24 +277,24 @@
       "path": "apps/web/src/content/guides/eu-2026-reform-timeline.md",
       "route": "/guides/eu-2026-reform-timeline/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["eu-your-europe-air", "eu-reg-2026-2202"],
-      "contextSources": ["eu-council-2026-07-13"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": ["eu-reg-2026-2202", "eu-reg-261-2004", "eu-your-europe-air"],
+      "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §3.5", "DIRECTIVE.md §15.2", "AGENTS.md §1.3"],
       "ruleSetRefs": [
         {
           "jurisdiction": "eu",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
         "{{rule:eu:care.thresholds}}",
-        "{{rule:eu:compensation.bands}}",
+        "{{rule:eu:compensation.distanceBands}}",
         "{{rule:eu:current.effectiveFrom}}",
         "{{rule:eu:current.version}}",
         "{{rule:eu:delay.compensationThreshold}}",
@@ -282,25 +311,24 @@
       "path": "apps/web/src/content/guides/eu-rights-under-the-current-rule.md",
       "route": "/guides/eu-rights-under-the-current-rule/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["eu-your-europe-air"],
-      "contextSources": ["eu-council-2026-07-13"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": ["eu-reg-261-2004", "eu-your-europe-air", "eu-reg-2026-2202"],
+      "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.2"],
       "ruleSetRefs": [
         {
           "jurisdiction": "eu",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
         "{{rule:eu:cancellation.noticeBands}}",
         "{{rule:eu:care.thresholds}}",
-        "{{rule:eu:compensation.bands}}",
         "{{rule:eu:compensation.distanceBands}}",
         "{{rule:eu:delay.compensationThreshold}}",
         "{{rule:eu:rerouting.reduction}}"
@@ -338,18 +366,13 @@
       "path": "apps/web/src/content/guides/flight-cancelled-what-to-do.md",
       "route": "/guides/flight-cancelled-what-to-do/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": [
-        "dot-refunds",
-        "eu-your-europe-air",
-        "uk-caa-delays",
-        "cta-rebooking-refunds-compensation"
-      ],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": ["us-14cfr-260", "eu-reg-261-2004", "uk-caa-delays", "ca-appr-sor-2019-150"],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15", "DIRECTIVE.md §26"],
       "ruleSetRefs": [],
@@ -414,13 +437,13 @@
       "path": "apps/web/src/content/guides/metar-taf-terms.md",
       "route": "/guides/metar-taf-terms/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["awc-data-api"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-06-22",
+      "sources": ["awc-product-help"],
       "contextSources": [],
       "internalRefs": ["AGENTS.md §1.3", "AGENTS.md §2", "DIRECTIVE.md §13"],
       "ruleSetRefs": [],
@@ -458,16 +481,18 @@
       "path": "apps/web/src/content/guides/missed-connection-on-one-ticket.md",
       "route": "/guides/missed-connection-on-one-ticket/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
       "sources": [
+        "eu-reg-261-2004",
         "eu-your-europe-air",
+        "uk-reg-261-2004",
         "uk-caa-delays",
-        "dot-refunds",
+        "us-14cfr-260",
         "cta-rebooking-refunds-compensation"
       ],
       "contextSources": [],
@@ -475,11 +500,11 @@
       "ruleSetRefs": [
         {
           "jurisdiction": "eu",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         },
         {
           "jurisdiction": "uk",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -520,23 +545,23 @@
       "path": "apps/web/src/content/guides/self-transfer-risk.md",
       "route": "/guides/self-transfer-risk/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["eu-your-europe-air", "uk-caa-delays"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-03-24",
+      "sources": ["eu-reg-261-2004", "uk-reg-261-2004", "uk-caa-delays", "eu-your-europe-air"],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §13", "DIRECTIVE.md §15.3", "DIRECTIVE.md §27"],
       "ruleSetRefs": [
         {
           "jurisdiction": "eu",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         },
         {
           "jurisdiction": "uk",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": ["{{rule:eu:care.thresholds}}", "{{rule:uk:care.thresholds}}"],
@@ -548,13 +573,13 @@
       "path": "apps/web/src/content/guides/travel-insurance-timing-and-pre-existing-disruption.md",
       "route": "/guides/travel-insurance-timing-and-pre-existing-disruption/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["dot-refunds", "eu-your-europe-air"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-03-24",
+      "sources": ["us-14cfr-260", "eu-reg-261-2004"],
       "contextSources": [],
       "internalRefs": ["AGENTS.md §4", "DIRECTIVE.md §20", "DIRECTIVE.md §26"],
       "ruleSetRefs": [],
@@ -567,19 +592,19 @@
       "path": "apps/web/src/content/guides/uk261-delay-and-cancellation.md",
       "route": "/guides/uk261-delay-and-cancellation/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["uk-caa-delays", "eu-your-europe-air"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-03-24",
+      "sources": ["uk-reg-261-2004", "uk-caa-delays", "eu-your-europe-air"],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.3"],
       "ruleSetRefs": [
         {
           "jurisdiction": "uk",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -598,19 +623,19 @@
       "path": "apps/web/src/content/guides/us-automatic-refund-rules.md",
       "route": "/guides/us-automatic-refund-rules/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["dot-refunds", "dot-whats-new"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": ["us-14cfr-260", "dot-refunds", "dot-renumbered-flight-enforcement"],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.1"],
       "ruleSetRefs": [
         {
           "jurisdiction": "us",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -631,19 +656,24 @@
       "path": "apps/web/src/content/guides/voluntary-commitments-vs-legal-rights.md",
       "route": "/guides/voluntary-commitments-vs-legal-rights/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["dot-dashboard", "dot-refunds", "dot-whats-new"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": [
+        "dot-dashboard",
+        "us-14cfr-260",
+        "dot-renumbered-flight-enforcement",
+        "dot-refunds"
+      ],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.1"],
       "ruleSetRefs": [
         {
           "jurisdiction": "us",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -660,18 +690,18 @@
       "path": "apps/web/src/content/guides/what-an-faa-ground-stop-means.md",
       "route": "/guides/what-an-faa-ground-stop-means/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["faa-nas-status", "awc-data-api"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-06-22",
+      "sources": ["faa-order-ground-stops", "faa-nas-status"],
       "contextSources": [],
       "internalRefs": ["AGENTS.md §1.3", "DIRECTIVE.md §13"],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 5,
+      "claimCount": 4,
       "unsourcedClaimCount": 0
     },
     {
@@ -679,15 +709,18 @@
       "path": "apps/web/src/content/guides/when-a-schedule-change-may-qualify-for-a-refund.md",
       "route": "/guides/when-a-schedule-change-may-qualify-for-a-refund/",
       "pageType": "guide",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
       "sources": [
+        "us-14cfr-260",
+        "eu-reg-261-2004",
+        "ca-appr-sor-2019-150",
+        "dot-renumbered-flight-enforcement",
         "dot-refunds",
-        "dot-whats-new",
         "eu-your-europe-air",
         "cta-rebooking-refunds-compensation"
       ],
@@ -695,16 +728,16 @@
       "internalRefs": ["DIRECTIVE.md §15"],
       "ruleSetRefs": [
         {
-          "jurisdiction": "us",
-          "version": "none-in-force"
+          "jurisdiction": "canada",
+          "version": "2026-12-24.1"
         },
         {
           "jurisdiction": "eu",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         },
         {
-          "jurisdiction": "canada",
-          "version": "none-in-force"
+          "jurisdiction": "us",
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -722,19 +755,23 @@
       "path": "apps/web/src/content/passenger-rights/canada.md",
       "route": "/passenger-rights/canada/",
       "pageType": "rights-explainer",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["cta-delays-cancellations", "cta-rebooking-refunds-compensation"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": [
+        "ca-appr-sor-2019-150",
+        "cta-delays-cancellations",
+        "cta-rebooking-refunds-compensation"
+      ],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.4"],
       "ruleSetRefs": [
         {
           "jurisdiction": "canada",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -758,25 +795,24 @@
       "path": "apps/web/src/content/passenger-rights/eu.md",
       "route": "/passenger-rights/eu/",
       "pageType": "rights-explainer",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["eu-your-europe-air", "eu-reg-2026-2202"],
-      "contextSources": ["eu-council-2026-07-13"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": ["eu-reg-261-2004", "eu-your-europe-air", "eu-reg-2026-2202"],
+      "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.2", "DIRECTIVE.md §3.5"],
       "ruleSetRefs": [
         {
           "jurisdiction": "eu",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
         "{{rule:eu:cancellation.noticeBands}}",
         "{{rule:eu:care.thresholds}}",
-        "{{rule:eu:compensation.bands}}",
         "{{rule:eu:compensation.distanceBands}}",
         "{{rule:eu:coverage.tests}}",
         "{{rule:eu:delay.compensationThreshold}}",
@@ -817,19 +853,19 @@
       "path": "apps/web/src/content/passenger-rights/uk.md",
       "route": "/passenger-rights/uk/",
       "pageType": "rights-explainer",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-12-11",
-      "sources": ["uk-caa-delays", "eu-your-europe-air", "icao-montreal"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-03-24",
+      "sources": ["uk-reg-261-2004", "uk-caa-delays", "eu-your-europe-air", "icao-montreal"],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.3", "DIRECTIVE.md §15.5"],
       "ruleSetRefs": [
         {
           "jurisdiction": "uk",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -849,19 +885,25 @@
       "path": "apps/web/src/content/passenger-rights/us.md",
       "route": "/passenger-rights/us/",
       "pageType": "rights-explainer",
-      "status": "source_review",
+      "status": "published",
       "indexable": true,
-      "servedThisBuild": false,
-      "inSitemap": false,
-      "reviewedAt": "2026-09-12",
-      "nextReviewDue": "2026-10-12",
-      "sources": ["dot-refunds", "dot-whats-new", "dot-dashboard"],
+      "servedThisBuild": true,
+      "inSitemap": true,
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-23",
+      "sources": [
+        "us-14cfr-260",
+        "us-14cfr-250",
+        "dot-refunds",
+        "dot-renumbered-flight-enforcement",
+        "dot-dashboard"
+      ],
       "contextSources": [],
       "internalRefs": ["DIRECTIVE.md §15.1", "docs/EDITORIAL_POLICY.md"],
       "ruleSetRefs": [
         {
           "jurisdiction": "us",
-          "version": "none-in-force"
+          "version": "2026-12-24.1"
         }
       ],
       "ruleSlots": [
@@ -872,7 +914,6 @@
         "{{rule:us:enforcementDiscretion.window}}",
         "{{rule:us:refund.form}}",
         "{{rule:us:refund.significantChange}}",
-        "{{rule:us:refund.significantDelay}}",
         "{{rule:us:refund.timing}}",
         "{{rule:us:refund.triggers}}"
       ],

@@ -2,19 +2,20 @@
 title: 'Canada: the written question that decides your APPR claim'
 description: 'In Canada the airline assigns the reason category, and that assignment drives everything. Ask for it in writing on the day, and keep every notification.'
 pageType: guide
-status: source_review
+status: published
 intent: "Show a Canadian passenger how to obtain and use the airline's stated reason category in writing, and how the communication obligations create a usable record."
 answerFirst: 'In Canada, the airline sorts your disruption into a reason category, and that sorting decides what it must do for you and whether a fixed sum can arise. Ask for the category and the reason in writing on the day of the disruption. There is a time limit for asking the airline for a fixed sum, so this is one of the few places where moving early genuinely matters.'
 sources:
+  - ca-appr-sor-2019-150
   - cta-delays-cancellations
   - cta-rebooking-refunds-compensation
 ruleSetRefs:
   - jurisdiction: canada
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §15.4'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-10-12'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-23'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -37,15 +38,25 @@ That is the whole technique. It works because the airline has to have an answer,
 
 ## What the airline is supposed to be doing while you wait
 
-The regulations attach obligations to the waiting itself. The airline is expected to keep you informed on a defined cadence, to look after you where the category calls for it, and to get you to your destination by rebooking within defined windows, with a refund available where that does not happen or no longer serves your purpose. Those values come from the rule set: {{rule:canada:communication.cadence}}, {{rule:canada:care.thresholds}}, {{rule:canada:rebooking.windows}}, {{rule:canada:refund.conditions}}.
+The regulations attach obligations to the waiting itself. The airline is expected to keep you informed on a defined cadence, to look after you where the category calls for it, and to get you to your destination by rebooking within defined windows, with a refund available where that does not happen or no longer serves your purpose.
+
+- **Updates during a delay.** {{rule:canada:communication.cadence}}
+- **Care.** {{rule:canada:care.thresholds}}
+- **Rebooking.** {{rule:canada:rebooking.windows}}
+- **Refund.** {{rule:canada:refund.conditions}}
 
 The communication obligation is an easy one to overlook, and it has a useful side effect: each update you receive is a timestamped record of what the airline knew and when. Keep them all, including the ones that told you nothing.
 
 ## The fixed sum, and the clock on it
 
-Where a fixed sum arises, it is calculated from your arrival delay at your destination, in bands, and it depends on whether the carrier is treated as large or small. Carrier class is a defined classification read from the official source, not a judgement about the airline's size or reputation: {{rule:canada:carrierClass.definition}}, {{rule:canada:compensation.largeCarrier}}, {{rule:canada:compensation.smallCarrier}}, {{rule:canada:compensation.arrivalDelayBands}}.
+Where a fixed sum arises, it is calculated from your arrival delay at your destination, in bands, and it depends on whether the carrier is treated as large or small.
 
-There is a time limit for asking the airline, and it is a rule-set value with an effective date: {{rule:canada:claim.deadline}}. This is the reason Canada is the jurisdiction where procrastination costs the most. Ask inside the limit even if you are still gathering evidence; a request made in time can be supplemented later, while a request made late is simply late.
+- **Large or small.** {{rule:canada:carrierClass.definition}}
+- **Large airline.** {{rule:canada:compensation.largeCarrier}}
+- **Small airline.** {{rule:canada:compensation.smallCarrier}}
+- **Delay bands.** {{rule:canada:compensation.arrivalDelayBands}}
+
+There is a time limit. {{rule:canada:claim.deadline}} Ask inside the limit even if you are still gathering evidence; a request made in time can be supplemented later, while a request made late is simply late.
 
 ## Cause is claimed by the airline and resolved by the regulator
 
@@ -53,11 +64,11 @@ The airline makes the initial category assignment and has an obvious interest in
 
 The category must not be inferred from the weather either. A snowstorm at the airport is context. It does not establish that your specific cancellation was outside the carrier's control, and the same storm produces disruptions on both sides of the line — an aircraft that could not land is a different story from an aircraft on the ground with no crew available to fly it.
 
-DelayPilot records an airline-stated cause as airline-stated, a provider-reported cause as provider-reported, and observed weather as context. None of the three becomes a determination on our screen.
+Keep three things apart in your notes: what the airline said, what the weather was, and what the regulator decides. Only the last is a determination.
 
 ## Proposals are not rules
 
-Canadian passenger-rights rules have been through consultation and proposed amendment, and coverage of those proposals reads very much like coverage of law. A consultation paper, a draft regulation, or an announcement is not a rule in force. DelayPilot activates a Canadian rule version only once it is verified as in force, and says so beside the version. If an article tells you the rules "now" say something, check whether it means now or soon.
+Canadian passenger-rights rules have been through consultation and proposed amendment, and coverage of those proposals reads very much like coverage of law. A consultation paper, a draft regulation, or an announcement is not a rule in force. This page describes the regulations in force. If an article tells you the rules "now" say something, check whether it means now or soon.
 
 ## What you still need to know
 
@@ -74,9 +85,10 @@ A Canadian assessment usually waits on: the category the airline assigned and it
 
 ## Sources
 
-- `cta-delays-cancellations` — the regulator's own explanation of delays and cancellations.
-- `cta-rebooking-refunds-compensation` — the regulator's own material on rebooking, refunds, and compensation, including the claim process.
+- Air Passenger Protection Regulations (SOR/2019-150): the rule itself.
+- Canadian Transportation Agency: delays and cancellations.
+- Canadian Transportation Agency: rebooking, refunds and compensation, including the claim process.
 
-Each claim is mapped to one of those entries in `apps/web/src/content/claim-map.json`. Neither has been opened and verified in the build environment that produced this page, so it is held at source review and is not published. Because this material carries a claim deadline, it also carries our shortest review interval.
+Each source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

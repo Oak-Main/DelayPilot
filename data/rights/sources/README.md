@@ -70,10 +70,10 @@ All five, at the moment of publication:
 | UK           | `uk-reg-261-2004`      | `uk-caa-delays`                                                  |
 | Canada       | `ca-appr-sor-2019-150` | `cta-delays-cancellations`, `cta-rebooking-refunds-compensation` |
 | US refunds   | `us-14cfr-260`         | `dot-refunds` (+ `dot-whats-new` as guidance annotation)         |
-| US oversales | `us-14cfr-250`         | `dot-refunds`                                                    |
+| US oversales | `us-14cfr-250`         | None yet; the amounts are read from the regulation itself        |
 
 The EU reform is recorded as `eu-reg-2026-2202`. It stays `adopted_not_effective` until it applies on
-2027-10-23. Its amended provisions have not been reviewed, so no reform value may be cited yet.
+2027-10-23. Article 1 was read on 2026-12-24, and reform values are shown as future rules only.
 
 ## 3. Verification procedure (every source, every cycle)
 

@@ -2,23 +2,25 @@
 title: 'Self-transfer: what you are actually buying with two tickets'
 description: 'Two tickets joined by a gap you chose is not one journey. Nothing assumes you get rebooked, your bag usually stops short, and you are recorded as a no-show.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Show which protections you should not assume you have when a connection is made on separate tickets, and how to size and manage a self-transfer gap deliberately.'
 answerFirst: 'A self-transfer is two separate journeys that you have joined yourself. The rules usually treat them that way, so if the first flight is late, nothing assumes an airline will get you onto the second one, your bag usually has to be collected and checked in again, and the second carrier records a passenger who did not turn up. The saving is real; so is the risk, and it lands entirely on you.'
 sources:
-  - eu-your-europe-air
+  - eu-reg-261-2004
+  - uk-reg-261-2004
   - uk-caa-delays
+  - eu-your-europe-air
 ruleSetRefs:
   - jurisdiction: eu
-    version: none-in-force
+    version: '2026-12-24.1'
   - jurisdiction: uk
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §13'
   - 'DIRECTIVE.md §15.3'
   - 'DIRECTIVE.md §27'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-12-11'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-03-24'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -36,13 +38,18 @@ The saving on a self-transfer is not a trick and not a scam. It is the price of 
 
 **Border formalities enter the picture.** Where the transfer involves immigration or customs, the walk is not the constraint; queues are. The same airport can be a comfortable transfer in one direction and an unrealistic one in the other.
 
-**The waiting obligations may not carry across.** The care obligations in the European and UK frameworks attach to the journey the carrier sold you. Where your flights are separate journeys, a delay on the first is not generally treated as creating an obligation on the second: {{rule:eu:care.thresholds}}, {{rule:uk:care.thresholds}}.
+**The waiting obligations may not carry across.** The care obligations in the European and UK frameworks attach to the journey the carrier sold you. Where your flights are separate journeys, a delay on the first is not generally treated as creating an obligation on the second. The UK regulator says the same about self-transfers.
 
-The rules do not generally treat a separate-ticket connection as a protected through journey, however feasible it looked, however it was presented at the point of sale. DelayPilot never labels one as protected, and when we cannot tell from the data which kind of connection you have, we ask you rather than assume — because guessing wrong in the reassuring direction is the error this product is built to avoid.
+The rules do not generally treat a separate-ticket connection as a protected through journey, however feasible it looked, however it was presented at the point of sale. If you cannot tell which kind you have, look for one booking that covers every flight.
 
 ## What the first ticket still gives you
 
-The first flight is a journey in its own right. If it is delayed or cancelled, whatever the applicable framework says about that flight still applies — care while you wait, the reroute-or-refund choice, and in defined circumstances a fixed sum. What it does not usually reach is the money you spent on the second ticket. That second fare is generally a loss you carry, and it is the number people forget when comparing the price of a self-transfer with a through fare.
+The first flight is a journey in its own right. If it is delayed or cancelled, whatever the applicable framework says about that flight still applies — care while you wait, the reroute-or-refund choice, and in defined circumstances a fixed sum.
+
+- **EU care.** {{rule:eu:care.thresholds}}
+- **UK care.** {{rule:uk:care.thresholds}}
+
+What the first ticket does not usually reach is the money you spent on the second ticket. That second fare is generally a loss you carry, and it is the number people forget when comparing the price of a self-transfer with a through fare.
 
 ## Protection products are contracts, not rights
 
@@ -72,9 +79,10 @@ Before you can assess your own exposure: whether the two flights are truly separ
 
 ## Sources
 
-- `eu-your-europe-air` — the EU material on which journeys the framework treats as one.
-- `uk-caa-delays` — the UK regulator's guidance, including its treatment of separate tickets.
+- Regulation (EC) No 261/2004: the EU rule.
+- UK Regulation (EC) No 261/2004: the UK rule, which treats flights booked as a single unit as one journey.
+- UK Civil Aviation Authority: guidance, including self-transfers.
 
-Each regulatory claim is mapped to one of those entries in `apps/web/src/content/claim-map.json`. Neither has been opened and verified in the build environment that produced this page, so it is held at source review and is not published. The operational material above is DelayPilot's own connection method, documented in `DIRECTIVE.md §13`.
+Each source was opened and checked on December 24, 2026. The advice on sizing the gap is DelayPilot's own connection method.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

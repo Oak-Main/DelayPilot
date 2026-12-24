@@ -27,6 +27,7 @@ import Section from '../components/Section.astro'
 import TravelDesk from '../components/TravelDesk.astro'
 import WhenToUseDelayPilot from '../components/WhenToUseDelayPilot.astro'
 import { advisoryState } from '../components/advisory.ts'
+import { homepageGuides } from '../components/guide-lists.ts'
 import { contactRoutesEnabled, servedGuides } from '../components/routes.ts'
 import BaseLayout from '../layouts/BaseLayout.astro'
 
@@ -38,9 +39,14 @@ import { pages } from '../lib/copy/pages.ts'
 
 /** A dated advisory leaves the homepage once its travel dates have passed. */
 const builtAt = new Date()
-const guides = (await servedGuides()).filter(
-  (entry) => !advisoryState(entry.data.travelDatesEnd, builtAt).passed,
+const served = await servedGuides()
+const selected = homepageGuides.flatMap((id) => served.filter((entry) => entry.id === id))
+const notices = served.filter(
+  (entry) =>
+    entry.data.travelDatesEnd !== undefined &&
+    !advisoryState(entry.data.travelDatesEnd, builtAt).passed,
 )
+const guides = [...notices, ...selected]
 const { lastUpdated } = ROUTE_AEO_META.home
 
 /**
@@ -128,6 +134,9 @@ const strip = Object.entries(home.methodologyStrip.links).filter(
             </li>
           ))}
         </ul>
+        <p>
+          <a href="/guides/">{home.guidesStrip.allLabel}</a>
+        </p>
       </Section>
     )
   }

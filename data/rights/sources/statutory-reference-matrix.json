@@ -1,15 +1,15 @@
 {
-  "version": "2026-12-24.1",
-  "reviewedAt": "2026-12-14",
+  "version": "2026-12-24.2",
+  "reviewedAt": "2026-12-24",
   "status": "informational_reference_effective_baselines",
-  "leadAnswer": "Effective air passenger-rights baselines differ across the United States, the European Union, the United Kingdom, Canada, and international Montreal Convention itineraries. DelayPilot compiles currently effective statutory baselines below as version-stamped informational reference material, separate from individualized per-flight determinations and from adopted reforms that do not apply yet. Eligibility depends on the full facts, current law, and the airline or regulator's determination.",
-  "caption": "Currently effective baseline air passenger-rights frameworks (informational reference, reviewed 2026-12-14)",
+  "leadAnswer": "Effective air passenger-rights baselines differ across the United States, the European Union, the United Kingdom, Canada, and international Montreal Convention itineraries. DelayPilot compiles currently effective statutory baselines below as version-stamped informational reference material, separate from individualized per-flight determinations and from adopted reforms that do not apply yet.",
+  "caption": "Air passenger-rights frameworks in effect, reviewed 2026-12-24",
   "rows": [
     {
       "id": "us-dot-part-260",
       "framework": "U.S. DOT Automatic Refund Rule (14 CFR Part 260)",
       "effectiveStatus": "Effective (Oct 28, 2024)",
-      "baselineSummary": "Automatic refund to original payment form within 7 business days (credit card) or 20 calendar days (cash/other) when a passenger declines rebooking or vouchers after cancellation or a 3+ hour domestic / 6+ hour international significant schedule change or delay.",
+      "baselineSummary": "Refund to the original form of payment, within 7 business days (credit card) or 20 calendar days (other payments), when you decline rebooking or vouchers after a cancellation or a significant change. Arriving 3 or more hours late on a domestic trip, or 6 or more on an international one, counts as significant.",
       "sourceId": "us-14cfr-260",
       "sourceLabel": "eCFR 14 CFR Part 260",
       "sourceUrl": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
@@ -18,7 +18,7 @@
       "id": "eu261-uk261",
       "framework": "EU Regulation (EC) No 261/2004 & UK261",
       "effectiveStatus": "Effective baseline (EU 2026 reform applies from Oct 23, 2027)",
-      "baselineSummary": "Care (meals, refreshments, overnight hotel where needed), rerouting or refund, and fixed distance-band compensation of €250 / €400 / €600 (EU) or £220 / £350 / £520 (UK) where qualifying conditions are met, barring extraordinary circumstances.",
+      "baselineSummary": "For an arrival 3 or more hours late or a short-notice cancellation, unless extraordinary circumstances apply: €250 / £220 up to 1,500 km, €400 / £350 up to 3,500 km (and on longer flights inside the EU), €600 / £520 beyond. Meals, hotel where needed, and a choice of rerouting or refund apply whatever the cause.",
       "sourceId": "eu-your-europe-air",
       "sourceLabel": "Your Europe Air Rights",
       "sourceUrl": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
@@ -26,8 +26,8 @@
     {
       "id": "canada-appr",
       "framework": "Canada APPR (SOR/2019-150)",
-      "effectiveStatus": "Effective (proposals under consultation not law)",
-      "baselineSummary": "Carrier-size-tiered delay and cancellation compensation for disruptions within airline control and not required for safety, alongside rebooking or refund choices and standards of treatment (food, drink, communication, overnight lodging).",
+      "effectiveStatus": "Effective",
+      "baselineSummary": "For delays and cancellations within the airline's control and not required for safety: CA$400 / 700 / 1,000 from a large airline, or CA$125 / 250 / 500 from a small one, for arriving 3 to 6, 6 to 9, or 9 or more hours late. You have 1 year to ask. Rebooking, refund and care rules apply alongside.",
       "sourceId": "ca-appr-sor-2019-150",
       "sourceLabel": "Justice Laws SOR/2019-150",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/"
@@ -36,13 +36,13 @@
       "id": "montreal-1999",
       "framework": "Montreal Convention 1999 (Art. 19 & 22)",
       "effectiveStatus": "Revised ICAO limits effective Dec 28, 2024",
-      "baselineSummary": "International carriage liability limits of 1,519 SDR per passenger for baggage destruction, loss, damage, or delay and 6,303 SDR per passenger for proven delay damages; distinct from fixed statutory compensation schemes.",
+      "baselineSummary": "International carriage liability limits of 1,519 SDR per passenger for baggage destruction, loss, damage, or delay and 6,303 SDR per passenger for proven delay damages.",
       "sourceId": "icao-montreal",
-      "sourceLabel": "ICAO Montreal Convention",
-      "sourceUrl": "https://www.icao.int/"
+      "sourceLabel": "ICAO table of revised limits (PDF)",
+      "sourceUrl": "https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf"
     }
   ],
-  "adoptedVsEffectiveNote": "EU reform, checked December 24, 2026: Regulation (EU) 2026/2202 was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then, the current EU rules above continue to apply. In the United States, DOT's July 2026 renumbered-flight enforcement pause through July 7, 2027 is enforcement guidance, not a repeal of 14 CFR Part 260.",
+  "adoptedVsEffectiveNote": "EU reform, checked December 24, 2026: Regulation (EU) 2026/2202 was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then, the current EU rules above continue to apply.",
   "noteSourceId": "eu-reg-2026-2202",
   "noteSourceLabel": "Read Regulation (EU) 2026/2202",
   "noteSourceUrl": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng"
