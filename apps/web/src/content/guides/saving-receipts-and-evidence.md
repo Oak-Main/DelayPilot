@@ -84,6 +84,6 @@ Both are covered in the rights material: start at [how DelayPilot assesses passe
 
 ## Sources
 
-This page makes no external regulatory claim. It documents what DelayPilot's own assessment consumes and how the product handles personal data, citing `DIRECTIVE.md §15` (rights-engine inputs), `DIRECTIVE.md §18.5` (the specified evidence packet), `DIRECTIVE.md §26` (disclaimers), and `AGENTS.md §2` (privacy invariants). Deadlines and thresholds are deliberately absent here; they belong to the jurisdiction pages, where they render from a versioned rule set.
+This page makes no external regulatory claim. It documents what DelayPilot's own assessment consumes and how the product handles personal data, citing `DIRECTIVE.md §15` (rights-engine inputs), `DIRECTIVE.md §18.5` (the specified evidence packet), `DIRECTIVE.md §26` (disclaimers), and `AGENTS.md §2` (privacy invariants). Deadlines and thresholds are deliberately absent here; they belong to the jurisdiction pages, where each one is shown with its law and check date.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

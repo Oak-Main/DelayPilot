@@ -55,6 +55,9 @@ never a zero.
 - [Data sources](https://delaypilot.app/data-sources/): what is read, what it is used for, and what
   is not connected.
 - [Guides](https://delaypilot.app/guides/): the guide index.
+- [Passenger rights](https://delaypilot.app/passenger-rights/): the frameworks compared, with pages for the
+  [United States](https://delaypilot.app/passenger-rights/us/), [European Union](https://delaypilot.app/passenger-rights/eu/),
+  [United Kingdom](https://delaypilot.app/passenger-rights/uk/) and [Canada](https://delaypilot.app/passenger-rights/canada/).
 - [About](https://delaypilot.app/about/): what the product is and is not.
 - [Editorial policy](https://delaypilot.app/editorial-policy/): the workflow a page passes through
   before it is published.

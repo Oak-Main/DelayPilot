@@ -2,19 +2,20 @@
 title: 'UK261 as your delay lengthens: what changes, and when'
 description: 'A UK delay is a sequence, not a single event. Care comes first, a refund choice can open later, and a fixed sum depends on how late you finally arrived.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Follow a UK delay forward in time, showing which obligation becomes live at each stage and what the passenger should ask for at that moment.'
 answerFirst: 'In a UK delay, different things become available at different points. Care while you wait comes first and does not depend on whose fault the delay was. A choice about abandoning the journey can open if the delay runs long enough. A fixed sum, if it arises at all, is decided by how late you reached your final destination and by the cause the airline states.'
 sources:
+  - uk-reg-261-2004
   - uk-caa-delays
   - eu-your-europe-air
 ruleSetRefs:
   - jurisdiction: uk
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §15.3'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-12-11'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-03-24'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -35,7 +36,7 @@ Do not start arguing about cause at this stage. It is too early for anyone to an
 
 ## Stage two: the wait becomes long enough for care
 
-The care obligations — refreshments, a means of communication, and accommodation with transport to it where the wait runs overnight — are triggered by a combination of flight distance and waiting time: {{rule:uk:care.thresholds}}.
+The care obligations — refreshments, a means of communication, and accommodation with transport to it where the wait runs overnight — are triggered by a combination of flight distance and waiting time. {{rule:uk:care.thresholds}}
 
 The important feature of this stage is that care does not wait for the cause argument. An airline that believes the delay was caused by something outside its control still has the care obligation. Passengers routinely leave this on the table because they assume that weather cancels everything.
 
@@ -43,7 +44,7 @@ Ask at the desk. If nothing is forthcoming, buy something reasonable and keep th
 
 ## Stage three: the delay becomes long enough to abandon the journey
 
-Where a delay runs past a defined threshold, the framework can put a different question in front of you: whether to stop travelling and ask for the fare back instead. The threshold is a rule-set value: {{rule:uk:delay.refundThreshold}}.
+Where a delay runs past a defined threshold, the framework can put a different question in front of you: whether to stop travelling and ask for the fare back instead. The threshold: {{rule:uk:delay.refundThreshold}}
 
 This is a real fork, and it is worth thinking about rather than reacting to. Taking the fare back generally ends the journey, which is the right answer when the trip no longer has a purpose and the wrong answer when you still need to get there. If you abandon a journey partway, the position is more complicated than either the desk or this page can settle in a sentence, which is a reason to ask the airline to confirm in writing what it is offering.
 
@@ -51,13 +52,15 @@ This is a real fork, and it is worth thinking about rather than reacting to. Tak
 
 A cancellation replaces the delay question with a choice: be rerouted at the earliest opportunity, be rerouted later at a time that suits you, or take the fare back. The choice is yours, and it is the least reversible thing on this page.
 
-Notice matters here in a way it does not for delays. How far in advance the airline told you is a live test, with bands in the rule set: {{rule:uk:cancellation.noticeBands}}. This is why the timestamp on the cancellation message is evidence rather than clutter.
+Notice matters here in a way it does not for delays. How far in advance the airline told you is a live test. {{rule:uk:cancellation.noticeBands}} This is why the timestamp on the cancellation message is evidence rather than clutter.
 
 ## Stage five: you arrive, eventually
 
 Now the fixed-sum question becomes answerable, because it is decided by how late you reached your final destination — not by how late you left, and not by how long you sat at the gate.
 
-The sums vary by the flight's distance band, and on the longest flights they vary again with the size of the arrival delay: {{rule:uk:compensation.bands}}, {{rule:uk:compensation.distanceBands}}, {{rule:uk:delay.compensationThreshold}}.
+- **Qualifying delay.** {{rule:uk:delay.compensationThreshold}}
+- **By distance.** {{rule:uk:compensation.distanceBands}}
+- **Longest flights.** {{rule:uk:compensation.bands}}
 
 Write down the actual arrival time, to the minute, on the day. It is the fact the bands are measured from, and nothing reconstructs it later.
 
@@ -67,7 +70,7 @@ An airline can assert that the disruption was caused by extraordinary circumstan
 
 It is an assertion by an interested party, not a finding. It is resolved, if you press it, by the regulator's complaint route or a court. And it does not remove the care obligation from stage two.
 
-Nearby weather does not prove it. Neither does a news story about a busy day in the airspace. DelayPilot stores what the airline stated as airline-stated, keeps observed weather as context, and does not merge them.
+Nearby weather does not prove it. Neither does a news story about a busy day in the airspace. Keep what the airline said and what the weather was as two separate notes.
 
 ## What you still need to know
 
@@ -84,9 +87,9 @@ A UK assessment needs five things: the operating carrier, whether your flights w
 
 ## Sources
 
-- `uk-caa-delays` — the UK Civil Aviation Authority's guidance on delays and cancellations; the authority for every UK claim on this page.
-- `eu-your-europe-air` — cited only to support the statement that the EU framework is separate material with its own scope.
+- UK Regulation (EC) No 261/2004, as published on legislation.gov.uk: the rule itself.
+- UK Civil Aviation Authority: guidance on delays and cancellations, including the current sums.
 
-Each claim is mapped to one of those entries in `apps/web/src/content/claim-map.json`. Neither has been opened and verified in the build environment that produced this page, so it is held at source review and is not published.
+Each source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

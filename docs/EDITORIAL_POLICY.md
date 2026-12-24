@@ -252,10 +252,12 @@ Rules for slots:
 
 - Every jurisdiction used in a slot is declared in `ruleSetRefs`, and every declared jurisdiction is
   used by at least one slot.
-- The route shell resolves a slot from the rule set named in `ruleSetRefs`, and renders the value
-  **beside its rule-set version and effective date**. A value without its version is not rendered.
-- An entry containing an unresolvable slot cannot be served. While no rule set is `in_force`, every
-  entry containing a slot stays at `draft` or `source_review` by construction.
+- The route shell resolves a slot from `data/rights/values/reference-values.json`
+  (`apps/web/src/components/rule-slots.ts`). The article states the law and the check date above its
+  body. Each value names the registry sources it was read from, and the page must cite them.
+- A slot with no value stops the build. `apps/web/test/rule-slots.test.ts` also fails when a value's
+  source passes its review date.
+- These values are reference text. They are not a rule set and never feed an assessment of a trip.
 - Named frameworks and their structure may be described in words: EC 261, UK261, APPR, the DOT
   refund rule, the Montreal Convention, "distance bands", "notice periods", "arrival delay at the
   final destination". It is the _values_ that are forbidden, not the concepts.
@@ -520,6 +522,9 @@ Floors: ≥ 400 body words **plus three real data fields** per entry.
 ---
 
 ## 11. Session note — S3, 2026-09-12: source verification is Blocked (external)
+
+**Resolved on 2026-12-24.** The 17 entries still held at `source_review` were reread claim by claim and
+published on the owner's instruction. The note below is history.
 
 The build environment for this session has no outbound HTTPS to any host except the npm registry.
 Every `DIRECTIVE.md §33` regulator host was refused at the proxy (verified this session against

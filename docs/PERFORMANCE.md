@@ -713,3 +713,10 @@ raised: documents total 187,450 B of 188,822 B.
 Three ceilings rose for it, each to the measurement plus a few percent: all scripts 2,700 B, largest
 script 1,500 B, and the tool pages' critical path 55,600 B. Google's own loader is no longer in the
 HTML, so a European or UK page view that has not agreed makes no Google request at all.
+
+## 2026-12-24: 13 guides and four country pages
+
+The owner approved publishing 17 pages. Each one passes the existing guide ceilings, so no per-page
+budget moved. The two site-wide totals count every page and rose with them: documents to 319,500 B
+(317,872 B measured) and the whole build to 438,500 B (434,810 B measured). No visitor downloads
+either total.

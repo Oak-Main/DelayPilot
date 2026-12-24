@@ -95,7 +95,7 @@ const workflow = [
   {
     state: 'Source review',
     serving: 'Not served.',
-    gate: 'This state does not mean the claims are true. It means every one of them has a named place to be checked, and somebody other than the author now has to open it. To leave, a reviewer has opened each cited source, recorded the date it was verified, and confirmed or rejected every mapped claim. A rejected claim is deleted, not reworded: a claim that survives only as a hedge was never supported. Every rule slot in the entry resolves against a rule set in force for its jurisdiction, or the slot is removed along with the sentence around it.',
+    gate: 'This state does not mean the claims are true. It means every one of them has a named place to be checked, and somebody other than the author now has to open it. To leave, a reviewer has opened each cited source, recorded the date it was verified, and confirmed or rejected every mapped claim. A rejected claim is deleted, not reworded: a claim that survives only as a hedge was never supported. Every rule slot in the entry resolves to a checked value with an official source, or the slot is removed along with the sentence around it.',
   },
   {
     state: 'Legal and factual review',
@@ -228,25 +228,24 @@ const workflow = [
 
         <p>
           Instead the sentence is written around a <strong>rule slot</strong>: a placeholder naming
-          a jurisdiction and a path into that jurisdiction's rule set, which the page resolves at
-          build time. Three consequences follow, and all three are the point:
+          a jurisdiction and a value, which the page fills in at build time from one dated file of
+          checked values. Three consequences follow, and all three are the point:
         </p>
 
         <ul>
           <li>
-            <strong>A value is never rendered without its version.</strong> The rule-set version and its
-            effective date are displayed beside the number, so a reader can see which edition of the rule
-            they are looking at.
+            <strong>A value is never rendered without its law and check date.</strong> Both stand at the
+            top of the article, so a reader can see which rule they are looking at and when it was read.
           </li>
           <li>
             <strong>An entry with a slot that cannot resolve is not served.</strong> It does not fall
-            back to a remembered figure and it does not render an empty space; the page simply does not
-            exist until the rule set does.
+            back to a remembered figure and it does not render an empty space; the build stops until the
+            value has a source.
           </li>
           <li>
             <strong>The concepts are still explained in words.</strong> Named frameworks and how they
             are built — distance bands, notice periods, arrival delay at the final destination — are described
-            normally. It is the values that come from the rule set, not the ideas.
+            normally. It is the values that come from the file, not the ideas.
           </li>
         </ul>
 
@@ -320,7 +319,8 @@ const workflow = [
           <li>
             <strong>European Union.</strong> Only the framework currently in force is applied. Bands,
             distance boundaries, the rerouting reduction, notice periods, and delay thresholds all render
-            from the rule set. Extraordinary circumstances is an airline's assertion, subject to determination.
+            from the checked values. Extraordinary circumstances is an airline's assertion, subject to
+            determination.
           </li>
           <li>
             <strong>The 2026 EU reform.</strong> Regulation (EU) 2026/2202 applies from October 23, 2027.
@@ -490,16 +490,20 @@ const workflow = [
 
         <p>
           {entries.length} entries exist: {guideEntries.length} guides and {rightsEntries.length} passenger-rights
-          explainers. {countWith('published')} are published, {countWith('source_review')} are held at
-          source review, and {countWith('draft')} is a draft because it describes a feature that does
-          not exist yet.
+          explainers. {countWith('published')} are published and {countWith('draft')} is a draft because
+          it describes a feature that does not exist yet.
         </p>
 
         <p>
           The source registry holds {registryCounts.total} sources, and {registryCounts.verified} of them
-          have been opened and checked. The entries at source review wait for each claim to be confirmed
-          against its source, and for the versioned rule sets that would supply exact thresholds and deadlines.
-          No rule set is in force, so DelayPilot does not assess an individual trip.
+          have been opened and checked. No rule set for assessing a trip is in force, so DelayPilot does
+          not assess an individual trip.
+        </p>
+
+        <p>
+          On December 24, 2026 the four country pages and thirteen guides were published. An AI
+          reviewer reread every source they cite and confirmed or corrected each claim, and the
+          site's owner authorized publication. No lawyer has reviewed them.
         </p>
 
         <h2>{pages.policy.relatedHeading}</h2>

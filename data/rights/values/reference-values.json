@@ -1,0 +1,199 @@
+{
+  "version": "2026-12-24.1",
+  "purpose": "Regulatory values that guides and rights pages show through {{rule:<jurisdiction>:<path>}} slots. Reference text for readers. It is not an input to any assessment of an individual trip.",
+  "reviewedAt": "2026-12-24",
+  "jurisdictions": {
+    "us": {
+      "label": "United States",
+      "instrument": "14 CFR Parts 250 and 260, DOT notices and the DOT dashboard",
+      "values": {
+        "refund.triggers": {
+          "text": "A refund may be due when the airline cancels your flight, or changes or delays it significantly, and you do not travel and do not accept the rebooking, voucher or credit it offers.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "refund.significantChange": {
+          "text": "Leaving 3 or more hours early on a domestic itinerary (6 or more on an international one), arriving 3 or more hours late (6 or more international), a different origin or destination airport, more connections, or a lower class of service. For a traveler with a disability, a different connecting airport or a substitute aircraft without a needed accessibility feature also counts.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "refund.significantDelay": {
+          "text": "Arriving 3 or more hours late on a domestic itinerary, or 6 or more hours late on an international one.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "refund.form": {
+          "text": "The original form of payment, including airline miles, or a cash equivalent you agree to. Taxes and unused extras are included, and no processing fee may be taken out.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "refund.timing": {
+          "text": "Within 7 business days for a credit card payment and within 20 calendar days for other payments.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "refund.automaticConditions": {
+          "text": "The airline cancels and offers no alternative, you reject the alternative, or you do not answer and the flight leaves without you.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "dashboard.commitmentCategories": {
+          "text": "Rebooking on the same airline or a partner, meals, a hotel, ground transport, and any cash, credit or miles, for delays and cancellations the airline controls.",
+          "sourceIds": ["dot-dashboard"]
+        },
+        "deniedBoarding.conditions": {
+          "text": "You hold a confirmed seat on an oversold flight leaving a U.S. airport, on an aircraft with 30 or more seats, and you are refused boarding against your will. There are exceptions, such as not meeting the airline's check-in terms.",
+          "sourceIds": ["us-14cfr-250"]
+        },
+        "deniedBoarding.amounts": {
+          "text": "At least 200% of the fare or $1,075, whichever is lower, when the replacement was planned to arrive 1 to 2 hours late on a domestic trip or 1 to 4 hours late on an international one. At least 400% of the fare or $2,150, whichever is lower, when it was planned to arrive later than that. Nothing when it was planned to arrive within 1 hour.",
+          "sourceIds": ["us-14cfr-250"]
+        },
+        "enforcementDiscretion.scope": {
+          "text": "Flights that got a new flight number, where the airline moved you to the new number without a significant change or delay.",
+          "sourceIds": ["dot-renumbered-flight-enforcement"]
+        },
+        "enforcementDiscretion.window": {
+          "text": "July 7, 2026 to July 7, 2027.",
+          "sourceIds": ["dot-renumbered-flight-enforcement"]
+        }
+      }
+    },
+    "eu": {
+      "label": "European Union",
+      "instrument": "Regulation (EC) No 261/2004",
+      "values": {
+        "current.version": {
+          "text": "Regulation (EC) No 261/2004",
+          "sourceIds": ["eu-reg-261-2004"]
+        },
+        "current.effectiveFrom": {
+          "text": "February 17, 2005",
+          "sourceIds": ["eu-reg-261-2004"]
+        },
+        "coverage.tests": {
+          "text": "Flights leaving an EU airport on any airline, and flights into the EU from elsewhere on an EU airline unless you already received help or compensation there. The same rules reach Iceland, Norway and Switzerland.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
+        },
+        "care.thresholds": {
+          "text": "Care starts after a wait of 2 hours for flights up to 1,500 km, 3 hours for longer flights inside the EU and other flights of 1,500 to 3,500 km, and 4 hours for the rest. It covers meals and refreshments, two calls or emails, and a hotel with transport to it when the new departure is the next day or later.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
+        },
+        "delay.reimbursementThreshold": {
+          "text": "A departure delay of 5 hours or more.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
+        },
+        "delay.compensationThreshold": {
+          "text": "An arrival 3 or more hours late at your final destination.",
+          "sourceIds": ["eu-your-europe-air"]
+        },
+        "compensation.distanceBands": {
+          "text": "€250 for flights up to 1,500 km, €400 for longer flights inside the EU and other flights of 1,500 to 3,500 km, and €600 for the rest.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
+        },
+        "rerouting.reduction": {
+          "text": "The airline may halve the sum when the rerouting gets you there no more than 2, 3 or 4 hours late, depending on the distance band.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
+        },
+        "cancellation.noticeBands": {
+          "text": "No fixed sum when you were told 14 or more days ahead. With 7 to 14 days of notice, none if the replacement flight leaves no more than 2 hours early and arrives less than 4 hours late. With under 7 days, none if it leaves no more than 1 hour early and arrives less than 2 hours late.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
+        },
+        "reform.adoptedOn": {
+          "text": "Final clearance by the Council on July 13, 2026. The Regulation itself is dated September 16, 2026.",
+          "sourceIds": ["eu-reg-2026-2202"]
+        },
+        "reform.compensation.bands": {
+          "text": "€250, €400 and €600, unchanged. The 50% reduction remains only in the €600 band, for an arrival no more than 4 hours late.",
+          "sourceIds": ["eu-reg-2026-2202"]
+        },
+        "reform.delay.compensationThreshold": {
+          "text": "An arrival more than 3 hours late.",
+          "sourceIds": ["eu-reg-2026-2202"]
+        },
+        "reform.care.thresholds": {
+          "text": "Refreshments every 2 hours, a meal after 3 hours and then every 5 hours (at most three a day), internet access and two calls. The hotel stay may be capped at three nights in extraordinary circumstances.",
+          "sourceIds": ["eu-reg-2026-2202"]
+        }
+      }
+    },
+    "uk": {
+      "label": "United Kingdom",
+      "instrument": "UK Regulation (EC) No 261/2004 (UK261)",
+      "values": {
+        "coverage.tests": {
+          "text": "Flights leaving a UK airport on any airline, flights into the UK on a UK or EU airline, and flights into the EU on a UK airline.",
+          "sourceIds": ["uk-caa-delays", "uk-reg-261-2004"]
+        },
+        "care.thresholds": {
+          "text": "Care starts after a wait of 2 hours for flights up to 1,500 km, 3 hours for flights of 1,500 to 3,500 km, and 4 hours for longer flights. It covers meals and refreshments, a way to communicate, and a hotel with transport to it when the wait runs overnight.",
+          "sourceIds": ["uk-reg-261-2004", "uk-caa-delays"]
+        },
+        "delay.refundThreshold": {
+          "text": "A departure delay of 5 hours or more.",
+          "sourceIds": ["uk-reg-261-2004", "uk-caa-delays"]
+        },
+        "delay.compensationThreshold": {
+          "text": "An arrival 3 or more hours late at your final destination.",
+          "sourceIds": ["uk-caa-delays", "uk-reg-261-2004"]
+        },
+        "compensation.bands": {
+          "text": "On flights over 3,500 km that arrive 3 to 4 hours late, £260 instead of £520.",
+          "sourceIds": ["uk-caa-delays", "uk-reg-261-2004"]
+        },
+        "compensation.distanceBands": {
+          "text": "£220 for flights up to 1,500 km, £350 for flights of 1,500 to 3,500 km, and £520 for longer flights.",
+          "sourceIds": ["uk-caa-delays", "uk-reg-261-2004"]
+        },
+        "cancellation.noticeBands": {
+          "text": "No fixed sum when you were told 14 or more days ahead. With 7 to 14 days of notice, none if the replacement flight leaves no more than 2 hours early and arrives less than 4 hours late. With under 7 days, none if it leaves no more than 1 hour early and arrives less than 2 hours late.",
+          "sourceIds": ["uk-reg-261-2004", "uk-caa-delays"]
+        }
+      }
+    },
+    "canada": {
+      "label": "Canada",
+      "instrument": "Air Passenger Protection Regulations (SOR/2019-150)",
+      "values": {
+        "cause.categories": {
+          "text": "The regulator lists scheduled maintenance, the choice of aircraft and staffing as within the airline's control. It lists weather, air traffic control, security, labour disruptions and airport problems as outside it.",
+          "sourceIds": ["cta-delays-cancellations", "ca-appr-sor-2019-150"]
+        },
+        "obligations.byCategory": {
+          "text": "Within control: updates, care, rebooking or a refund, and possibly a fixed sum. Within control but required for safety: the same, without the fixed sum. Outside control: updates and rebooking, or a refund when no flight is found in time.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-delays-cancellations"]
+        },
+        "carrierClass.definition": {
+          "text": "An airline is large when it carried 2 million or more passengers in each of the two preceding calendar years. The large Canadian airlines are Air Canada, WestJet, Sunwing, Air Transat, Porter and Flair.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "compensation.largeCarrier": {
+          "text": "CA$400, CA$700 or CA$1,000 for the three delay bands. If you took a refund instead of rebooking, CA$400.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "compensation.smallCarrier": {
+          "text": "CA$125, CA$250 or CA$500 for the three delay bands. If you took a refund instead of rebooking, CA$125.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "compensation.arrivalDelayBands": {
+          "text": "Arriving 3 to 6 hours late, 6 to 9 hours late, or 9 or more hours late, when you were told 14 days or less before departure.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "communication.cadence": {
+          "text": "An update every 30 minutes until a new departure time is set.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-delays-cancellations"]
+        },
+        "care.thresholds": {
+          "text": "Food, drink and a way to communicate after a 2-hour wait, if you were told less than 12 hours before departure, and a hotel when the wait runs overnight. This applies when the disruption is within the airline's control, including for safety.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-delays-cancellations"]
+        },
+        "rebooking.windows": {
+          "text": "Within its control, a large airline looks first for its own or a partner's flight leaving within 9 hours of the original departure, then any airline's within 48 hours, then a flight from another airport nearby. Outside its control, it looks for its own or a partner's flight leaving within 48 hours, and after that you choose a refund or another airline. A small airline offers its own or a partner's next flight.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "refund.conditions": {
+          "text": "Within the airline's control: after a cancellation or a delay of 3 or more hours, if the alternatives offered do not meet your needs. Outside its control: when it has no seat for you on its own or a partner's flight leaving within 48 hours. A refund is paid within 30 days to the original form of payment.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "claim.deadline": {
+          "text": "You have 1 year to ask the airline, and it has 30 days to answer.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        }
+      }
+    }
+  }
+}

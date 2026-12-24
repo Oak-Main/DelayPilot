@@ -2,23 +2,22 @@
 title: 'The 2026 EU reform: adopted is not the same as in effect'
 description: 'A reform of the EU air passenger rules was cleared in 2026. It has not taken effect, does not apply to a flight today, and will not apply backwards.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Show the adopted and in-force EU rules side by side so a reader can see that a cleared reform changes nothing about a flight taken before its effective date.'
 answerFirst: 'The reform of the EU air passenger rules received final clearance from the Council in 2026, and clearance is not the same thing as being in effect. Regulation (EU) 2026/2202 was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then, the current rules continue to apply, and the reform is applied to nothing — not early, and not backwards.'
 sources:
-  - eu-your-europe-air
   - eu-reg-2026-2202
-contextSources:
-  - eu-council-2026-07-13
+  - eu-reg-261-2004
+  - eu-your-europe-air
 ruleSetRefs:
   - jurisdiction: eu
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §3.5'
   - 'DIRECTIVE.md §15.2'
   - 'AGENTS.md §1.3'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-10-12'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-23'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -31,27 +30,26 @@ There is a moment in the life of every European rule when it exists, is finished
 
 ## Four dates, four different meanings
 
-| Stage                       | What it means                                                                    | Status in DelayPilot                   |
-| --------------------------- | -------------------------------------------------------------------------------- | -------------------------------------- |
-| Adoption or final clearance | The institutions have agreed the text. Nothing has changed for a passenger yet.  | Recorded: {{rule:eu:reform.adoptedOn}} |
-| Publication                 | The text appears in the Official Journal. The clock for entry into force starts. | October 2, 2026                        |
-| Entry into force            | The twentieth day after publication. The text is law, but does not apply yet.    | October 22, 2026                       |
-| Application                 | The new rules start to govern.                                                   | October 23, 2027                       |
+| Stage                       | What it means                                                                    | Date                         |
+| --------------------------- | -------------------------------------------------------------------------------- | ---------------------------- |
+| Adoption or final clearance | The institutions have agreed the text. Nothing has changed for a passenger yet.  | {{rule:eu:reform.adoptedOn}} |
+| Publication                 | The text appears in the Official Journal. The clock for entry into force starts. | October 2, 2026              |
+| Entry into force            | The twentieth day after publication. The text is law, but does not apply yet.    | October 22, 2026             |
+| Application                 | The new rules start to govern.                                                   | October 23, 2027             |
 
 Article 3 of the Regulation sets both the entry into force and the application date.
 
 ## Side by side: what governs today, and what will
 
-| Question                       | Rule in force today                     | Adopted reform                                 |
-| ------------------------------ | --------------------------------------- | ---------------------------------------------- |
-| Status                         | `in_force`                              | `adopted_not_effective`                        |
-| Version applied to your flight | {{rule:eu:current.version}}             | Not applied                                    |
-| Applies from                   | {{rule:eu:current.effectiveFrom}}       | October 23, 2027                               |
-| Compensation structure         | {{rule:eu:compensation.bands}}          | {{rule:eu:reform.compensation.bands}}          |
-| Delay thresholds               | {{rule:eu:delay.compensationThreshold}} | {{rule:eu:reform.delay.compensationThreshold}} |
-| Care obligations               | {{rule:eu:care.thresholds}}             | {{rule:eu:reform.care.thresholds}}             |
+| Question               | Rule in force today                     | Adopted reform                                 |
+| ---------------------- | --------------------------------------- | ---------------------------------------------- |
+| Law                    | {{rule:eu:current.version}}             | Regulation (EU) 2026/2202, amending it         |
+| Applies from           | {{rule:eu:current.effectiveFrom}}       | October 23, 2027                               |
+| Compensation structure | {{rule:eu:compensation.distanceBands}}  | {{rule:eu:reform.compensation.bands}}          |
+| Delay thresholds       | {{rule:eu:delay.compensationThreshold}} | {{rule:eu:reform.delay.compensationThreshold}} |
+| Care obligations       | {{rule:eu:care.thresholds}}             | {{rule:eu:reform.care.thresholds}}             |
 
-Both columns render from versioned rule data. Neither column is typed into this article, because an article that hardcodes a figure keeps displaying it long after the figure has changed, and the reader has no way to tell.
+The two columns look alike on the headline sums. The differences are in the conditions: when the reduction applies, what care covers, and what the airline has to offer you and how fast.
 
 ## Why applying it early would be a serious error
 
@@ -59,13 +57,13 @@ The rule that governs a disruption is the rule in force on the date of the disru
 
 If the reform changes an outcome in a passenger's favour, applying it to a flight that took place before its effective date would tell someone they have a claim they do not have — sending them into a complaint process they will lose, possibly at their own cost. If the reform narrows something, applying it early would talk someone out of a claim the rule in force still supports. Both failures land on the traveller.
 
-DelayPilot treats early application of an adopted-but-not-effective rule as a critical defect, stores the reform with the status `adopted_not_effective`, and reports any assessment touching it as `future_rule_not_active`. A page that shows you the future rule is doing something useful. A page that applies it is doing something harmful while looking identical.
+A page that shows you the future rule is doing something useful. A page that applies it to a flight today is doing something harmful while looking identical.
 
 ## What to be sceptical of over the coming year
 
 Articles that describe the reform in the present tense. "The new rules give passengers…" is a sentence about a future state written as if it were today.
 
-Summaries of summaries. A news outlet reporting a press release reporting a legislative text is three steps from the instrument, and each step drops a condition. DelayPilot cites the Council's own release for the fact of clearance and the EU's own passenger-rights material for the rule in force, and nothing else.
+Summaries of summaries. A news outlet reporting a press release reporting a legislative text is three steps from the instrument, and each step drops a condition. Read the Regulation itself, or the EU's own passenger-rights pages.
 
 Claims companies advertising against the new thresholds. The thresholds that matter for a flight you have already taken are the ones that were in force when you took it.
 
@@ -85,11 +83,10 @@ For a flight that has already happened, the reform changes nothing and you can s
 
 ## Sources
 
-- `eu-reg-2026-2202` — the reform as published in the Official Journal; the authority for its dates.
-- `eu-your-europe-air` — the official EU material describing the rules in force; the authority for the left-hand column.
+- Regulation (EU) 2026/2202, as published in the Official Journal: the reform and its dates.
+- Regulation (EC) No 261/2004: the rule in force today.
+- Your Europe: the EU's own guidance on the rule in force.
 
-**Context source, not an authority.** `eu-council-2026-07-13`, the Council's own release announcing final clearance, is a press release: the registry records it as secondary and not citable for a rule value. It supports one sentence — that clearance happened — and nothing else. The dates come from `eu-reg-2026-2202`, the Regulation itself. The remaining cells in the right-hand column wait until its amended provisions are reviewed.
-
-Each claim is mapped in `apps/web/src/content/claim-map.json`. The reform's amended provisions have not been reviewed yet, so this page is held at source review and is not published.
+Each source was opened and checked on December 24, 2026. The Council clearance date is in the Regulation's own footnotes.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

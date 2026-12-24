@@ -3,22 +3,21 @@ title: 'EU air passenger rights under the rule currently in force'
 description: 'How EC 261 is structured: coverage, care, rerouting, cancellation notice, arrival delay at the final destination, and extraordinary circumstances.'
 pageType: rights-explainer
 jurisdiction: eu
-status: source_review
-intent: 'Explain the structure of the EU framework in force today — coverage, care, choice and cause — without applying the adopted 2026 reform and without writing a single figure into prose.'
+status: published
+intent: 'Explain the EU framework in force today, with its thresholds and sums, without applying the adopted 2026 reform.'
 answerFirst: 'The EU framework in force today can require an airline to look after you, to reroute or reimburse you, and in defined circumstances to pay a fixed sum. Whether it reaches your flight depends on where you departed, where you arrived and who operated it, and whether it produces a payment depends on notice, arrival delay at your final destination and the cause. A reform adopted in 2026 has not taken effect and is applied to nothing.'
 sources:
+  - eu-reg-261-2004
   - eu-your-europe-air
   - eu-reg-2026-2202
-contextSources:
-  - eu-council-2026-07-13
 ruleSetRefs:
   - jurisdiction: eu
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §15.2'
   - 'DIRECTIVE.md §3.5'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-10-12'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-23'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -31,25 +30,34 @@ EC 261 is easier to use once you stop reading it as a single payout and start re
 
 ## Question one: does the rule reach your flight?
 
-Coverage turns on a combination of where the flight departed, where it arrived, and whether the operating carrier is an EU carrier. The combinations are precise, and they are the reason two passengers on apparently similar journeys get different answers. The rule set holds the exact test: {{rule:eu:coverage.tests}}.
+Coverage turns on where the flight departed, where it arrived, and whether the operating carrier is an EU carrier. Two passengers on apparently similar journeys can get different answers.
+
+- **Flights it reaches.** {{rule:eu:coverage.tests}}
 
 Two topology facts matter as much as geography. A journey sold on one reservation is assessed to its **final destination**, not segment by segment — so a short first leg that causes a long arrival delay is measured at the end of the journey, not at the connecting airport. Flights bought separately are separate journeys, however tight the connection looked when you booked.
 
 ## Question two: care, rerouting, and reimbursement
 
-The care obligations — refreshments, communication, and accommodation where an overnight is involved — attach to waiting, and they are not conditional on whose fault the disruption was. That is the part travellers most often leave on the table, because they assume that a weather disruption removes every obligation. It does not remove this one. The thresholds that trigger care are distance- and delay-dependent rule-set values: {{rule:eu:care.thresholds}}.
+The care obligations — refreshments, communication, and accommodation where an overnight is involved — attach to waiting, and they are not conditional on whose fault the disruption was. That is the part travellers most often leave on the table, because they assume that a weather disruption removes every obligation. It does not remove this one.
 
-When a flight is cancelled, the rule frames your position as a choice rather than an award: being rerouted, being rerouted later at your convenience, or having the fare reimbursed. The choice is yours to make, and making it changes what else remains available. If the disruption is long enough, a similar choice can arise on a delay: {{rule:eu:delay.reimbursementThreshold}}.
+- **When care starts.** {{rule:eu:care.thresholds}}
+
+When a flight is cancelled, the rule frames your position as a choice rather than an award: being rerouted, being rerouted later at your convenience, or having the fare reimbursed. The choice is yours to make, and making it changes what else remains available.
+
+- **When a delay opens the refund choice.** {{rule:eu:delay.reimbursementThreshold}}
 
 ## Question three: the fixed sum
 
-This is the part that has figures attached, and the part this page deliberately does not print. The sum depends on the flight distance band, and it can be reduced when you accept rerouting that gets you there within a defined window. Both the bands and the reduction render from the rule set in force on your travel date: {{rule:eu:compensation.bands}}, {{rule:eu:compensation.distanceBands}}, {{rule:eu:rerouting.reduction}}.
+The sum depends on the flight distance, not on what you paid. It can be reduced when you accept rerouting that gets you there within a defined window.
+
+- **By distance.** {{rule:eu:compensation.distanceBands}}
+- **Reduction.** {{rule:eu:rerouting.reduction}}
 
 Two further conditions sit in front of it.
 
-**Notice.** For a cancellation, how far ahead you were told changes the answer, and the notice bands are themselves rule-set values with effective dates: {{rule:eu:cancellation.noticeBands}}. Keep the message in which the airline told you; its timestamp is the fact the whole test turns on.
+**Notice.** For a cancellation, how far ahead you were told changes the answer. {{rule:eu:cancellation.noticeBands}} Keep the message in which the airline told you; its timestamp is the fact the whole test turns on.
 
-**Arrival delay at the final destination.** The measurement is when you arrived, not when you departed, and the qualifying delay is a rule-set threshold: {{rule:eu:delay.compensationThreshold}}.
+**Arrival delay at the final destination.** The measurement is when you arrived, not when you departed. {{rule:eu:delay.compensationThreshold}} The text of the regulation gives a fixed sum for cancellations; the EU's own guidance, following the Court of Justice, extends it to long arrival delays.
 
 ## Extraordinary circumstances are an assertion, not a weather report
 
@@ -57,13 +65,13 @@ An airline can argue that a disruption was caused by extraordinary circumstances
 
 It is an **assertion by the airline**, not a fact you can read off a forecast. A thunderstorm near the airport, a snow warning, or a busy airspace day is context. It does not establish that this particular disruption was outside the carrier's control, and it says nothing about whether all reasonable measures were taken.
 
-It is **subject to determination** by the airline first and then, if you press it, by a national enforcement body or a court. DelayPilot records what the airline stated and labels it as airline-stated. We never convert it into a determination, in either direction.
+It is **subject to determination** by the airline first and then, if you press it, by a national enforcement body or a court. What the airline tells you is its position. It is not a determination, in either direction.
 
 It does not switch off care. The obligation to look after you while you wait does not depend on winning the cause argument.
 
 ## The 2026 reform is adopted, and does not apply yet
 
-A reform of the EU framework received final clearance from the Council in 2026. Regulation (EU) 2026/2202 was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then, the reform is stored with the status `adopted_not_effective`, it is displayed beside the rule in force rather than instead of it, and it is applied to no event — neither early, nor retroactively to a disruption that happened before its effective date. The side-by-side timeline is in our guide to the 2026 reform.
+A reform of the EU framework received final clearance from the Council in 2026. Regulation (EU) 2026/2202 was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then the current rule governs, and the reform does not reach back to a disruption that happened before that date. The two are side by side in [our guide to the 2026 reform](/guides/eu-2026-reform-timeline/).
 
 ## What you still need to know
 
@@ -80,10 +88,10 @@ An EU assessment usually stalls on: which carrier actually operated the flight, 
 
 ## Sources
 
-- `eu-your-europe-air` — the official EU summary of air passenger rights under the framework in force; the authority for every EU claim above.
+- Regulation (EC) No 261/2004: the rule in force.
+- Your Europe: the EU's own guidance, including the 3-hour arrival delay.
+- Regulation (EU) 2026/2202: the reform and its dates.
 
-**Context source, not an authority.** `eu-council-2026-07-13`, the Council's 2026 final-clearance release, is a press release: the registry records it as secondary and not citable for a rule value. It supports the status note that the reform is adopted and not yet effective, and nothing else. No amount, threshold, or date on this page rests on it.
-
-Each regulatory claim above is mapped in `apps/web/src/content/claim-map.json`. Neither record has been opened and verified in the build environment that produced this page, so the page is held at source review and is not published.
+Each source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

@@ -1,24 +1,26 @@
 ---
 title: 'You missed a connection on one ticket: what that changes'
-description: 'On one reservation the delay that counts is measured at your final destination, and the airline that lost you is the one that must move you onward.'
+description: 'On one reservation the delay that counts is measured at your final destination, and the airline that made you late usually rebooks you.'
 pageType: guide
-status: source_review
+status: published
 intent: 'Explain what a single reservation changes when a connection is missed — who rebooks, where the delay is measured, and which facts to capture at the transfer airport.'
-answerFirst: 'On one reservation, a missed connection is the airline problem rather than yours: the carrier that failed to deliver you to the connection is the one expected to move you onward. The delay that matters is measured at your final destination, not at the airport where you got stuck. That single fact is why a short first-leg delay can produce a long, assessable journey delay.'
+answerFirst: 'On one reservation, a missed connection is usually the airline problem rather than yours: the carrier that made you late is generally the one that moves you onward. The delay that matters is measured at your final destination, not at the airport where you got stuck. That single fact is why a short first-leg delay can produce a long, assessable journey delay.'
 sources:
+  - eu-reg-261-2004
   - eu-your-europe-air
+  - uk-reg-261-2004
   - uk-caa-delays
-  - dot-refunds
+  - us-14cfr-260
   - cta-rebooking-refunds-compensation
 ruleSetRefs:
   - jurisdiction: eu
-    version: none-in-force
+    version: '2026-12-24.1'
   - jurisdiction: uk
-    version: none-in-force
+    version: '2026-12-24.1'
 internalRefs:
   - 'DIRECTIVE.md §15'
-reviewedAt: '2026-09-12'
-nextReviewDue: '2026-10-12'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-23'
 indexable: true
 author: content-editorial-lead
 topics:
@@ -40,11 +42,15 @@ This is the fact that decides most assessments, and it is worth being precise ab
 
 A modest first-leg delay that costs you a connection and puts you on a flight the following morning produces a very large final-destination delay. That is the situation where people conclude that nothing can be done because "we were only a little late leaving", and it is precisely backwards.
 
-The qualifying thresholds are rule-set values under each framework: {{rule:eu:delay.compensationThreshold}}, {{rule:uk:delay.compensationThreshold}}.
+- **EU.** {{rule:eu:delay.compensationThreshold}}
+- **UK.** {{rule:uk:delay.compensationThreshold}}
 
 ## While you are waiting for the new flight
 
-The waiting obligations apply at the transfer airport too. Where the wait is long enough, care — refreshments, communication, accommodation for an overnight — is triggered by rules that do not depend on whose fault the original delay was: {{rule:eu:care.thresholds}}, {{rule:uk:care.thresholds}}.
+The waiting obligations apply at the transfer airport too. Where the wait is long enough, care — refreshments, communication, accommodation for an overnight — is triggered by rules that do not depend on whose fault the original delay was.
+
+- **EU.** {{rule:eu:care.thresholds}}
+- **UK.** {{rule:uk:care.thresholds}}
 
 An overnight in a transfer airport is the expensive version of this situation, and it is also the one that leaves paperwork: a receipt for a hotel, a receipt for a meal, a boarding pass showing the new flight. Keep all three.
 
@@ -82,11 +88,11 @@ If you are unsure whether your journey is one reservation, count the confirmatio
 
 ## Sources
 
-- `eu-your-europe-air` — the EU material on final-destination delay and care.
-- `uk-caa-delays` — the UK regulator's guidance on delays, cancellations, and connections.
-- `dot-refunds` — the US refund layer, cited to show what a US missed connection does not produce.
-- `cta-rebooking-refunds-compensation` — the Canadian regulator on rebooking obligations.
+- Regulation (EC) No 261/2004 and Your Europe: the EU rule and guidance.
+- UK Regulation (EC) No 261/2004 and the UK Civil Aviation Authority: the UK rule and guidance.
+- 14 CFR Part 260: the US refund rule.
+- Canadian Transportation Agency: rebooking, refunds and compensation.
 
-Each claim is mapped to one of those entries in `apps/web/src/content/claim-map.json`. None has been opened and verified in the build environment that produced this page, so it is held at source review and is not published.
+Each source was opened and checked on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

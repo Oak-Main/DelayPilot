@@ -1,6 +1,6 @@
 ---
 title: 'How DelayPilot assesses passenger rights'
-description: 'The five rights statuses DelayPilot can report, the facts that decide which one applies, and why the jurisdiction pages are not published yet.'
+description: 'The five rights statuses DelayPilot can report, the facts that decide which one applies, and links to the four country pages.'
 pageType: rights-explainer
 jurisdiction: overview
 status: published
@@ -50,18 +50,18 @@ Most disruptions arrive with a fact missing. The cause is stated by the airline 
 
 Across every framework DelayPilot models, the same small set of facts does most of the work.
 
-- **Jurisdiction coverage.** Where the flight departed, where it arrived, and which carrier operated it. Each framework combines those three differently, and the exact combinations live in the rule set rather than in this prose.
+- **Jurisdiction coverage.** Where the flight departed, where it arrived, and which carrier operated it. Each framework combines those three differently, and each country page gives its own test.
 - **Journey topology.** Whether your flights sit on one reservation or on separate tickets, and whether the rule measures your delay at the segment or at the final destination. This single fact changes more outcomes than any other.
-- **Notice.** When the airline told you, measured against your departure. Notice bands are rule-set values with effective dates.
+- **Notice.** When the airline told you, measured against your departure. The country pages give the notice bands.
 - **Cause, and who says it.** DelayPilot stores an airline-stated cause, a provider-stated cause, observed weather or airspace context, a passenger-reported cause, and a verified authority finding as five distinct fields. Only the last is a determination. Weather near an airport is context; it never proves that a specific disruption was outside an airline's control.
 - **What you chose.** Accepting a rebooking, a voucher, or a refund is a fact with consequences. Some choices close other options, which is why our action lists are ordered by reversibility.
-- **Carrier class and distance,** where a framework uses them. Both are rule-set inputs. Neither is written as prose on a DelayPilot page.
+- **Carrier class and distance,** where a framework uses them. The country pages give the bands and definitions.
 
 ## Rule sets, versions, and effective dates
 
-Every regulatory value DelayPilot displays comes from versioned reference data, shown with its version and review date. Nothing is typed into an article body, because a number typed into prose survives the law changing and quietly becomes wrong.
+Every regulatory value on our guides and country pages is written once, in a dated file with the official source it was read from, and shown with the law it belongs to and the date we checked it. Nothing is typed into an article body, because a number typed into prose survives the law changing and quietly becomes wrong.
 
-A rule set carries one of six statuses: `draft`, `review`, `in_force`, `adopted_not_effective`, `superseded`, or `withdrawn`. Only `in_force` is applied to an event, and only if the event date falls inside its effective window. A rule that has been adopted but has not reached its effective date is shown side by side with the rule in force, labelled `future_rule_not_active`, and applied to nothing. Applying an adopted rule early would be as wrong as applying a superseded one late.
+A rule set that assesses an individual trip carries one of six statuses: `draft`, `review`, `in_force`, `adopted_not_effective`, `superseded`, or `withdrawn`. None is in force today, so DelayPilot does not assess your trip. A rule that has been adopted but does not apply yet is shown side by side with the rule in force, labelled `future_rule_not_active`, and applied to nothing. Applying an adopted rule early would be as wrong as applying a superseded one late.
 
 ## The four frameworks, by name
 
@@ -74,24 +74,22 @@ DelayPilot models four bodies of passenger-rights material, and describes them a
 
 Baggage liability under the Montreal Convention is a separate framework again, with its own limits and its own time limits. DelayPilot does not mix it with the fixed-compensation frameworks above and does not assess it yet.
 
-## Why the jurisdiction pages are not published
+## Read the page for your country
 
-The four jurisdiction explainers are written but not published. We have opened and checked most of the official sources behind them. What remains is to confirm each regulatory sentence against its source, and to complete the versioned rule sets that hold the exact thresholds and deadlines.
+Each page gives the rule, the amounts and the time limits, with the date we checked them: [United States](/passenger-rights/us/), [European Union](/passenger-rights/eu/), [United Kingdom](/passenger-rights/uk/) and [Canada](/passenger-rights/canada/). An AI reviewer reread every cited source on December 24, 2026. No lawyer has reviewed the pages. They are reference material, not an assessment of your trip.
 
-Until then, the comparison table on this page gives a dated summary of each framework, with a link to its source. It is reference material, not an assessment of your trip.
-
-## What to do while the jurisdiction pages wait
+## What to do whichever rule applies
 
 1. **Write down what you were told and when, in the airline's words.** This costs nothing now and is unrecoverable later.
 2. **Keep the original schedule.** A screenshot of the itinerary as sold is the fact the airline's app stops showing you once you are rebooked.
 3. **Ask the airline in writing for its stated reason for the disruption.** Its answer is not a determination, but it is the input a `cannot_determine` about cause is waiting on.
 4. **Decide slowly about anything irreversible.** Accepting a voucher or a changed itinerary can be a choice with consequences under more than one framework.
-5. **Go to the regulator's own site for the values.** Until our jurisdiction pages are verified, the authority is the regulator, not us.
+5. **Check the regulator's own site before you file.** Each country page links to it, and the authority is the regulator, not us.
 
 ## Sources
 
 The EU reform dates come from Article 3 of Regulation (EU) 2026/2202. The comparison table links each framework to its own source. The rest of this page documents DelayPilot's own method, and cites the repository documents that define it: `DIRECTIVE.md §15` (rights engine, statuses, inputs, outputs), `DIRECTIVE.md §17` (rights UI states), `DIRECTIVE.md §26` (required disclaimers), `DIRECTIVE.md §27` (result microcopy), `AGENTS.md §1.3` (the permitted statuses and forbidden phrasing), and `docs/EDITORIAL_POLICY.md` (workflow states and citation rules).
 
-**Correction, December 24, 2026.** An earlier version said that the EU reform was still waiting for publication, that none of our regulatory sources had been opened, and that this page contained no amounts. The reform was published on October 2, 2026, most sources had been checked by October 5, and the comparison table does give amounts.
+**Correction, December 24, 2026.** An earlier version said that the EU reform was still waiting for publication, that none of our regulatory sources had been opened, and that this page contained no amounts. The reform was published on October 2, 2026, most sources had been checked by October 5, and the comparison table does give amounts. The country pages were published on December 24, 2026.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
