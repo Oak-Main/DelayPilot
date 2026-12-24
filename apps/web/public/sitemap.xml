@@ -18,7 +18,8 @@
     be a dead reference (AGENTS.md section 1.6).
   - 404.html. It is an error document, not an address a crawler should be asked to fetch.
   - Everything the build does not emit: /pricing/, /airlines/**, /airports/**, /routes/**,
-    /status/, /contact/, /accessibility/. Listing a route ahead of its content is the doorway-page
+    /status/. (/contact/ and /accessibility/ depend on PUBLIC_CONTACT_EMAIL, so
+    scripts/seo/conditional-sitemap.mjs adds them to the built file.) Listing a route ahead of its content is the doorway-page
     pattern DIRECTIVE.md section 19 forbids outright.
   - Every private prefix in AGENTS.md section 2. None is served today, and none is ever listed.
 

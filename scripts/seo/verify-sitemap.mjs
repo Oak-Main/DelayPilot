@@ -45,6 +45,7 @@ import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 
 import { COMMITTED_ORIGIN, normalizeSiteUrl } from '../../apps/web/src/lib/seo/site-url.mjs'
+import { expectedSitemap } from './conditional-sitemap.mjs'
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const DIST = join(repoRoot, 'apps/web/dist')
@@ -113,7 +114,7 @@ if (!existsSync(DIST)) {
   process.exit(1)
 }
 
-const sourceXml = await readFile(join(repoRoot, SITEMAP_SOURCE), 'utf8')
+const sourceXml = expectedSitemap(await readFile(join(repoRoot, SITEMAP_SOURCE), 'utf8'), DIST)
 
 /*
  * public/ is copied verbatim into dist, so the two files must be byte-identical. If they are not,
@@ -123,7 +124,7 @@ if (existsSync(join(repoRoot, SITEMAP_BUILT))) {
   const builtXml = await readFile(join(repoRoot, SITEMAP_BUILT), 'utf8')
   if (builtXml !== sourceXml) {
     fail(
-      `${SITEMAP_BUILT} differs from ${SITEMAP_SOURCE}. public/ is copied verbatim into dist, so ` +
+      `${SITEMAP_BUILT} differs from ${SITEMAP_SOURCE}. public/ is copied into dist, plus the pages conditional-sitemap.mjs adds, so ` +
         `this means the build is stale. Rebuild before trusting anything else here.`,
     )
   }

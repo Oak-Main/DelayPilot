@@ -26,6 +26,8 @@
 # CLOUDFLARE_ACCOUNT_ID is read from the same secret store rather than committed, because it
 # identifies the account even though it is not itself a credential.
 #
+# NOT IN USE. Vercel serves the site. Read the MANUAL ONLY note at the trigger before arming this.
+#
 # FIRST RUN PERFORMS THE CUTOVER
 # ------------------------------
 # apps/edge/wrangler.jsonc declares delaypilot.app and www.delaypilot.app as Workers Custom Domains.
@@ -73,12 +75,16 @@
 
 name: Deploy
 
+# MANUAL ONLY. The site is served by Vercel. A `push` trigger here would let two added secrets move
+# the public domain to a different setup on the next merge, so a person has to start this workflow
+# and type the phrase below. Adding the secrets alone does nothing.
 on:
-  push:
-    branches: [main]
-  # Manual re-run, for the case where a deploy failed on something outside the repository — an
-  # expired token, a DNS conflict — and the fix was made in Cloudflare rather than in a commit.
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type "move delaypilot.app to Cloudflare" to deploy the Worker and take the domain
+        type: string
+        required: true
 
 # One deploy at a time, and never cancel one midway: a Worker upload interrupted between the script
 # and its static assets is exactly the partial state this guards against.
@@ -90,9 +96,8 @@ permissions:
   contents: read
 
 jobs:
-  # The deploy is armed by a secret this repository does not yet hold. Without this guard the deploy
-  # job would fail on every push to main until someone adds it, training everyone to ignore a red
-  # build. A missing credential is a pending setup task, not a broken pipeline.
+  # The deploy is armed by a secret this repository does not yet hold. Without it a manual run skips
+  # the deploy job and says why. A missing credential is a pending setup task, not a broken pipeline.
   #
   # Secrets are not usable in a job-level `if:`, so the check is its own job that publishes an
   # output. That also means an unarmed repository skips the whole gate-and-deploy job rather than
@@ -123,7 +128,10 @@ jobs:
   deploy:
     name: Gate and deploy to Cloudflare
     needs: guard
-    if: needs.guard.outputs.armed == 'true'
+    if: >-
+      needs.guard.outputs.armed == 'true' &&
+      github.ref == 'refs/heads/main' &&
+      inputs.confirm == 'move delaypilot.app to Cloudflare'
     # Pinned to match ci.yml: the pinned Playwright 1.56.1 cannot install Chromium on Ubuntu 26.04.
     runs-on: ubuntu-24.04
     environment: production

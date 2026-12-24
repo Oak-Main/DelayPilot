@@ -1,8 +1,8 @@
 <h1 align="center">DelayPilot</h1>
 <p align="center"><strong>Stay ahead of flight disruptions.</strong></p>
 <p align="center">
-Track a flight, understand connection risk, and see the refund, care, and rebooking rules that may
-apply—before airport chaos makes the decision for you.
+Get help at the airport, check your connection time, and see the refund, care, and rebooking rules that
+may apply—before airport chaos makes the decision for you.
 </p>
 <p align="center"><sub>Source-linked status · Versioned passenger-rights rules · No booking code required</sub></p>
 
@@ -10,35 +10,24 @@ apply—before airport chaos makes the decision for you.
 
 ## What this repository currently contains
 
-**The build system and an empty foundation — not the product.** Phases 0 and 1 of 14 are complete:
-the constitution, the master build directive, the specialist roster, 25 runnable agent charters, and
-a workspace that installs, typechecks, lints, and builds. Phases 2–14 build the application.
+**A live, static public site at [delaypilot.app](https://delaypilot.app/), and the foundation for the
+rest.** Vercel builds `apps/web` and publishes every merge to `main`.
 
-Nothing a traveler would use exists yet: there is no flight lookup, no rights engine, no connection
-assessment, no trip cockpit, and no database. `apps/web` serves one minimal homepage and `apps/edge`
-answers one health endpoint.
+| Live today                                                                      | Where                  |
+| ------------------------------------------------------------------------------- | ---------------------- |
+| Airport help, a connection-time calculator and links to airline flight trackers | `apps/web`             |
+| Passenger-rights comparison, guides and dated weather-waiver advisories         | `apps/web/src/content` |
+| A source registry with the date each source was read                            | `data/rights/sources`  |
+| A labelled demonstration of a disrupted trip, built from fixture data           | `apps/web/src/demo`    |
 
-Being precise about this matters more than looking finished — the same discipline the product itself
-requires (`AGENTS.md §1`).
+| Not built or not connected                                                      | Phase   |
+| ------------------------------------------------------------------------------- | ------- |
+| Live flight status. No licensed flight-data provider is connected               | 4       |
+| Rights, risk and connection engines, and versioned rule sets                    | 5–6     |
+| Accounts, saved trips, alerts, payments, ads and affiliate links                | 7–8, 11 |
+| `apps/edge` (Cloudflare Worker) answers one health endpoint and is not deployed | 13      |
 
-| Present today                                                                                      | Status          |
-| -------------------------------------------------------------------------------------------------- | --------------- |
-| `AGENTS.md` — invariants that override everything                                                  | ✅ Phase 0      |
-| `DIRECTIVE.md` — phased build directive + full product spec + release rubric                       | ✅ Phase 0      |
-| `docs/agents/ROSTER.md` — 25 agents, single-writer path ownership, reviewer pairings               | ✅ Phase 0      |
-| `.claude/agents/*.md` — runnable charters                                                          | ✅ Phase 0      |
-| `docs/BUILD_PLAN.md` — repo audit, decisions, sequencing, risk register                            | ✅ Phase 0      |
-| `scripts/validate-build-system.mjs` — structural + ownership + overclaim validator                 | ✅ Phase 0      |
-| pnpm workspace, strict TypeScript base config, ESLint + Prettier gates, `.env.example`             | ✅ Phase 1      |
-| `apps/web` — Astro, pre-rendered; one minimal homepage (full homepage is Phase 10)                 | ✅ Phase 1      |
-| `apps/edge` — Worker + Hono, `/api/v1/health`, RFC 9457 problems, `ASSETS` fallthrough             | ✅ Phase 1      |
-| `packages/*` — ten package skeletons that build and typecheck, no logic yet                        | ✅ Phase 1      |
-| [`design/v0-preview/`](design/v0-preview/README.md) — v0 design reference, never built or deployed | reference only  |
-| Contracts and domain utilities (`packages/contracts`, `packages/domain`)                           | ⬜ Phase 2      |
-| `migrations/` (D1 schema) and `data/` (reference data, rights rule sets, fixtures)                 | ⬜ Phase 3      |
-| Providers, engines, edge API, auth, notifications, billing, UI, SEO                                | ⬜ Phases 4–11  |
-| `ml/` (calibration, evaluation, model cards)                                                       | ⬜ Phase 6      |
-| Test suites, operations docs, release gate                                                         | ⬜ Phases 12–14 |
+`docs/BUILD_PLAN.md` holds the phase record.
 
 ## What DelayPilot will do
 
@@ -105,7 +94,8 @@ These exit zero today:
 
 ```bash
 node scripts/validate-build-system.mjs     # charter structure, ownership, overclaim lint
-pnpm format:check && pnpm lint && pnpm typecheck && pnpm build
+pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build
+pnpm test:seo && pnpm test:a11y && pnpm test:e2e && pnpm perf:budgets   # after a build
 ```
 
 `pnpm dev` starts both long-running servers — Astro on `:4321`, `wrangler dev` on `:8787`, where
@@ -121,11 +111,9 @@ The rest of `DIRECTIVE.md §25` exits non-zero on purpose until the phase that o
 that reports a false green is worse than a failure (`AGENTS.md §6`):
 
 ```bash
-pnpm test                                        # no suites yet — Phase 2 onward
 pnpm db:migrate:local && pnpm db:seed:local      # Phase 3
 pnpm model:validate                              # Phase 6
-pnpm test:seo                                    # Phase 11
-pnpm test:workers && pnpm test:e2e && pnpm test:a11y && pnpm test:security   # Phase 12
+pnpm test:workers && pnpm test:security          # Phase 12
 pnpm smoke                                       # Phase 13
 pnpm quality            # the full scored audit → docs/QUALITY_REPORT.md
 ```
