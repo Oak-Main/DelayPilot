@@ -218,7 +218,7 @@ export const forbiddenPhrases: readonly ForbiddenPhrase[] = [
     id: 'compensation-guarantee',
     tokens: ['guaranteed', GAP, 'compensation'],
     invariant: 'AGENTS.md §1.3 — never overclaim legally',
-    why: 'Nothing about compensation is certain: the airline or the regulator decides.',
+    why: 'Nothing about compensation is certain: a disputed claim can go to a regulator, ADR body or court.',
   },
   {
     id: 'legal-entitlement',
@@ -429,7 +429,7 @@ export const forbiddenPhrases: readonly ForbiddenPhrase[] = [
     id: 'carrier-responsibility-determined',
     tokens: ['airline', GAP, 'is', GAP, 'responsible'],
     invariant: DETERMINATION_INVARIANT,
-    why: 'Settles who is answerable for a disruption. That is the airline or the regulator to decide, in either direction, and a negative answer is still an answer.',
+    why: 'Settles who is answerable for a disruption. That is for the dispute process to settle, in either direction, and a negative answer is still an answer.',
     scope: VOICE_TREES,
   },
   {
@@ -485,7 +485,7 @@ export const forbiddenPhrases: readonly ForbiddenPhrase[] = [
     id: 'duty-detachment-determined',
     tokens: ['obligations', GAP, 'do', 'not', 'attach'],
     invariant: DETERMINATION_INVARIANT,
-    why: 'Applies a rule to facts DelayPilot has not seen. Which duties attach is the airline or the regulator to decide.',
+    why: 'Applies a rule to facts DelayPilot has not seen. Which duties attach depends on the complete facts and the applicable law.',
     scope: VOICE_TREES,
   },
   {

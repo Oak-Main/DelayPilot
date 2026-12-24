@@ -110,7 +110,8 @@ airline-stated or provider-stated, never as a determination.
 - **Topology missing:** Tell us whether both flights are on one reservation. That changes the
   connection and passenger-rights analysis.
 - **Rights:** Based on the facts entered and the rule version shown below, these rights may apply.
-  The airline or regulator may reach a different conclusion after reviewing the full circumstances.
+  This is not a binding determination. Airlines initially handle claims; unresolved disputes may
+  proceed through the applicable regulator, ADR process, tribunal, or court.
 - **Freshness:** Updated 6 minutes ago from [source].
 - **Stale:** The latest source response is older than expected. Treat this as context, not
   confirmation.
@@ -130,9 +131,9 @@ airline-stated or provider-stated, never as a determination.
 - **Connection** — "Walking, security, immigration, baggage, gate-close rules, and airline assistance
   can change the outcome." Renders inside the connection cockpit, next to slack and the transfer
   components.
-- **Rights** — "Informational estimate, not legal advice. Eligibility depends on the full facts,
-  current law, and the airline or regulator's determination." Renders inside every rights card, every
-  rights explainer, and the evidence packet.
+- **Rights** — the `Rights` text of §26 renders inside every rights card and the evidence packet.
+  `Rights article` renders on every page that explains rules, and `Rights notice` near the top of
+  every article.
 - **Affiliate** — "Partner link · DelayPilot may earn a commission if you purchase. This does not
   change our assessment." Renders inside every affiliate module, above the links.
 

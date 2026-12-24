@@ -40,7 +40,7 @@ The saving on a self-transfer is not a trick and not a scam. It is the price of 
 
 **The waiting obligations may not carry across.** The care obligations in the European and UK frameworks attach to the journey the carrier sold you. Where your flights are separate journeys, a delay on the first is not generally treated as creating an obligation on the second. The UK regulator says the same about self-transfers.
 
-The rules do not generally treat a separate-ticket connection as a protected through journey, however feasible it looked, however it was presented at the point of sale. If you cannot tell which kind you have, look for one booking that covers every flight.
+Separate self-transfer bookings generally do not carry the same through-journey protection as a protected connecting booking. Confirm the contractual booking structure rather than relying only on how a travel website displayed the itinerary. Separate contractual guarantees may also need to be checked.
 
 ## What the first ticket still gives you
 
@@ -48,6 +48,8 @@ The first flight is a journey in its own right. If it is delayed or cancelled, w
 
 - **EU care.** {{rule:eu:care.thresholds}}
 - **UK care.** {{rule:uk:care.thresholds}}
+
+Cancellation and denied-boarding assistance follows the rules for those events.
 
 What the first ticket does not usually reach is the money you spent on the second ticket. That second fare is generally a loss you carry, and it is the number people forget when comparing the price of a self-transfer with a through fare.
 
@@ -67,6 +69,8 @@ Add the variability of the first flight on top. A route that is routinely late d
 
 Before you can assess your own exposure: whether the two flights are truly separate confirmations; whether the bag is tagged through, which you should confirm at the first check-in rather than assume; whether the second airline's check-in will still be open when you clear the first; and what the first ticket's framework offers if the first flight is the one that fails.
 
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
+
 ## What to do now, in order
 
 1. **Confirm at first check-in whether your bag is tagged through,** and if it is not, plan on reclaiming it.
@@ -75,7 +79,7 @@ Before you can assess your own exposure: whether the two flights are truly separ
 4. **If the first flight starts slipping, work the second ticket early.** Changing it while your original flight is still scheduled keeps a choice that a no-show can remove.
 5. **Ask the first airline for care if the wait is long,** on its own merits. That obligation exists independently of the second ticket.
 6. **If the connection fails, buy the replacement deliberately, not in a panic.** Compare the second airline's own change fee, a new fare, and the following morning with a hotel before you commit.
-7. **Keep every receipt.** If you hold any travel-insurance cover, this is the situation where its own definitions decide what it does, and the receipts are the whole case.
+7. **Keep every receipt.** If you hold any travel-insurance cover, this is the situation where its own definitions decide what it does, and the receipts help show what you spent.
 
 ## Sources
 
@@ -83,6 +87,4 @@ Before you can assess your own exposure: whether the two flights are truly separ
 - UK Regulation (EC) No 261/2004: the UK rule, which treats flights booked as a single unit as one journey.
 - UK Civil Aviation Authority: guidance, including self-transfers.
 
-Each source was opened and checked on December 24, 2026. The advice on sizing the gap is DelayPilot's own connection method.
-
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page. The advice on sizing the gap is DelayPilot's own connection method.

@@ -52,7 +52,7 @@ into rule data in this state.
 
 | Assumption (`DIRECTIVE.md §3.5`, snapshot 2026-07-17)                                                                                    | Verification state                                                                                                                            |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| The EU July 2026 reform received final Council clearance and enters into force 12 months and 20 days after Official Journal publication. | **Unverified.** No OJ citation exists in the registry, so `effectiveFrom` is `null` and the reform is `adopted_not_effective`.                |
+| The EU July 2026 reform received final Council clearance and enters into force 12 months and 20 days after Official Journal publication. | **Unverified.** No OJ citation exists in the registry, so `effectiveFrom` is `null` and the reform is `in_force_not_yet_applicable`.          |
 | The DOT extended limited enforcement discretion on 2026-07-08 for certain renumbered flights through 2027-07-07.                         | **Unverified.** Typed `enforcement_notice`, modelled as guidance, never as repeal.                                                            |
 | Canadian reforms are proposed, not in force.                                                                                             | **Unverified**, and treated as the conservative case: no Canadian set leaves `draft`.                                                         |
 | US airline dashboard commitments are voluntary and distinct from statutory refund rights.                                                | **Unverified.** Typed `voluntary_commitment`, separate module.                                                                                |
@@ -99,7 +99,7 @@ properties, so they are described once:
 | `us-14cfr-250`         | 14 CFR Part 250, Oversales                              | eCFR, Office of the Federal Register       | The US denied-boarding layer in `§15.1`, paired with `dot-refunds`.  | Amounts are periodically adjusted: record both the currency date and the most recent adjustment reflected in the text. Denied-boarding compensation is a separate right from a refund and is never blended with one.       |
 
 The EU reform has **no** instrument record, because its Official Journal citation does not exist in
-the registry. That is why `effectiveFrom` is `null` and the reform is `adopted_not_effective`.
+the registry. That is why `effectiveFrom` is `null` and the reform is `in_force_not_yet_applicable`.
 
 ### The regulator explanations, and the treaty source (§33 entries 1–8 and 13)
 

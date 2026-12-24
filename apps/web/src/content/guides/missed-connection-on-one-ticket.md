@@ -47,7 +47,7 @@ A modest first-leg delay that costs you a connection and puts you on a flight th
 
 ## While you are waiting for the new flight
 
-The waiting obligations apply at the transfer airport too. Where the wait is long enough, care — refreshments, communication, accommodation for an overnight — is triggered by rules that do not depend on whose fault the original delay was.
+The waiting obligations apply at the transfer airport too. Where the wait is long enough, care — refreshments, communication, accommodation for an overnight — does not generally depend on whose fault the original delay was. The thresholds below concern delayed departures; cancellation and denied-boarding assistance follows the rules for those events.
 
 - **EU.** {{rule:eu:care.thresholds}}
 - **UK.** {{rule:uk:care.thresholds}}
@@ -76,6 +76,8 @@ Five facts, all obtainable at the transfer airport while you wait: the scheduled
 
 If you are unsure whether your journey is one reservation, count the confirmation emails and look for a single reference covering every leg. Two separate confirmations usually means two journeys, whatever the travel site's page looked like.
 
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
+
 ## What to do now, in order
 
 1. **Screenshot the original itinerary before the app replaces it.** Once you are rebooked, the schedule you were sold disappears from the screen.
@@ -84,7 +86,7 @@ If you are unsure whether your journey is one reservation, count the confirmatio
 4. **Note the actual arrival time at your final destination** when you finally land. It is the measurement the whole assessment uses.
 5. **Email the airline for its stated reason** for the original delay, in one sentence.
 6. **Keep the new boarding pass and the old itinerary together.** Those two documents are the story of the journey.
-7. **Escalate to the relevant regulator** only after the airline has answered and its answer does not match its published position.
+7. **Escalate after you have gone to the airline first.** Depending on the country, an unresolved dispute can go to a regulator, an ADR scheme, or a court.
 
 ## Sources
 
@@ -93,6 +95,4 @@ If you are unsure whether your journey is one reservation, count the confirmatio
 - 14 CFR Part 260: the US refund rule.
 - Canadian Transportation Agency: rebooking, refunds and compensation.
 
-Each source was opened and checked on December 24, 2026.
-
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page.

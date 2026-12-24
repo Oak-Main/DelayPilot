@@ -41,7 +41,7 @@ export const results = {
 
   /** `§27` Rights. The only permitted framing: "may apply", plus the rule version, plus the caveat. */
   rights:
-    'Based on the facts entered and the rule version shown below, these rights may apply. The airline or regulator may reach a different conclusion after reviewing the full circumstances.',
+    'Based on the facts entered and the rule version shown below, these rights may apply. This is not a binding determination. Airlines initially handle claims; unresolved disputes may proceed through the applicable regulator, ADR process, tribunal, or court.',
 
   /** `§27` Stale. */
   stale:

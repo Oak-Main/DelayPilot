@@ -74,6 +74,6 @@ Whether your specific flight's aircraft is affected, which you establish by look
 - FAA Order JO 7210.3, chapter 18: how ground stops, ground delay programs and airspace flow programs work.
 - FAA National Airspace System Status: what is in effect now.
 
-Each source was opened and checked on December 24, 2026.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page.
 
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Flight information can change quickly. Confirm critical details with the operating airline and airport.

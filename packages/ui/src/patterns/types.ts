@@ -294,7 +294,7 @@ export interface RightsAssessment {
    */
   readonly contextSources?: readonly RightsContextSource[]
   /**
-   * The current-vs-future rule module. An `adopted_not_effective` rule set renders HERE as future,
+   * The current-vs-future rule module. An `in_force_not_yet_applicable` rule set renders HERE as future,
    * never as applicable (`DIRECTIVE.md §3.5`).
    */
   readonly futureRule?: {

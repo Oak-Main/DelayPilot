@@ -20,7 +20,7 @@ const headingId = 'air-passenger-rights-frameworks-compared-title'
   <div class="dpx-shell">
     <div class="dpx-section__head">
       <div class="dpx-section__eyebrow">
-        Statutory reference baseline · Version {matrix.version} · Reviewed{' '}
+        Version {matrix.version} · Sources accessed{' '}
         <time datetime={matrix.reviewedAt}>{matrix.reviewedAt}</time>
       </div>
       <h2 class="dpx-section__title" id={headingId}>Air passenger-rights frameworks compared</h2>
@@ -33,9 +33,10 @@ const headingId = 'air-passenger-rights-frameworks-compared-title'
         <thead>
           <tr>
             <th scope="col" class="dp-table__head">Framework</th>
-            <th scope="col" class="dp-table__head">Effective status</th>
-            <th scope="col" class="dp-table__head">Baseline rule summary</th>
-            <th scope="col" class="dp-table__head">Primary source</th>
+            <th scope="col" class="dp-table__head">Fixed compensation</th>
+            <th scope="col" class="dp-table__head">Care while you wait</th>
+            <th scope="col" class="dp-table__head">Refund or rerouting</th>
+            <th scope="col" class="dp-table__head">Official source</th>
           </tr>
         </thead>
         <tbody>
@@ -45,8 +46,9 @@ const headingId = 'air-passenger-rights-frameworks-compared-title'
                 <th scope="row" class="dp-table__cell dp-table__cell--row-header">
                   {row.framework}
                 </th>
-                <td class="dp-table__cell">{row.effectiveStatus}</td>
-                <td class="dp-table__cell">{row.baselineSummary}</td>
+                <td class="dp-table__cell">{row.fixedCompensation}</td>
+                <td class="dp-table__cell">{row.care}</td>
+                <td class="dp-table__cell">{row.refundOrRerouting}</td>
                 <td class="dp-table__cell">
                   <a href={row.sourceUrl} rel="noopener noreferrer" target="_blank">
                     {row.sourceLabel}
@@ -65,6 +67,9 @@ const headingId = 'air-passenger-rights-frameworks-compared-title'
         {matrix.noteSourceLabel}</a
       >.
     </p>
-    <Disclaimer label={disclaimers.labels.rights}>{disclaimers.rights}</Disclaimer>
   </div>
 </section>
+
+<div class="dpx-shell">
+  <Disclaimer label={disclaimers.labels.rights}>{disclaimers.rightsArticle}</Disclaimer>
+</div>

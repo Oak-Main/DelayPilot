@@ -114,7 +114,7 @@ official source links · current-vs-future rule notice · disclaimer. Render sta
 `may_apply`, `not_indicated`, `cannot_determine`, `future_rule_not_active`. Amounts come from the assessment
 payload (EU €250/€400/€600 with the possible 50 % rerouting reduction; UK £220 / £350 / £260 or £520; Canada large
 CAD 400/700/1,000, small CAD 125/250/500) — never hardcoded in a component, never totalled into "you are owed". An
-`adopted_not_effective` rule set renders in the timeline module as future, never as applicable.
+`in_force_not_yet_applicable` rule set renders in the timeline module as future, never as applicable.
 
 **Action checklist ordering:** time sensitivity first (soonest-expiring deadline leads), then reversibility —
 irreversible choices (accepting a voucher, accepting a rebooking, declining a changed itinerary) rank above

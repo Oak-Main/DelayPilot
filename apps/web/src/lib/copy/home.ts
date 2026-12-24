@@ -77,10 +77,10 @@ export const home = {
   rights: {
     heading: 'What may apply to your trip',
     intro:
-      'Passenger-rights rules depend on where you fly, which airline operates the flight, how late you arrive and what caused it. These four summaries cover the rules in force today. Each one links to the official source, and the airline or the regulator makes the final decision, not DelayPilot.',
+      'Passenger-rights rules depend on where you fly, which airline operates the flight, how late you arrive and what caused it. These four summaries cover the rules in force today. Each one links to an official source. Airlines initially handle claims, and an unresolved dispute can go to a regulator, an alternative dispute resolution body, or a court, depending on the country.',
     compareLabel: 'Compare all four in one table',
-    /** `DIRECTIVE.md §26` Rights. Renders beside the cards. */
-    disclaimer: disclaimers.rights,
+    /** `DIRECTIVE.md §26` Rights article. Renders beside the cards. */
+    disclaimer: disclaimers.rightsArticle,
   },
 
   /** `§18.3`: monitoring / alert demonstration. */

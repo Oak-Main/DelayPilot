@@ -217,7 +217,7 @@ export const cockpit = {
     ruleSet: 'Rule set',
     ruleSetDemo: 'Demo rule set',
     ruleVersion: 'Rule version',
-    lastVerified: 'Source last verified',
+    lastVerified: 'Source last accessed',
     whatMayApply: 'What may apply',
     whatWeStillNeed: 'What we still need to know',
     refund: 'Refund',
@@ -255,11 +255,11 @@ export const cockpit = {
     disclaimer: disclaimers.rights,
   },
 
-  /** `DIRECTIVE.md §3.5`: voluntary commitments live in their own module, never mixed with law. */
+  /** `DIRECTIVE.md §3.5`: airline commitments live in their own module, never mixed with law. */
   voluntaryCommitments: {
-    label: 'Voluntary airline commitments',
+    label: 'Airline customer-service commitments',
     explanation:
-      'These are commitments an airline has published for itself. They are not statutory rights, they can change without a rule changing, and they are shown separately for that reason.',
+      'Airlines choose which commitments to make, so these are not a uniform federal compensation right. Commitments in a customer-service plan are not merely goodwill: DOT states that airlines must honor them and may be held accountable for failing to do so.',
   },
 
   /** `§18.5` action checklist. Ordered by time pressure and by what cannot be undone. */
@@ -281,8 +281,7 @@ export const cockpit = {
   /** `§18.5` evidence packet. Never auto-emailed, never auto-submitted. */
   evidence: {
     heading: 'Evidence',
-    intro:
-      'What to keep, in the order an airline or a regulator tends to ask for it. Everything stays yours.',
+    intro: 'What to keep, in the order it tends to be asked for. Everything stays yours.',
     whatToSave: 'What to save',
     missing: 'What is missing',
     exportLabel: 'Save or print',

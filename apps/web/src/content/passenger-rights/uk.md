@@ -5,15 +5,14 @@ pageType: rights-explainer
 jurisdiction: uk
 status: published
 intent: 'Set out the UK framework on its own terms, separate from the EU one, and make clear that a self-transfer on separate tickets is not generally a protected through journey.'
-answerFirst: 'UK261 is the UK framework, read from the Civil Aviation Authority guidance rather than from EU material. It can require care while you wait, a choice between rerouting and a refund, and in defined circumstances a fixed sum that depends on flight distance and how late you arrived. It is a separate framework from the EU one, and changes to the EU rules do not automatically change it.'
+answerFirst: 'UK261 is the UK framework, read from the UK legislation and the Civil Aviation Authority guidance rather than from EU material. It can require care while you wait, a choice between rerouting and a refund, and in defined circumstances a fixed sum that depends on flight distance and how late you arrived. It is a separate framework from the EU one, and changes to the EU rules do not automatically change it.'
 sources:
   - uk-reg-261-2004
   - uk-caa-delays
-  - eu-your-europe-air
   - icao-montreal
 ruleSetRefs:
   - jurisdiction: uk
-    version: '2026-12-24.1'
+    version: '2026-12-24.2'
 internalRefs:
   - 'DIRECTIVE.md §15.3'
   - 'DIRECTIVE.md §15.5'
@@ -41,9 +40,11 @@ The practical consequence is that a journey touching both the UK and the EU can 
 
 The obligations that attach to waiting — refreshments, a means of communication, and accommodation with transport to it where an overnight is involved — do not depend on establishing whose fault the disruption was.
 
-- **When care starts.** {{rule:uk:care.thresholds}}
+- **When care starts for a delay.** {{rule:uk:care.thresholds}}
 
-This is the part most often not claimed, because passengers assume that a weather day removes everything. Ask at the desk, and if the airline does not provide it, buy what is reasonable and keep the receipt. Reasonable is doing its work in that sentence: a meal is a different proposition from a long taxi ride and a suite.
+Those thresholds concern delayed departures. Assistance after a cancellation or denied boarding follows the rules for those events.
+
+Ask at the desk, and if the airline does not provide it, buy what is reasonable and keep the receipt. Reasonable is doing its work in that sentence: a meal is a different proposition from a long taxi ride and a suite.
 
 ## The choice after a cancellation
 
@@ -52,6 +53,7 @@ A cancellation puts a choice in front of you rather than handing you an award: b
 A long delay can open the refund choice too.
 
 - **When a delay opens it.** {{rule:uk:delay.refundThreshold}}
+- **How fast a refund is due, and what it covers.** {{rule:uk:reimbursement.terms}}
 
 ## The fixed sum
 
@@ -66,23 +68,25 @@ Distance is measured as a great-circle distance between the airports, which is w
 
 ## Separate tickets are not one journey
 
-This distinction decides whether the framework reaches your second flight at all, and it is not a judgment call. Where your flights sit on one reservation, the assessment runs to your final destination. Where you bought two tickets and connected yourself — a self-transfer — you have two journeys, each assessed on its own, and the missed second flight is generally a flight you did not turn up for.
+Separate self-transfer bookings generally do not carry the same through-journey protection as a protected connecting booking. Where your flights sit on one reservation, the assessment runs to your final destination. Where you bought two tickets and connected yourself — a self-transfer — you have two journeys, each assessed on its own, and the missed second flight is generally a flight you did not turn up for.
 
-No amount of feasibility changes this. A connection can look comfortable, be sold to you by a travel site as a single itinerary, and still be two separate contracts. If you are not sure which you have, check whether one booking covers every flight.
+Your rights on each individual flight remain. Confirm the contractual booking structure rather than relying only on how a travel website displayed the itinerary. Separate contractual guarantees may also need to be checked.
 
 ## Extraordinary circumstances
 
-An airline can assert that a disruption was caused by extraordinary circumstances it could not have avoided with all reasonable measures. Treat that as an assertion with a determination still to come. Weather near the airport, an airspace restriction, or a crew shortage reported in the press is context and not proof about your specific flight. What the airline states is its position, not a finding.
+The airline initially assesses the claim and states its position. To refuse the fixed sum on this ground, it must prove that extraordinary circumstances caused the disruption and that it could not have been avoided even if all reasonable measures had been taken. Weather near the airport, an airspace restriction, or a crew shortage reported in the press is context and not proof about your specific flight. If you dispute the answer, the ADR, regulator, or court routes below may apply.
 
-Care obligations are not switched off by that argument.
+Extraordinary circumstances can defeat the fixed sum. They do not generally remove care, or the choice between rerouting and a refund after a cancellation.
 
-## Baggage is a different framework
+## Baggage and proven losses: a different framework
 
-Delayed, damaged, or lost baggage is governed by the Montreal Convention, which has its own limits, its own currency mechanism, and its own time limits for notifying the airline. It is not part of UK261 and the two must not be added together. DelayPilot does not assess baggage claims.
+Baggage claims and claims for proven loss under the Montreal Convention are legally distinct from UK261's standardized rights. More than one legal framework may be relevant to the same journey, but passengers must not assume they can recover twice for the same loss. Applicable conditions, limits, and any deductions require separate assessment. DelayPilot does not assess Montreal Convention claims.
 
 ## What you still need to know
 
 A UK assessment typically stalls on: which carrier operated the flight, whether your flights were one reservation, when the airline notified you, your actual arrival time at the final destination, and the airline's stated reason in writing.
+
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
 
 ## What to do now, in order
 
@@ -90,14 +94,15 @@ A UK assessment typically stalls on: which carrier operated the flight, whether 
 2. **Screenshot the notification with its timestamp.** Notice is a test in the cancellation rules.
 3. **Ask for care at the desk while you wait,** and keep receipts if you buy your own.
 4. **Confirm whether your flights are on one reservation** before you read anything about a missed connection.
-5. **Make the reroute-or-refund choice deliberately.** It is the least reversible step here.
-6. **Ask the airline for its reason in writing,** then take the answer to the UK regulator's complaint route if it does not match its published position.
+5. **Make the reroute-or-refund choice deliberately.** Each option can change what else remains available.
+6. **Complain to the airline first,** and ask for its reason in writing.
+7. **Then check for an ADR scheme.** {{rule:uk:complaint.escalation}} At that point, check whether the airline participates in an approved alternative dispute resolution (ADR) scheme. If not, the CAA's Passenger Advice and Complaints Team may be the appropriate next route. Court remedies are separate.
 
 ## Sources
 
 - UK Regulation (EC) No 261/2004, as published on legislation.gov.uk: the rule itself.
 - UK Civil Aviation Authority: guidance on delays and cancellations, including the current sums.
 
-Each source was opened and checked on December 24, 2026.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page.
 
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+**Correction, December 24, 2026.** An earlier version published the same day said that UK261 and the Montreal Convention must not be added together, and sent complaints straight to the regulator. The page now warns against recovering twice for the same loss instead of ruling out separate remedies, sets out the airline, ADR and CAA steps in order, and adds the time limit for refunds.

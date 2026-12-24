@@ -29,7 +29,7 @@ Start with the decision you need to make. If you're waiting to continue your tri
 
 The U.S. Department of Transportation's Airline Cancellation and Delay Dashboard lists commitments from major U.S. airlines for disruptions within their control. It has separate tables for cancellations and significant delays. Find the airline involved and check the table for what happened to your flight. Look for the specific help you need, such as rebooking, a meal, a hotel for an overnight wait, or transportation between the airport and the hotel.
 
-A check mark shows that the airline has made that commitment under the conditions listed. Read the wording of the row before relying on it. A hotel commitment, for example, may be tied to an overnight disruption. The airline may also offer help at its discretion. If you cannot find your airline on the dashboard, look for its published customer service plan or ask for the relevant policy in writing.
+A check mark shows that the airline has made that commitment under the conditions listed. Read the wording of the row before relying on it. A hotel commitment, for example, may be tied to an overnight disruption. The airline may also offer help at its discretion. DOT states that airlines must honor the commitments in their customer-service plans and may be held accountable for failing to do so. If you cannot find your airline on the dashboard, look for its published customer service plan or ask for the relevant policy in writing.
 
 Ask how to obtain the help before paying for it. For example, if the airline offers a hotel, find out whether it issues a voucher, reserves a room directly, or directs you to a desk. If you need to arrange your own lodging or transport, ask the airline to explain any reimbursement conditions and keep itemized receipts along with its response. A receipt helps document what you paid.
 
@@ -45,7 +45,7 @@ For a covered U.S. itinerary, federal refund rules can apply when the airline ca
 
 Compare the original itinerary with the one offered. Look at both departure and arrival times, airports, the number of connections, and the cabin. Save the original confirmation and the later itinerary because the airline app may show only the latest version. If the flight number also changed, record the old and new numbers and check the details of the replacement before you respond.
 
-If a credit is offered, read its terms and check whether accepting it records your choice of remedy. If you purchased through a ticket agent, check your payment record and consult the DOT refund guidance to identify whom to contact. Keep the fare issue separate from any request for meals, lodging, or other expenses so you can track how each request was handled.
+If a credit is offered instead of a refund, read its terms before you accept it. Valid acceptance can replace the refund otherwise available. A meal voucher or a hotel while you wait is a different thing. If you purchased through a ticket agent, check your payment record and consult the DOT refund guidance to identify whom to contact. Keep the fare issue separate from any request for meals, lodging, or other expenses so you can track how each request was handled.
 
 ## Keep a record you can use later
 
@@ -59,4 +59,4 @@ If you want to keep traveling, ask: "Which flight can you put me on, and what as
 
 If you are considering a refund, ask the seller what itinerary it says you were offered, what its records show you accepted, and how it handled your response. If the notice was mainly about a different flight number, ask whether you were rebooked and confirm whether any other part of the itinerary changed. Keeping the original and the replacement side by side makes the follow-up more specific.
 
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.

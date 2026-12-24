@@ -103,7 +103,7 @@ Heuristic risk band`, carrying `sourceId`, `updatedAt` (UTC instant), `ageSecond
   calibrated variant.
 - `RightsAssessment` — per-right status ∈ `likely_applies | may_apply | not_indicated |
 cannot_determine | future_rule_not_active`; rule-set version; source ids; disclaimer version.
-- `RuleSetStatus` ∈ `draft | review | in_force | adopted_not_effective | superseded | withdrawn`.
+- `RuleSetStatus` ∈ `draft | review | in_force | in_force_not_yet_applicable | superseded | withdrawn`.
 - `Entitlement`, `Plan`, `PlanCapability` — data-driven; no plan string or price literal may be typed
   as a component prop.
 - `AlertEvent` — severity ∈ `info | watch | urgent | resolved`; canonical fingerprint; dedupe window.

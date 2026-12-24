@@ -4,7 +4,7 @@
  * Owner: `frontend-ui-engineer`. Registered as an Astro integration in `apps/web/astro.config.mjs`.
  *
  * FINDING: copy review F-3 / trust sweep F1. `DIRECTIVE.md §26` writes the rights disclaimer with an
- * ASCII apostrophe — "the airline or regulator's determination" — and `docs/VOICE.md §11` fixes
+ * ASCII apostrophe — "an airline's reason" — and `docs/VOICE.md §11` fixes
  * ASCII as this product's typography rule. Astro's Markdown processor applies smart punctuation by
  * default, which rewrote that apostrophe to U+2019 in every Markdown body at build time. Two served
  * routes had already drifted (`/passenger-rights/`, `/guides/saving-receipts-and-evidence/`) and all

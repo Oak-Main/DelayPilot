@@ -29,15 +29,21 @@ export const AEO_LAST_UPDATED = '2026-12-24'
 export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
   {
     statement:
-      'U.S. Part 260: automatic refunds in 7 business days (credit) or 20 calendar days (other) after cancellation or 3h+ domestic / 6h+ international change.',
+      'U.S. Part 260: refunds within 7 business days (credit card) or 20 calendar days (other) after a cancellation or a change of 3h+ domestic / 6h+ international, if you do not accept the alternatives.',
     sourceLabel: 'eCFR',
     sourceUrl: 'https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260',
   },
   {
     statement:
-      'EU261 & UK261: care, rerouting/refund, and €250/€400/€600 or £220/£350/£520 barring extraordinary circumstances; EU 2026 reform applies from Oct 23, 2027.',
+      'EU261: care, rerouting or refund, and separately a fixed €250/€400/€600 that extraordinary circumstances can defeat. The 2026 reform does not apply until Oct 23, 2027.',
     sourceLabel: 'EU',
     sourceUrl: 'https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm',
+  },
+  {
+    statement:
+      'UK261: a separate UK law with its own care, rerouting or refund rules and a fixed £220/£350/£520 that extraordinary circumstances can defeat.',
+    sourceLabel: 'UK legislation',
+    sourceUrl: 'https://www.legislation.gov.uk/eur/2004/261',
   },
   {
     statement:
@@ -47,7 +53,7 @@ export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
   },
   {
     statement:
-      'Montreal Convention (Dec 28, 2024): 1,519 SDR baggage and 6,303 SDR delay damages per passenger.',
+      'Montreal Convention 1999: liability limits, revised from Dec 28, 2024, of generally 1,519 SDR (baggage) and 6,303 SDR (delay damages) per passenger. Not automatic payments.',
     sourceLabel: 'ICAO',
     sourceUrl: 'https://www.icao.int/',
   },
@@ -57,13 +63,13 @@ export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
 export const HOME_RIGHTS_CARDS = [
   {
     title: 'United States',
-    body: 'An automatic refund may apply if your flight is canceled, or moved by 3 hours or more (domestic) or 6 hours or more (international), and you turn down the alternatives.',
+    body: 'An automatic refund may apply if your flight is canceled, or moved by 3 hours or more (domestic) or 6 hours or more (international), and you do not accept the alternatives.',
     sourceLabel: 'Federal refund rule, Part 260',
     sourceUrl: 'https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260',
   },
   {
     title: 'European Union and United Kingdom',
-    body: 'Meals and a hotel while you wait, and a refund or another flight after a cancellation. Arriving 3 hours or more late may also mean €250, €400 or €600 (£220, £350 or £520 in the UK), unless extraordinary circumstances caused it.',
+    body: 'Two separate laws. Both can require care while you wait, and a refund or another flight after a cancellation. Arriving 3 hours or more late may also mean a fixed sum: up to €600 in the EU or £520 in the UK. Extraordinary circumstances can defeat only the fixed sum.',
     sourceLabel: 'Your Europe: air passenger rights',
     sourceUrl: 'https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm',
   },
@@ -75,7 +81,7 @@ export const HOME_RIGHTS_CARDS = [
   },
   {
     title: 'Other international trips',
-    body: 'Between Montreal Convention countries, you may recover proven losses of up to 1,519 SDR for baggage and 6,303 SDR for delay, per passenger. SDR is a reserve currency set by the IMF.',
+    body: 'Between Montreal Convention countries, you may claim proven losses, generally up to 1,519 SDR for baggage and 6,303 SDR for delay, per passenger. These are liability limits, not automatic payments. SDR is a reserve currency set by the IMF.',
     sourceLabel: 'International Civil Aviation Organization',
     sourceUrl: 'https://www.icao.int/',
   },

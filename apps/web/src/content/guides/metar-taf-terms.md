@@ -84,6 +84,6 @@ To connect weather to your own flight you need two things the weather products c
 
 - Aviation Weather Center: the U.S. service that publishes observations and forecasts.
 
-The source was opened and checked on December 24, 2026.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page.
 
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Flight information can change quickly. Confirm critical details with the operating airline and airport.

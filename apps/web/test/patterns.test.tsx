@@ -426,7 +426,7 @@ describe('RightsCard — §17 rights states', () => {
       />,
     )
     expect(text(markup)).toContain(
-      "Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.",
+      'Automated informational result based on the inputs and rule-set version shown. Not a binding determination, guarantee of payment, or substitute for legal advice. Missing or inaccurate facts, exceptions, and overlapping legal frameworks may change the result. Review the identified uncertainties and official sources before making a decision.',
     )
   })
 })

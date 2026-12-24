@@ -72,7 +72,7 @@ All five, at the moment of publication:
 | US refunds   | `us-14cfr-260`         | `dot-refunds` (+ `dot-whats-new` as guidance annotation)         |
 | US oversales | `us-14cfr-250`         | None yet; the amounts are read from the regulation itself        |
 
-The EU reform is recorded as `eu-reg-2026-2202`. It stays `adopted_not_effective` until it applies on
+The EU reform is recorded as `eu-reg-2026-2202`. It stays `in_force_not_yet_applicable` until it applies on
 2027-10-23. Article 1 was read on 2026-12-24, and reform values are shown as future rules only.
 
 ## 3. Verification procedure (every source, every cycle)
@@ -92,7 +92,7 @@ The EU reform is recorded as `eu-reg-2026-2202`. It stays `adopted_not_effective
 
 ## 4. Standing constraints carried in the records
 
-- **EU.** The 2026 reform is `adopted_not_effective`. It entered into force on 2026-10-22 and applies from
+- **EU.** The 2026 reform is `in_force_not_yet_applicable`. It entered into force on 2026-10-22 and applies from
   2027-10-23 (`eu-reg-2026-2202`, Article 3). `eu-council-2026-07-13` is a press release and never
   supplies a date.
 - **US.** The 2026-07-08 enforcement discretion through 2027-07-07 is guidance in the

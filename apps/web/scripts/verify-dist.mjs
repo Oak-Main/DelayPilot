@@ -956,7 +956,7 @@ function closingIndex(html, start, tagName) {
  * fails on a single changed character. That guarantee stopped at the module boundary.
  *
  * Astro's Markdown pipeline enables smartypants by default, and it rewrote the rights disclaimer's
- * ASCII apostrophe ("the airline or regulator's determination") to U+2019 in every Markdown body at
+ * ASCII apostrophe (in the wording of the time) to U+2019 in every Markdown body at
  * build time. Two served routes had already drifted and all twenty content entries would have
  * followed (copy review F-3, trust sweep F1). `markdown.smartypants: false` in `astro.config.mjs`
  * is the fix; this is the guard, so a future remark plugin, a paste from a word processor or an
@@ -1354,15 +1354,15 @@ const SELF_TESTS = [
     expect: /provenanceMeanings\.demo/,
   },
   {
-    name: 'a §26 sentence with a curly apostrophe',
+    name: 'a §26 sentence with a typographic hyphen',
     run: () =>
       collect((f) =>
         checkFixedSentences(
           f,
-          // The curly apostrophe is written as an escape, so this file itself stays ASCII and the
+          // The altered hyphen is written as an escape, so this file itself stays ASCII and the
           // repository-wide smart-quote sweep does not have to carve out an exception for its own
           // guard (`docs/VOICE.md §11`).
-          `<p>${disclaimers.rights.replace("regulator's", 'regulator\u2019s')}</p>`,
+          `<p>${disclaimers.rights.replace('rule-set', 'rule\u2011set')}</p>`,
         ),
       ),
     expect: /altered characters/,

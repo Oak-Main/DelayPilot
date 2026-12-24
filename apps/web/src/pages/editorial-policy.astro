@@ -65,7 +65,7 @@ import { registryCounts } from '../components/source-registry.ts'
 
 const title = 'Editorial policy — DelayPilot'
 const description =
-  'How DelayPilot writes, sources, reviews and corrects guidance: seven workflow states, primary sources only, no regulatory value written as prose, and why nothing is published yet.'
+  'How DelayPilot writes, sources and corrects its guidance: seven workflow states, primary sources only, where amounts come from, and what no attorney has reviewed.'
 
 const intro =
   'Every DelayPilot article moves through seven states, and only one of them reaches a search engine. The states exist to stop a fluent, plausible sentence from becoming a published fact.'
@@ -90,7 +90,7 @@ const workflow = [
   {
     state: 'Draft',
     serving: 'Not served. There is no page at all.',
-    gate: 'Every external claim in the body is listed in the claim map against the primary source a reviewer must open to confirm it. No regulatory value is written as prose — each one is a rule slot. The frontmatter is complete: a unique title, a unique description, a one-sentence intent distinct from every other entry, a two-to-four-sentence answer that the page itself renders as the lead, the cited source ids, a reviewed date, a next-review date, and an author who is a role rather than a person. The word floor is met: 900 body words for a guide, 700 for a rights explainer, 400 plus three real data fields for an airport, airline, or route entry. The forbidden-phrase check is clean, and the body opens with the answer rather than a heading or a restatement of the title.',
+    gate: 'Every external claim in the body is listed in the claim map against the primary source a reviewer must open to confirm it. Amounts and thresholds are rule slots, not prose. The frontmatter is complete: a unique title, a unique description, a one-sentence intent distinct from every other entry, a two-to-four-sentence answer that the page itself renders as the lead, the cited source ids, a reviewed date, a next-review date, and an author who is a role rather than a person. The word floor is met: 900 body words for a guide, 700 for a rights explainer, 400 plus three real data fields for an airport, airline, or route entry. The forbidden-phrase check is clean, and the body opens with the answer rather than a heading or a restatement of the title.',
   },
   {
     state: 'Source review',
@@ -100,7 +100,7 @@ const workflow = [
   {
     state: 'Legal and factual review',
     serving: 'Not served.',
-    gate: 'The sources are verified and the regulatory claims are awaiting sign-off. To leave, that sign-off is recorded, and the content-quality gate reports zero failures for the entry: word count, source references, a unique title, description, intent and opening, no placeholder token, no duplicate canonical address, freshness, indexable flag, and editorial status. Accessibility and voice review are added where the entry introduces a new component or a new pattern of wording.',
+    gate: 'The sources are verified and the regulatory claims are awaiting sign-off. The sign-off is an internal editorial step, not a review by an attorney. To leave, it is recorded, and the content-quality gate reports zero failures for the entry: word count, source references, a unique title, description, intent and opening, no placeholder token, no duplicate canonical address, freshness, indexable flag, and editorial status. Accessibility and voice review are added where the entry introduces a new component or a new pattern of wording.',
   },
   {
     state: 'Publishable',
@@ -144,8 +144,7 @@ const workflow = [
           irreversible decision. The failure that would destroy this product is not a missing
           article. It is confident, fluent prose that states a right, a number, or a statistic no
           regulator source supports. Everything below is a mechanism for making that particular
-          failure hard to commit by accident. Right now, no article has reached the last state, and
-          the reason is on this page rather than hidden behind it.
+          failure harder to commit by accident. It reduces the risk; it does not remove it.
         </p>
 
         <h2>The seven states</h2>
@@ -218,12 +217,13 @@ const workflow = [
           number.
         </p>
 
-        <h2>No regulatory value is written as prose</h2>
+        <h2>Where amounts and thresholds come from</h2>
 
         <p>
-          No compensation amount, distance band, delay threshold, notice period, claim deadline, or
-          regulatory effective date is typed into an article. A figure hardcoded into prose keeps
-          rendering confidently after the law changes, and no reader can tell.
+          Compensation amounts, distance bands, delay thresholds, notice periods and claim deadlines
+          on the country pages are filled in from one file. Some dates, such as those of the EU
+          reform, and a few hour counts are written directly in the text. A figure hardcoded into
+          prose keeps rendering confidently after the law changes, and no reader can tell.
         </p>
 
         <p>
@@ -235,7 +235,8 @@ const workflow = [
         <ul>
           <li>
             <strong>A value is never rendered without its law and check date.</strong> Both stand at the
-            top of the article, so a reader can see which rule they are looking at and when it was read.
+            top of the article, so a reader can see which rule they are looking at and when its source
+            was accessed.
           </li>
           <li>
             <strong>An entry with a slot that cannot resolve is not served.</strong> It does not fall
@@ -286,7 +287,7 @@ const workflow = [
           </li>
           <li>
             Rights statuses are limited to five: a rule likely applies, may apply, is not indicated,
-            cannot be determined from what is known, or is a future rule that is not yet in force.
+            cannot be determined from what is known, or is a future rule that does not apply yet.
             None of those means money is due.
           </li>
           <li>
@@ -311,27 +312,27 @@ const workflow = [
         <ul>
           <li>
             <strong>United States.</strong> Five separate layers, written as five separate things: the
-            federal refund rule, voluntary dashboard commitments, denied-boarding rules, enforcement discretion,
-            and the contract of carriage. A general federal cash-compensation right for an ordinary delay
-            or cancellation is never stated or implied. The 2026 enforcement-discretion notice is written
-            as enforcement guidance with a defined scope and window — never as a repeal.
+            federal refund rule, airline commitments that DOT can hold airlines to, denied-boarding rules,
+            enforcement discretion, and the contract of carriage. A general federal cash-compensation
+            right for an ordinary delay or cancellation is never stated or implied. The enforcement-discretion
+            notice extended in 2026 is written as enforcement guidance with a defined scope and window
+            — never as a repeal.
           </li>
           <li>
             <strong>European Union.</strong> Only the framework currently in force is applied. Bands,
             distance boundaries, the rerouting reduction, notice periods, and delay thresholds all render
-            from the checked values. Extraordinary circumstances is an airline's assertion, subject to
-            determination.
+            from the checked values. An airline that relies on extraordinary circumstances has to establish
+            them, and they affect fixed compensation, not care.
           </li>
           <li>
             <strong>The 2026 EU reform.</strong> Regulation (EU) 2026/2202 applies from October 23, 2027.
-            Until then it is held as adopted and not yet effective. It is described side by side with
-            the rule in force and applied to nothing — not early, not retroactively. Applying it early
-            is treated as a critical defect.
+            It has entered into force but does not apply yet, and it is described beside the rules that
+            apply today. Presenting it as already applicable is treated as a critical defect.
           </li>
           <li>
-            <strong>United Kingdom.</strong> Written from the UK regulator's own guidance, as a framework
-            separate from the EU one. A separate-ticket self-transfer is never described as a protected
-            through journey.
+            <strong>United Kingdom.</strong> Written from the UK legislation and the regulator's own guidance,
+            as a framework separate from the EU one. A separate-ticket self-transfer is never described
+            as a protected through journey.
           </li>
           <li>
             <strong>Canada.</strong> The three control categories, and the large-versus-small carrier
@@ -496,22 +497,25 @@ const workflow = [
 
         <p>
           The source registry holds {registryCounts.total} sources, and {registryCounts.verified} of them
-          have been opened and checked. No rule set for assessing a trip is in force, so DelayPilot does
-          not assess an individual trip.
+          have been accessed. No rule set for assessing a trip is in force, so DelayPilot does not assess
+          an individual trip.
         </p>
 
         <p>
           On December 24, 2026 the four country pages and thirteen guides were published. An AI
-          reviewer reread every source they cite and confirmed or corrected each claim, and the
-          site's owner authorized publication. No lawyer has reviewed them.
+          reviewer accessed the sources they cite and compared the claims with them, and the site's
+          owner authorized publication. Later that day the wording was revised after a second
+          review, which was an issue-spotting review and not an attorney's opinion. Automated source
+          retrieval does not constitute legal review. No attorney has reviewed any page on this
+          site.
         </p>
 
         <h2>{pages.policy.relatedHeading}</h2>
 
         <ul>
           <li>
-            <a href="/terms/">Terms of use</a> — why passenger-rights output is an estimate rather than
-            a determination.
+            <a href="/terms/">Terms of use</a> — why passenger-rights pages are general information rather
+            than a determination.
           </li>
           <li>
             <a href="/privacy/">{nav.footer.links['/privacy/']}</a> — what reading these pages collects

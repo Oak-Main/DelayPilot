@@ -71,12 +71,12 @@ Footer disclaimer, verbatim:
 be re-verified by `regulatory-source-steward` before any rule set is published.
 
 - **EU:** the July 2026 reform received final Council clearance but enters into force 12 months and
-  20 days after Official Journal publication. Status = `adopted_not_effective` until the OJ
+  20 days after Official Journal publication. Status = `in_force_not_yet_applicable` until the OJ
   publication date and computed effective date are verified. Events before that date are assessed
   under the currently effective EC 261 framework. **Applying the reform early is a critical defect.**
   _Update 2026-12-24:_ verified. Regulation (EU) 2026/2202 was published 2026-10-02, entered into force
-  2026-10-22 and applies from 2027-10-23 (Article 3). It stays `adopted_not_effective` until that date.
-- **US:** on 2026-07-08 the DOT extended limited enforcement discretion for certain renumbered
+  2026-10-22 and applies from 2027-10-23 (Article 3). It stays `in_force_not_yet_applicable` until that date.
+- **US:** on 2026-07-07 the DOT extended limited enforcement discretion for certain renumbered
   flights through 2027-07-07. Model as _enforcement guidance_, never as repeal of the refund rule.
 - **Canada:** proposed reforms are not law because a consultation document exists. Activate a
   Canadian rule version only after verifying it is in force.
@@ -181,9 +181,9 @@ Each phase lists: owners → deliverable → exit gate → reviewer.
 - **Owners:** `regulatory-source-steward` (registry, verification, effective dates) → then
   `rights-rules-engineer` (engine, rule sets)
 - **Deliverable:** source registry seeded and verified from §20; versioned rule sets for US, EU, UK,
-  Canada with `status` ∈ {`draft`, `review`, `in_force`, `adopted_not_effective`, `superseded`,
+  Canada with `status` ∈ {`draft`, `review`, `in_force`, `in_force_not_yet_applicable`, `superseded`,
   `withdrawn`}; structured predicates (no executable strings); immutable assessment snapshots;
-  the EU 2026 reform stored as `adopted_not_effective`; DOT July 2026 enforcement discretion modelled
+  the EU 2026 reform stored as `in_force_not_yet_applicable`; DOT July 2026 enforcement discretion modelled
   as guidance; golden test matrix from §15.6.
 - **Exit gate:** the complete golden matrix passes; property tests prove a rule set outside its
   effective window can never activate and a future rule can never apply to an earlier event.
@@ -997,8 +997,20 @@ pnpm model:validate
 - **Prediction:** This is an estimate, not an airline decision or safety forecast.
 - **Connection:** Walking, security, immigration, baggage, gate-close rules, and airline assistance
   can change the outcome.
-- **Rights:** Informational estimate, not legal advice. Eligibility depends on the full facts,
-  current law, and the airline or regulator's determination.
+- **Rights:** Automated informational result based on the inputs and rule-set version shown. Not a
+  binding determination, guarantee of payment, or substitute for legal advice. Missing or inaccurate
+  facts, exceptions, and overlapping legal frameworks may change the result. Review the identified
+  uncertainties and official sources before making a decision.
+- **Rights article:** DelayPilot is an independent information service, not a law firm, airline, or
+  government agency. This page provides general information about selected passenger-rights rules as
+  of the source-check date shown. It is not legal advice or an assessment of your individual
+  circumstances, and using it does not create an attorney-client relationship. Coverage and
+  available remedies depend on the complete facts and applicable law. Airlines initially handle
+  claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court.
+  Confirm important choices and deadlines using the linked official sources or qualified counsel.
+- **Rights notice:** General information, not legal advice or an assessment of your trip. DelayPilot
+  is independent and is not a law firm, an airline, or a government agency. No attorney has reviewed
+  this page.
 - **Affiliate:** Partner link · DelayPilot may earn a commission if you purchase. This does not
   change our assessment.
 
@@ -1014,8 +1026,9 @@ pnpm model:validate
 more time and verify each airline's rules.
 **Topology missing:** Tell us whether both flights are on one reservation. That changes the
 connection and passenger-rights analysis.
-**Rights:** Based on the facts entered and the rule version shown below, these rights may apply. The
-airline or regulator may reach a different conclusion after reviewing the full circumstances.
+**Rights:** Based on the facts entered and the rule version shown below, these rights may apply.
+This is not a binding determination. Airlines initially handle claims; unresolved disputes may
+proceed through the applicable regulator, ADR process, tribunal, or court.
 **Freshness:** Updated 6 minutes ago from [source].
 **Stale:** The latest source response is older than expected. Treat this as context, not
 confirmation.

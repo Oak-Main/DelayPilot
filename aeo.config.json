@@ -52,63 +52,63 @@
       "path": "/passenger-rights/",
       "file": "passenger-rights/index.html",
       "title": "Passenger rights — DelayPilot",
-      "description": "Five rights statuses and currently effective statutory baselines across U.S. DOT Part 260, EU261/UK261, Canada APPR, and the Montreal Convention."
+      "description": "Refund, rebooking, care, and compensation rules by jurisdiction, compared by remedy, with links to the official sources and to the pages for the US, the EU, the UK and Canada."
     },
     {
       "id": "guide-controllable-vs-uncontrollable-us-disruption",
       "path": "/guides/controllable-vs-uncontrollable-us-disruption/",
       "file": "guides/controllable-vs-uncontrollable-us-disruption/index.html",
       "title": "What a US airline may offer after a delay or cancellation — DelayPilot",
-      "description": "Check airline commitments, refund rules, and U.S. DOT reporting category updates."
+      "description": "Check what your airline has promised, how a trip change can affect a refund, and what the DOT reporting change means for delays and cancellations."
     },
     {
       "id": "guide-data-freshness-and-provider-limits",
       "path": "/guides/data-freshness-and-provider-limits/",
       "file": "guides/data-freshness-and-provider-limits/index.html",
       "title": "Data freshness, provider limits, and the six labels we use — DelayPilot",
-      "description": "How DelayPilot labels Live, Cached, Stale, Demo, Unavailable, and Heuristic risk band values."
+      "description": "Every figure here carries a label saying where it came from and how old it is. What each label means, why data goes stale, and what the limits are."
     },
     {
       "id": "guide-how-delaypilot-estimates-connection-risk",
       "path": "/guides/how-delaypilot-estimates-connection-risk/",
       "file": "guides/how-delaypilot-estimates-connection-risk/index.html",
       "title": "How DelayPilot estimates connection risk — DelayPilot",
-      "description": "Available time, required transfer time, slack, and four component provenance classes."
+      "description": "The method in full: available time, required time, slack, the provenance of each component, and when a probability may be computed at all."
     },
     {
       "id": "guide-how-delaypilot-estimates-disruption-risk",
       "path": "/guides/how-delaypilot-estimates-disruption-risk/",
       "file": "guides/how-delaypilot-estimates-disruption-risk/index.html",
       "title": "How DelayPilot estimates disruption risk — DelayPilot",
-      "description": "Why DelayPilot displays a labeled heuristic risk band rather than an uncalibrated percentage."
+      "description": "Today the answer is a labelled heuristic band, not a percentage. What goes into it, why no number is shown, and the gate a model must pass first."
     },
     {
       "id": "guide-minimum-connection-time-vs-realistic-connection",
       "path": "/guides/minimum-connection-time-vs-realistic-connection/",
       "file": "guides/minimum-connection-time-vs-realistic-connection/index.html",
       "title": "Minimum connection time is a threshold, not a forecast — DelayPilot",
-      "description": "How scheduling minimums differ from component-based transfer slack."
+      "description": "A connection minimum is what makes an itinerary sellable. A realistic connection is built from deplaning, walking, queues, bags and a gate-close time."
     },
     {
       "id": "guide-saving-receipts-and-evidence",
       "path": "/guides/saving-receipts-and-evidence/",
       "file": "guides/saving-receipts-and-evidence/index.html",
       "title": "What to save during a disruption, and in what order — DelayPilot",
-      "description": "Evidence capture checklist ordered by decay speed without storing sensitive identity or card data."
+      "description": "An assessment is only as good as the facts behind it. The short list worth capturing during a disruption, starting with what may become harder to retrieve later."
     },
     {
       "id": "guide-canada-appr-delay-and-cancellation",
       "path": "/guides/canada-appr-delay-and-cancellation/",
       "file": "guides/canada-appr-delay-and-cancellation/index.html",
-      "title": "Canada: the written question that decides your APPR claim — DelayPilot",
-      "description": "In Canada the airline assigns the reason category, and that assignment drives everything. Ask for it in writing on the day, and keep every notification."
+      "title": "Canada: the written question to ask for your APPR claim — DelayPilot",
+      "description": "In Canada the airline assigns the reason category, and that assignment matters for care, rebooking and money. Ask for it in writing on the day, and keep every notification."
     },
     {
       "id": "guide-eu-2026-reform-timeline",
       "path": "/guides/eu-2026-reform-timeline/",
       "file": "guides/eu-2026-reform-timeline/index.html",
-      "title": "The 2026 EU reform: adopted is not the same as in effect — DelayPilot",
-      "description": "A reform of the EU air passenger rules was cleared in 2026. It has not taken effect, does not apply to a flight today, and will not apply backwards."
+      "title": "The 2026 EU reform: in force is not the same as applicable — DelayPilot",
+      "description": "A reform of the EU air passenger rules was cleared in 2026. It has entered into force but does not apply until October 23, 2027."
     },
     {
       "id": "guide-eu-rights-under-the-current-rule",
@@ -191,7 +191,7 @@
       "id": "passenger-rights-canada",
       "path": "/passenger-rights/canada/",
       "file": "passenger-rights/canada/index.html",
-      "title": "Canada APPR: the three control categories that decide everything — DelayPilot",
+      "title": "Canada APPR: how cause, airline size, and delay affect your rights — DelayPilot",
       "description": "How the Air Passenger Protection Regulations sort a disruption into within control, within control for safety, or outside control, and what each changes."
     },
     {

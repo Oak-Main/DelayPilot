@@ -16,7 +16,7 @@
  *    wearing a different hat.
  * 3. **A future rule renders as future.** `futureRule` is its own module with its own heading, and
  *    its status is typed to the single literal `future_rule_not_active`, so an
- *    `adopted_not_effective` rule set cannot be rendered as applicable (`DIRECTIVE.md §3.5`).
+ *    `in_force_not_yet_applicable` rule set cannot be rendered as applicable (`DIRECTIVE.md §3.5`).
  * 4. **Voluntary commitments are separate.** US airline dashboard commitments are voluntary and
  *    distinct from statutory refund rights, so they get their own labelled module and make no
  *    claim (`DIRECTIVE.md §3.5`).

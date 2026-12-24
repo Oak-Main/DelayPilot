@@ -23,7 +23,7 @@ rights may apply often turns on that answer.
 ## 4. What changed, and what it means
 
 The inbound flight is running late, so the hotel and meal rules for this jurisdiction may apply.
-The airline or the regulator may reach a different conclusion.
+An airline, a regulator or a court may reach a different conclusion.
 
 ## 5. The same code, named for what it is
 
@@ -39,8 +39,8 @@ established.
 
 ## 7. An estimate, stated as one
 
-Compensation may apply under the rule version shown. Eligibility depends on the full facts and on
-the airline or regulator determination.
+Compensation may apply under the rule version shown. Eligibility depends on the complete facts and
+the applicable law.
 
 ## 8. A claim with something behind it
 

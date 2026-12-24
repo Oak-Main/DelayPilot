@@ -4,7 +4,7 @@ description: 'Schedule changes arrive quietly, weeks ahead, with a friendly acce
 pageType: guide
 status: published
 intent: 'Turn a schedule-change notification into a deliberate decision by showing what to compare, what significance tests exist, and why accepting closes options.'
-answerFirst: 'A schedule change is the one disruption you get to think about before it happens. Compare the new itinerary with the one you bought — times, airports, connections, cabin — because whether the change is significant enough to open a refund is a defined test, not a feeling. Tapping accept is a decision, and it is usually the one that closes the question.'
+answerFirst: 'A schedule change is the one disruption you get to think about before it happens. Compare the new itinerary with the one you bought — times, airports, connections, cabin — because whether the change is significant enough to open a refund is a defined test, not a feeling. Tapping accept is a decision, and it can replace the refund otherwise available.'
 sources:
   - us-14cfr-260
   - eu-reg-261-2004
@@ -48,24 +48,23 @@ Whether any of that is significant enough to open a refund is a defined test, an
 
 - **United States: what counts as significant.** {{rule:us:refund.significantChange}}
 - **European Union: notice and the fixed sum after a cancellation.** {{rule:eu:cancellation.noticeBands}}
-- **Canada: when a refund is due.** {{rule:canada:refund.conditions}}
+- **Canada: when a refund is due.** {{rule:canada:refund.conditions}} {{rule:canada:refund.timing}}
 
 ## The flight-number-only change
 
 One case deserves separate treatment because it is where a rule, a piece of guidance, and an airline's system all meet. Sometimes nothing changes except the number on the flight — same airports, same times, same aircraft, different digits.
 
-In 2026 the US regulator announced a pause in enforcement for certain renumbered flights.
+{{rule:us:enforcementDiscretion.window}}
 
 - **What it covers.** {{rule:us:enforcementDiscretion.scope}}
-- **How long it lasts.** {{rule:us:enforcementDiscretion.window}}
 
 Enforcement discretion describes where an agency directs its attention. It is not a repeal of the underlying obligation and it is not a statement that nothing happened. If your change is of this kind, the honest position is that the rule still says what it says while the regulator has said where it is enforcing — which is different from "you have no case" and different from "nothing has changed". Read it alongside [US refund rules](/guides/us-automatic-refund-rules/).
 
 ## Why accepting matters so much
 
-Across several frameworks, the passenger's own choice is part of the test. Declining what the airline offered is what keeps a refund question live; accepting it is what generally ends it.
+Across several frameworks, the passenger's own choice is part of the test. Declining what the airline offered keeps a refund question open; accepting it can replace the refund otherwise available. Under the US rule, silence alone is not affirmative acceptance of a voucher or credit.
 
-Airline interfaces do not make this obvious. The accept button is prominent, the alternatives are behind a link, and the email does not say "this is a decision". Treat it as one. If you are unsure, do nothing for a day: a schedule change, unlike a cancellation at the gate, gives you the luxury of time.
+Airline interfaces do not make this obvious. The accept button is prominent, the alternatives are behind a link, and the email does not say "this is a decision". Treat it as one. If you are unsure, check whether the notice sets a deadline, and use the time you have: a schedule change, unlike a cancellation at the gate, usually leaves some.
 
 ## The thing people get wrong in the other direction
 
@@ -81,16 +80,18 @@ Work out what the new itinerary costs you in the rest of the trip before you ans
 
 ## What you still need to know
 
-Four facts: what exactly changed, measured against the original; when the airline told you; whether you have accepted anything, in the app or by email or by silence; and which framework covers this journey. The first two are documents you already have. The third is worth checking in the airline's own record rather than trusting your memory of what you tapped.
+Four facts: what exactly changed, measured against the original; when the airline told you; whether you have accepted anything, in the app or by email; and which framework covers this journey. The first two are documents you already have. The third is worth checking in the airline's own record rather than trusting your memory of what you tapped.
+
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
 
 ## What to do now, in order
 
-1. **Screenshot the original itinerary from the confirmation email.** Once you accept, the original is gone from the app.
+1. **Screenshot the original itinerary from the confirmation email.** Once you accept, the original may be harder to find in the app.
 2. **Screenshot the change notification with its timestamp.** Notice is a test in more than one framework.
-3. **Do not tap accept while you are still deciding.** Nothing bad happens if you wait a day.
+3. **Do not tap accept while you are still deciding.** Check whether the notice sets a deadline to respond.
 4. **Ask the airline what alternatives exist,** including other airports and partner flights. Asking is not accepting.
-5. **If you do not want the new itinerary, say so in writing and ask for a refund to the original form of payment.** A phone call leaves no record.
-6. **If you do want it, accept it explicitly** rather than by silence, and keep the confirmation.
+5. **If you do not want the new itinerary, say so in writing and ask for a refund to the original form of payment.** A phone call may leave you without a record.
+6. **If you do want it, accept it explicitly,** and keep the confirmation.
 7. **Escalate to the relevant regulator** only after the airline has answered and its answer conflicts with its published rule.
 
 ## Sources
@@ -100,6 +101,4 @@ Four facts: what exactly changed, measured against the original; when the airlin
 - Air Passenger Protection Regulations (SOR/2019-150): the Canadian refund conditions.
 - Federal Register notice on renumbered flights: the enforcement pause.
 
-Each source was opened and checked on December 24, 2026.
-
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page.
