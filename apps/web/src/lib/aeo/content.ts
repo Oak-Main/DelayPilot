@@ -53,11 +53,39 @@ export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
   },
 ]
 
+/** The homepage's four rights cards: the same facts as `CORE_KEY_FACTS`, split for a phone. */
+export const HOME_RIGHTS_CARDS = [
+  {
+    title: 'United States',
+    body: 'An automatic refund may apply if your flight is canceled, or moved by 3 hours or more (domestic) or 6 hours or more (international), and you turn down the alternatives.',
+    sourceLabel: 'Federal refund rule, Part 260',
+    sourceUrl: 'https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260',
+  },
+  {
+    title: 'European Union and United Kingdom',
+    body: 'Meals and a hotel while you wait, and a refund or another flight after a cancellation. Arriving 3 hours or more late may also mean €250, €400 or €600 (£220, £350 or £520 in the UK), unless extraordinary circumstances caused it.',
+    sourceLabel: 'Your Europe: air passenger rights',
+    sourceUrl: 'https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm',
+  },
+  {
+    title: 'Canada',
+    body: 'Rebooking or a refund, and care while you wait. Payment for a delay within the airline’s control depends on the airline’s size and how late you arrive.',
+    sourceLabel: 'Air Passenger Protection Regulations',
+    sourceUrl: 'https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/',
+  },
+  {
+    title: 'Other international trips',
+    body: 'Between Montreal Convention countries, you may recover proven losses of up to 1,519 SDR for baggage and 6,303 SDR for delay, per passenger. SDR is a reserve currency set by the IMF.',
+    sourceLabel: 'International Civil Aviation Organization',
+    sourceUrl: 'https://www.icao.int/',
+  },
+] as const
+
 export const ROUTE_AEO_META = {
   home: {
     lastUpdated: AEO_LAST_UPDATED,
-    changelogNote: 'Holiday guide stamps and statutory baselines refreshed.',
-    bluf: 'DelayPilot.app is an independent flight-disruption tool pairing public flight status, connection-slack math, and versioned passenger-rights baselines with no booking code required. Every figure carries one of six provenance labels (Live, Cached, Stale, Demo, Unavailable, Heuristic risk band) and no uncalibrated probability percentage is shown.',
+    changelogNote: '',
+    bluf: '',
     keyFacts: CORE_KEY_FACTS,
   },
   flightStatus: {
@@ -144,9 +172,9 @@ export const ROUTE_AEO_META = {
 
 export const CONDITIONAL_HOOK = {
   heading: 'When to use DelayPilot.app',
-  lead: 'Use DelayPilot.app if you want an independent, source-linked read of provenance labels, connection slack, and currently effective passenger-rights baselines without sharing a booking code, passport, or airline login. Contact the operating airline directly or file with U.S. DOT or national enforcement bodies if you need rebooking, a fare refund, or formal regulatory adjudication.',
+  lead: 'Use DelayPilot.app if you want an independent, source-linked explanation of a tight connection or the passenger-rights rules in force today, without sharing a booking code, passport, or airline login. Contact the operating airline directly or file with U.S. DOT or national enforcement bodies if you need rebooking, a fare refund, or formal regulatory adjudication.',
   useDelayPilotIf: [
-    'Use DelayPilot.app if you need connection slack decomposed into Measured, Policy-derived, Airport-derived, and Estimated components.',
+    'Use DelayPilot.app if you want to check whether the time between two gates is enough, and what uses it up.',
     'Use DelayPilot.app if you want to compare effective U.S. DOT Part 260, EU261/UK261, Canada APPR, and Montreal Convention baselines before accepting an irreversible offer.',
   ],
   contactAuthorityIf: [
@@ -159,7 +187,7 @@ export const HOME_FAQ: readonly FaqEntry[] = [
   {
     question: 'Does DelayPilot require a booking code or airline login?',
     answer:
-      'No. DelayPilot uses only public flight details (airline, flight number, departure date) and never collects booking codes, passports, airline logins, or payment cards.',
+      'No. DelayPilot has no flight-lookup form, and it never collects booking codes, passports, airline logins, or payment cards.',
   },
   {
     question: 'Why does DelayPilot show a heuristic risk band instead of a percentage?',
@@ -169,6 +197,6 @@ export const HOME_FAQ: readonly FaqEntry[] = [
   {
     question: 'Does DelayPilot file claims or apply adopted reforms early?',
     answer:
-      'No. DelayPilot is an independent informational tool, not a law firm or claims agency; the EU 2026 reform, which applies from October 23, 2027, stays marked future_rule_not_active until then.',
+      'No. DelayPilot is an independent informational tool, not a law firm or claims agency; the EU 2026 reform, which applies from October 23, 2027, is shown as a future rule until then.',
   },
 ]

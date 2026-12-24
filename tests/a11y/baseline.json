@@ -1,6 +1,6 @@
 {
-  "recordedAt": "2026-09-20",
-  "recordedFrom": "apps/web/dist, 20 emitted route(s), axe-core 4.13.0",
+  "recordedAt": "2026-12-24",
+  "recordedFrom": "apps/web/dist, 24 emitted route(s), axe-core 4.13.0",
   "routes": [
     "/",
     "/404.html",
@@ -10,78 +10,68 @@
     "/connection-risk/",
     "/data-sources/",
     "/delay-risk/",
+    "/demo/",
     "/editorial-policy/",
     "/flight-status/",
     "/guides/",
+    "/guides/controllable-vs-uncontrollable-us-disruption/",
     "/guides/data-freshness-and-provider-limits/",
+    "/guides/holiday-weather-waivers-2026-12-22/",
     "/guides/how-delaypilot-estimates-connection-risk/",
     "/guides/how-delaypilot-estimates-disruption-risk/",
     "/guides/minimum-connection-time-vs-realistic-connection/",
     "/guides/saving-receipts-and-evidence/",
+    "/guides/seattle-weather-waivers-2026-12-21/",
     "/methodology/",
     "/passenger-rights/",
     "/privacy/",
     "/terms/"
   ],
   "populations": {
-    "/ [error summary]": {
-      "state-container-elements": 15,
-      "progressbar": 2,
-      "progressbar-readout": 2,
-      "table": 2,
-      "th": 17,
-      "aria-busy": 1,
+    "/ [changed flight steps]": {
+      "state-container-elements": 6,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
       "live-candidate": 0,
-      "dl-row": 41,
+      "dl-row": 3,
       "dl-named-value": 0,
-      "dt-label-word": 21,
-      "status-pill": 72,
-      "hidden-attribute": 7
+      "dt-label-word": 3,
+      "status-pill": 0,
+      "hidden-attribute": 4
     },
-    "/ [searching]": {
-      "state-container-elements": 8,
-      "progressbar": 2,
-      "progressbar-readout": 2,
-      "table": 2,
-      "th": 17,
-      "aria-busy": 1,
+    "/ [connection calculator result]": {
+      "state-container-elements": 9,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
       "live-candidate": 0,
-      "dl-row": 41,
+      "dl-row": 3,
       "dl-named-value": 0,
-      "dt-label-word": 21,
-      "status-pill": 72,
-      "hidden-attribute": 8
-    },
-    "/ [provider unavailable]": {
-      "state-container-elements": 13,
-      "progressbar": 2,
-      "progressbar-readout": 2,
-      "table": 2,
-      "th": 17,
-      "aria-busy": 1,
-      "live-candidate": 0,
-      "dl-row": 41,
-      "dl-named-value": 0,
-      "dt-label-word": 21,
-      "status-pill": 72,
-      "hidden-attribute": 8
+      "dt-label-word": 3,
+      "status-pill": 0,
+      "hidden-attribute": 4
     },
     "/": {
-      "body-elements": 1669,
-      "progressbar": 2,
-      "progressbar-readout": 2,
-      "table": 2,
-      "th": 17,
-      "aria-busy": 1,
+      "body-elements": 381,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
       "live-candidate": 0,
-      "dl-row": 41,
+      "dl-row": 3,
       "dl-named-value": 0,
-      "dt-label-word": 21,
-      "status-pill": 72,
-      "hidden-attribute": 8
+      "dt-label-word": 3,
+      "status-pill": 0,
+      "hidden-attribute": 4
     },
     "/404.html": {
-      "body-elements": 171,
+      "body-elements": 162,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -95,7 +85,7 @@
       "hidden-attribute": 4
     },
     "/about/": {
-      "body-elements": 173,
+      "body-elements": 178,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -109,7 +99,7 @@
       "hidden-attribute": 4
     },
     "/advertising-policy/": {
-      "body-elements": 227,
+      "body-elements": 218,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -123,216 +113,6 @@
       "hidden-attribute": 4
     },
     "/affiliate-disclosure/": {
-      "body-elements": 220,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/connection-risk/": {
-      "body-elements": 662,
-      "progressbar": 3,
-      "progressbar-readout": 3,
-      "table": 3,
-      "th": 30,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 15,
-      "dl-named-value": 0,
-      "dt-label-word": 4,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/data-sources/": {
-      "body-elements": 244,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 10,
-      "dl-named-value": 0,
-      "dt-label-word": 10,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/delay-risk/": {
-      "body-elements": 267,
-      "progressbar": 1,
-      "progressbar-readout": 1,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 15,
-      "hidden-attribute": 4
-    },
-    "/editorial-policy/": {
-      "body-elements": 293,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/flight-status/": {
-      "body-elements": 712,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 52,
-      "dl-named-value": 0,
-      "dt-label-word": 11,
-      "status-pill": 12,
-      "hidden-attribute": 4
-    },
-    "/guides/": {
-      "body-elements": 184,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/guides/data-freshness-and-provider-limits/": {
-      "body-elements": 260,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 1,
-      "th": 8,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/guides/how-delaypilot-estimates-connection-risk/": {
-      "body-elements": 235,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/guides/how-delaypilot-estimates-disruption-risk/": {
-      "body-elements": 246,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/guides/minimum-connection-time-vs-realistic-connection/": {
-      "body-elements": 215,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/guides/saving-receipts-and-evidence/": {
-      "body-elements": 223,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/methodology/": {
-      "body-elements": 304,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 2,
-      "dl-named-value": 0,
-      "dt-label-word": 2,
-      "status-pill": 18,
-      "hidden-attribute": 4
-    },
-    "/passenger-rights/": {
-      "body-elements": 276,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 1,
-      "th": 8,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/privacy/": {
-      "body-elements": 238,
-      "progressbar": 0,
-      "progressbar-readout": 0,
-      "table": 0,
-      "th": 0,
-      "aria-busy": 0,
-      "live-candidate": 0,
-      "dl-row": 0,
-      "dl-named-value": 0,
-      "dt-label-word": 0,
-      "status-pill": 0,
-      "hidden-attribute": 4
-    },
-    "/terms/": {
       "body-elements": 211,
       "progressbar": 0,
       "progressbar-readout": 0,
@@ -346,22 +126,260 @@
       "status-pill": 0,
       "hidden-attribute": 4
     },
-    "/accessibility/": {
-      "body-elements": 244,
+    "/connection-risk/": {
+      "body-elements": 668,
+      "progressbar": 3,
+      "progressbar-readout": 3,
+      "table": 3,
+      "th": 30,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 15,
+      "dl-named-value": 0,
+      "dt-label-word": 4,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/data-sources/": {
+      "body-elements": 299,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 1,
+      "th": 12,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 11,
+      "dl-named-value": 0,
+      "dt-label-word": 11,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/delay-risk/": {
+      "body-elements": 260,
+      "progressbar": 1,
+      "progressbar-readout": 1,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 15,
+      "hidden-attribute": 4
+    },
+    "/demo/": {
+      "body-elements": 1372,
+      "progressbar": 2,
+      "progressbar-readout": 2,
+      "table": 2,
+      "th": 17,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 34,
+      "dl-named-value": 0,
+      "dt-label-word": 18,
+      "status-pill": 57,
+      "hidden-attribute": 4
+    },
+    "/editorial-policy/": {
+      "body-elements": 281,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
       "th": 0,
       "aria-busy": 0,
       "live-candidate": 0,
-      "dl-row": 5,
+      "dl-row": 0,
       "dl-named-value": 0,
-      "dt-label-word": 5,
+      "dt-label-word": 0,
       "status-pill": 0,
       "hidden-attribute": 4
     },
-    "/contact/": {
-      "body-elements": 167,
+    "/flight-status/": {
+      "body-elements": 721,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 52,
+      "dl-named-value": 0,
+      "dt-label-word": 11,
+      "status-pill": 12,
+      "hidden-attribute": 4
+    },
+    "/guides/": {
+      "body-elements": 208,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 5
+    },
+    "/guides/controllable-vs-uncontrollable-us-disruption/": {
+      "body-elements": 214,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/data-freshness-and-provider-limits/": {
+      "body-elements": 255,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 1,
+      "th": 8,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/holiday-weather-waivers-2026-12-22/": {
+      "body-elements": 274,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 5
+    },
+    "/guides/how-delaypilot-estimates-connection-risk/": {
+      "body-elements": 229,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/how-delaypilot-estimates-disruption-risk/": {
+      "body-elements": 240,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/minimum-connection-time-vs-realistic-connection/": {
+      "body-elements": 209,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/saving-receipts-and-evidence/": {
+      "body-elements": 217,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/guides/seattle-weather-waivers-2026-12-21/": {
+      "body-elements": 214,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/methodology/": {
+      "body-elements": 311,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 2,
+      "dl-named-value": 0,
+      "dt-label-word": 2,
+      "status-pill": 18,
+      "hidden-attribute": 4
+    },
+    "/passenger-rights/": {
+      "body-elements": 332,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 2,
+      "th": 16,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/privacy/": {
+      "body-elements": 239,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
+    "/terms/": {
+      "body-elements": 204,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -378,9 +396,8 @@
   "incomplete": {
     "/": {
       "color-contrast": {
-        "overlapped": 29,
-        "gradient": 39,
-        "non-text": 2
+        "overlapped": 15,
+        "gradient": 2
       }
     },
     "/connection-risk/": {
@@ -391,6 +408,12 @@
     "/data-sources/": {
       "color-contrast": {
         "gradient": 1
+      }
+    },
+    "/demo/": {
+      "color-contrast": {
+        "gradient": 37,
+        "non-text": 2
       }
     },
     "/flight-status/": {
@@ -404,25 +427,16 @@
         "gradient": 2
       }
     },
-    "/ [error summary]": {
+    "/ [changed flight steps]": {
       "color-contrast": {
-        "overlapped": 36,
-        "gradient": 39,
-        "non-text": 2
+        "overlapped": 15,
+        "gradient": 2
       }
     },
-    "/ [searching]": {
+    "/ [connection calculator result]": {
       "color-contrast": {
-        "overlapped": 29,
-        "gradient": 39,
-        "non-text": 2
-      }
-    },
-    "/ [provider unavailable]": {
-      "color-contrast": {
-        "overlapped": 34,
-        "gradient": 39,
-        "non-text": 2
+        "overlapped": 15,
+        "gradient": 2
       }
     }
   }

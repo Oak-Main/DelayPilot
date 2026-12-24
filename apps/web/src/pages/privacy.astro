@@ -11,9 +11,9 @@
  *     one of them WRITES to browser storage. The previous revision said "no localStorage key is
  *     written anywhere in apps/** or packages/**" — true when written, false now. The claim is
  *     restated as what the code does today and each script is named.
- *  2. The homepage now carries a real flight-lookup FORM. The previous revision's "no form sends
- *     anything to DelayPilot" is still true, but it was true because no form existed; it is now
- *     true because the submit handler calls preventDefault() and resolves in the browser.
+ *  2. The homepage lookup form was removed on 2026-12-24, because no flight-data provider is
+ *     connected. It links to the airlines' own status pages, and the gate-to-gate calculator runs
+ *     in the browser. No form sends anything to DelayPilot.
  *
  * EVIDENCE FOR EVERY CLAIM BELOW, verified in this session at the reviewed date:
  *
@@ -25,11 +25,8 @@
  *    `sessionStorage`, `document.cookie`, `indexedDB`, `caches.` and `sendBeacon` over
  *    apps/web/src/** and packages/ui/src/** returns those three call sites and nothing else.
  *    Permitted values are exactly `system`, `light`, `dark` (ThemeToggle.astro:40–44).
- *  · The lookup form makes NO network request. apps/web/src/components/LookupForm.astro declares
- *    `<form data-dp-lookup … novalidate>` with no `action` and no `method`; the submit handler
- *    calls `event.preventDefault()` and ends in `setTimeout(() => show('unavailable'), 0)`. There
- *    is no `fetch(`, no `XMLHttpRequest` and no `sendBeacon` anywhere in apps/web/src. The chunk is
- *    referenced only by dist/index.html.
+ *  · The calculator makes NO network request: components/transfer-time.ts reads two inputs and writes
+ *    one `<output>`. Airline links carry `referrerpolicy="no-referrer"` (AirlineLinks.astro).
  *  · No DelayPilot cookie. No `document.cookie` in the repository, and apps/edge/wrangler.jsonc:72
  *    runs the Worker first only for /api/*, /auth/*, /webhooks/* and /go/* — no Worker is in the
  *    path of an HTML response, so no Set-Cookie can be added to one. Google's gtag.js sets `_ga` and
@@ -39,8 +36,8 @@
  *    Cloudflare Web Analytics hosts and nothing else third-party (scripts/validate-security-headers.mjs
  *    pins the list). Corrected 2026-09-26: the previous revision said no analytics ran, which
  *    stopped being true when the GA4 tag shipped.
- *  · Five same-origin scripts: /theme-init.js, /ga4.js and the three Astro modules emitted for
- *    ThemeToggle, SiteHeader and LookupForm; the lookup script is homepage-only.
+ *  · Same-origin scripts: /theme-init.js, /ga4.js and the Astro modules emitted for the theme control
+ *    and SiteHeader, which also carries the calculator.
  *
  * WHAT THIS PAGE MUST NEVER DO is state a retention period, a sub-processor, a data-processing
  * agreement, or a legal basis that nothing in the repository establishes. docs/PRIVACY.md (owner:
@@ -189,27 +186,24 @@ const REVIEWED_AT = '2026-09-26'
             on a phone.
           </li>
           <li>
-            <strong>The flight lookup</strong>, on the homepage only. Checks that what you typed
-            looks like an airline, a flight number, and a date, and then shows the result state.
+            <strong>The gate-to-gate calculator</strong>, on the homepage and the connection risk
+            page. Subtracts the two times you type and shows the result in the page.
           </li>
         </ul>
 
-        <h2>Looking up a flight</h2>
+        <h2>Checking a flight</h2>
 
         <p>
-          DelayPilot never asks for a booking reference or record locator, and never will. A flight
-          is identified by airline and flight number and date, or by route and date — information
-          that is public on a departure board.
+          DelayPilot has no flight lookup, so there is no flight number to type and nothing to send.
+          The homepage links to the airlines' own status pages. When you follow one, you leave
+          DelayPilot, the airline's privacy policy applies, and your browser is told not to pass on
+          the address you came from. DelayPilot never asks for a booking reference or record
+          locator, and never will.
         </p>
 
         <p>
-          <strong>Submitting the lookup form sends nothing anywhere.</strong> The page has no address
-          to submit to: the form declares no destination, the script cancels the browser's own submission,
-          and the whole exchange happens inside the tab you are sitting in. No flight-data provider is
-          connected to this deployment, so the truthful answer is the labelled <strong
-            >Unavailable</strong
-          > state rather than an invented time — and that answer is produced locally, without a request
-          leaving your browser.
+          <strong>The calculator sends nothing anywhere.</strong> The two times you enter stay in the
+          tab you are sitting in and are gone when you close it.
         </p>
 
         <h2>What your browser is allowed to load</h2>

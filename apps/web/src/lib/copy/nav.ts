@@ -50,7 +50,7 @@ export const nav = {
       '/flight-status/': 'Flight status',
       '/delay-risk/': 'Delay risk',
       '/connection-risk/': 'Connection risk',
-      '/#demonstration': 'Try the demo',
+      '/demo/': 'See the demo',
     },
     passengerRights: {
       '/passenger-rights/': 'Overview',

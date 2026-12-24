@@ -1,53 +1,14 @@
 ---
-import Section from './Section.astro'
+/**
+ * The three questions a traveler arrives with, answered in place. They sit in the homepage hero so
+ * the first phone screen is help rather than a description of help.
+ */
+import TransferCalculator from './TransferCalculator.astro'
 ---
 
-<Section
-  heading="What do you need right now?"
-  id="travel-desk"
-  eyebrow="At the airport"
-  interactive
->
+<div class="airport-desk" id="travel-desk">
+  <h2 class="airport-desk__title">What do you need right now?</h2>
   <div class="desk">
-    <details>
-      <summary>Can I reach my next gate?</summary>
-      <div id="connection-time" class="steps">
-        <p>
-          Count from arrival at the gate until the next gate closes. Confirm both times with the
-          airline.
-        </p>
-        <div class="buffer" data-buffer>
-          <label
-            >Minutes until gate closes after arrival<input
-              type="number"
-              min="0"
-              max="1440"
-              step="1"
-              inputmode="numeric"
-              placeholder="e.g. 45"
-            /></label
-          >
-          <label
-            >Minutes to get there, including checks<input
-              type="number"
-              min="0"
-              max="1440"
-              step="1"
-              inputmode="numeric"
-              placeholder="e.g. 30"
-            /></label
-          >
-          <output>Enter both times in minutes.</output>
-        </div>
-        <p>
-          Include getting off the plane, changing terminals, security and any bag recheck. This
-          estimate uses only your entries and cannot predict whether you will board.
-        </p>
-        <a href="/guides/minimum-connection-time-vs-realistic-connection/"
-          >Plan a realistic transfer</a
-        >
-      </div>
-    </details>
     <details>
       <summary>My flight changed or was canceled</summary>
       <div class="steps">
@@ -67,6 +28,10 @@ import Section from './Section.astro'
           >U.S. airline commitments</a
         >
       </div>
+    </details>
+    <details id="connection-time">
+      <summary>Will I make my connection?</summary>
+      <TransferCalculator />
     </details>
     <details>
       <summary>My checked bag is missing</summary>
@@ -88,8 +53,4 @@ import Section from './Section.astro'
       </div>
     </details>
   </div>
-  <p class="links">
-    <a href="https://nasstatus.faa.gov/">FAA airport conditions</a>
-    <a href="/data-sources/#october-2026">Compare October 2026 airline records</a>
-  </p>
-</Section>
+</div>

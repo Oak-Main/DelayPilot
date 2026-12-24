@@ -1,0 +1,60 @@
+---
+/**
+ * `/demo/` — the complete `DIRECTIVE.md §28` demonstration, moved off the homepage so that airport
+ * help comes first there. Synthetic data only, so the page is `noindex` and out of the sitemap.
+ */
+import { StatusPill, severityToStatusTone } from '@delaypilot/ui'
+
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Chronology from '../components/Chronology.astro'
+import DemoCockpit from '../components/DemoCockpit.astro'
+import PageHeader from '../components/PageHeader.astro'
+import ProvenanceLegend from '../components/ProvenanceLegend.astro'
+import Section from '../components/Section.astro'
+
+import { chronology } from '../lib/copy/chronology.ts'
+import { home } from '../lib/copy/home.ts'
+import { pages } from '../lib/copy/pages.ts'
+---
+
+<BaseLayout
+  title={pages.demo.title}
+  description={pages.demo.description}
+  nav="demo"
+  articleId="demo"
+  robots="noindex"
+>
+  <PageHeader slot="page-header" title={home.demo.heading} intro={home.demo.intro} />
+
+  <div class="dpx-shell">
+    <DemoCockpit />
+  </div>
+
+  <Section heading={home.sources.heading} intro={home.sources.intro} id="provenance" reveal>
+    <ProvenanceLegend />
+    <p class="dpx-lookup__note">{home.sources.disclaimer}</p>
+  </Section>
+
+  <Section heading={home.monitoring.heading} intro={home.monitoring.intro} id="monitoring" reveal>
+    <ul class="dpx-tiles dpx-tiles--four">
+      {
+        home.monitoring.severities.map((entry) => (
+          <li class="dpx-tile">
+            <StatusPill
+              status={severityToStatusTone[entry.severity as keyof typeof severityToStatusTone]}
+              label={entry.label}
+            />
+            <p class="dpx-tile__body">{entry.body}</p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h3 class="dpx-section__title">{chronology.heading}</h3>
+    <p class="dpx-section__intro">{chronology.intro}</p>
+    <Chronology />
+
+    <p class="dpx-lookup__note">{home.monitoring.contents}</p>
+    <p class="dpx-lookup__note">{home.monitoring.notConnected}</p>
+  </Section>
+</BaseLayout>

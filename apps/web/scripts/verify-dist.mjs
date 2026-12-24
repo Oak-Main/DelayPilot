@@ -695,11 +695,11 @@ export function findAdPositionViolations(html) {
   const out = []
 
   /*
-   * The lookup form's stable hook is `data-dp-lookup` on the `<form>` (LookupForm.astro). The
-   * PRIMARY search is the first one on the page; "above" is document order, which is what a reader
+   * The homepage's primary tool carries `data-dp-primary-tool` (AirlineLinks.astro); a lookup form,
+   * when one ships, carries `data-dp-lookup` (LookupForm.astro). The first one on the page counts; "above" is document order, which is what a reader
    * meets first on every viewport and what §20 means by it.
    */
-  const lookup = html.search(/<form\b[^>]*\bdata-dp-lookup\b/)
+  const lookup = html.search(/<[a-z]+\b[^>]*\bdata-dp-(?:lookup|primary-tool)\b/)
   const forms = spansOf(html, '<form\\b[^>]*>', 'form')
   const rights = spansOf(html, '<[a-z]+\\b[^>]*class="[^"]*\\bdpp-rights\\b[^"]*"[^>]*>', 'section')
   const actions = spansOf(
@@ -1268,6 +1268,11 @@ const SELF_TESTS = [
   {
     name: 'ad above the primary search',
     run: () => findAdPositionViolations(`${AD}${LOOKUP_FORM}`),
+    expect: /BEFORE the primary lookup form/,
+  },
+  {
+    name: 'ad above the airline picker',
+    run: () => findAdPositionViolations(`${AD}<div id="x" data-dp-primary-tool></div>`),
     expect: /BEFORE the primary lookup form/,
   },
   {

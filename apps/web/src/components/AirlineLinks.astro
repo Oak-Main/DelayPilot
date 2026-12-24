@@ -1,4 +1,13 @@
 ---
+/**
+ * The eight airlines' own flight-status pages. DelayPilot has no licensed flight-data feed, so it
+ * sends the reader to the source instead of asking for a flight number it cannot look up.
+ * `LookupForm.astro` stays in the tree, unused, for the day a feed is licensed.
+ *
+ * `#track-a-flight` is kept because older links point at it.
+ */
+import { home } from '../lib/copy/home.ts'
+
 const carriers = [
   ['Alaska', 'https://www.alaskaair.com/schedule'],
   ['Allegiant', 'https://www.allegiantair.com/flight-status'],
@@ -11,10 +20,10 @@ const carriers = [
 ] as const
 ---
 
-<div class="direct" id="official-flight-status">
-  <p>Live status is unavailable here. Check directly with the airline operating your flight.</p>
-  <details>
-    <summary>Open an airline’s flight tracker</summary>
+<div id="track-a-flight" data-dp-primary-tool>
+  <div class="direct" id="official-flight-status">
+    <h2 class="direct__title">{home.airlines.heading}</h2>
+    <p>{home.airlines.intro}</p>
     <ul>
       {
         carriers.map(([name, url]) => (
@@ -26,6 +35,9 @@ const carriers = [
         ))
       }
     </ul>
-    <p>If the tracker is down, check the airline app or airport display.</p>
-  </details>
+    <p>
+      {home.airlines.fallback}{' '}
+      <a class="direct__inline" href="https://nasstatus.faa.gov/">{home.airlines.faaLabel}</a>
+    </p>
+  </div>
 </div>

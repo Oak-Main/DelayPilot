@@ -718,6 +718,7 @@ describe('route metadata', () => {
    */
   const ROUTE_KEYS = [
     'home',
+    'demo',
     'flightStatus',
     'delayRisk',
     'connectionRisk',

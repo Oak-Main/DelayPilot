@@ -148,14 +148,14 @@ const pageAeo = ROUTE_AEO_META.flightStatus
           <p class="dpx-lookup__note">{lookup.states.providerUnavailable}</p>
           <p class="dpx-lookup__note">{lookup.states.providerUnavailableNextStep}</p>
           <p class="dpx-lookup__actions">
-            <a class="dp-button dp-button--secondary" href="/#demonstration">
+            <a class="dp-button dp-button--secondary" href="/demo/">
               {lookup.demoShortcut.label}
             </a>
           </p>
         </Card>
       </div>
 
-      {/* §17 no match and invalid flight: reachable from the homepage form's validation. */}
+      {/* §17 no match and invalid flight, shown as examples. */}
       <StateBlock kind="no_match" severity="watch" title={lookup.heading}>
         <p>{lookup.states.noMatch}</p>
       </StateBlock>

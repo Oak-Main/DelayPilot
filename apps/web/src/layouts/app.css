@@ -648,35 +648,6 @@ html:has(.dpx-drawer[open]) {
   font-size: var(--font-size-18);
 }
 
-.dpx-hero__ctas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-12);
-  margin-block-end: 0;
-}
-
-.dpx-hero__availability {
-  max-inline-size: var(--layout-prose-max);
-  margin-block-start: var(--space-12);
-}
-
-/*
- * The other half of F35. The availability note sits BELOW the two-column grid and spans the shell,
- * so at a prose measure its last two lines ran to 647 px at 1024 and 823 px at 1440 — past the
- * motif's left edge on both, even after the edge moved. The grid motif's box is the full height of
- * the hero, so "below the columns" is not "clear of the motif".
- *
- * Capping the note to the left column's width (`50%` of the shell, less half the grid gap — the
- * same arithmetic the motif's own left edge uses) puts it back inside the text column. It is also
- * the better setting: a note read at the width of the headline above it, rather than at the width
- * of the page.
- */
-@media (min-width: 1024px) {
-  .dpx-hero__availability {
-    max-inline-size: calc(50% - var(--space-24));
-  }
-}
-
 .dpx-trust {
   display: flex;
   flex-wrap: wrap;

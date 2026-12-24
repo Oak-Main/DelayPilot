@@ -60,6 +60,11 @@ export const VISUAL_ROUTES = [
   {
     name: 'home',
     path: '/',
+    states: 'airport help · airline picker · calculator · demo preview',
+  },
+  {
+    name: 'demo',
+    path: '/demo/',
     states:
       'demo · stale · provider unavailable · partial data · conflicting providers · heuristic risk band · connection protected · rights cause unknown · billing not configured · skeleton',
   },

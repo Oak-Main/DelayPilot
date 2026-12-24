@@ -311,10 +311,10 @@ Each phase lists: owners → deliverable → exit gate → reviewer.
 ## 7. Brand, voice, and visual system
 
 **Promise:** Stay ahead of flight disruptions.
-**Support:** Track a flight, understand connection risk, and see the refund, care, and rebooking
-rules that may apply—before airport chaos makes the decision for you.
+**Support:** Open your airline's flight tracker, work out a tight connection, and see the refund, care, and
+rebooking rules that may apply.
 **Trust line:** Source-linked status · Versioned passenger-rights rules · No booking code required
-**Primary CTA:** Track a flight · **Secondary CTA:** Try the demo
+**Primary CTA:** Check your airline · **Secondary CTA:** See the demo
 
 **Voice:** calm operational intelligence. Direct, grounded, compassionate without sentimentality,
 precise about uncertainty, action-oriented, plain-language, jargon-free.
@@ -757,11 +757,13 @@ maintenance · consent required · ad blocked · affiliate unavailable.
 **18.2 Private routes** (all `noindex`): `/app/`, `/app/trips/`, `/app/trips/[tripId]/`,
 `/app/alerts/`, `/app/family/`, `/app/billing/`, `/app/settings/`, `/auth/`, `/checkout/`, `/admin/`.
 
-**18.3 Homepage order:** compact header → hero with primary lookup → trust line and source/freshness
-explanation → interactive demo result → "What DelayPilot tells you" → connection-risk explainer →
-passenger-rights explainer → monitoring/alert demonstration → pricing cards → source and methodology
-strip → selected guides → restrained affiliate module → footer. **No ad above or inside the primary
-search form.**
+**18.3 Homepage order** (amended with the owner's approval, 2026-12-24)**:** compact header → hero
+with airport help and the airline picker → trust line → passenger-rights comparison → selected guides
+→ demonstration preview → when to use DelayPilot and FAQ → pricing cards → source and methodology
+strip → restrained affiliate module → footer. The complete demonstration, the source/freshness
+explanation and the alert demonstration live at `/demo/` (`noindex`). The §18.4 lookup form returns to
+the hero only when a licensed flight-data provider is connected. **No ad above or inside the hero's
+help or a search form.**
 
 **18.4 Flight lookup:** airline name/code + flight number + date + optional endpoint disambiguation;
 alternate route+date+approximate-time mode; keyboard-friendly comboboxes, visible examples, inline

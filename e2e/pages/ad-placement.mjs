@@ -113,7 +113,7 @@ export function auditAdPlacement(page) {
         `${element.tagName.toLowerCase()}` +
         `${String(element.className) === '' ? '' : `.${String(element.className).split(' ')[0]}`}`
 
-      const search = document.querySelector('form[data-dp-lookup]')
+      const search = document.querySelector('[data-dp-primary-tool], form[data-dp-lookup]')
 
       for (const slot of slots) {
         const slotRect = slot.getBoundingClientRect()
@@ -129,7 +129,7 @@ export function auditAdPlacement(page) {
             violations.push({
               clause: 'above the primary search',
               detail:
-                `${describe(slot)} is ${beforeInSource ? 'before the lookup form in document order' : ''}` +
+                `${describe(slot)} is ${beforeInSource ? 'before the primary tool in document order' : ''}` +
                 `${beforeInSource && aboveOnScreen ? ' and ' : ''}` +
                 `${aboveOnScreen ? 'painted above it' : ''} — §20 forbids an ad above the primary search on every viewport.`,
             })
