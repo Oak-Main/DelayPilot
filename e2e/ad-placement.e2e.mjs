@@ -56,15 +56,18 @@ async function seedSlot(page, recipe) {
 
     switch (where) {
       case 'above-search': {
-        const form = document.querySelector('form[data-dp-lookup]')
-        if (form === null) return false
-        form.parentElement?.insertBefore(slot, form)
+        const tool = document.querySelector('[data-dp-primary-tool]')
+        if (tool === null) return false
+        tool.parentElement?.insertBefore(slot, tool)
         return true
       }
       case 'inside-form': {
-        const form = document.querySelector('form[data-dp-lookup]')
-        if (form === null) return false
+        /* No page ships a form today, so the test brings its own. */
+        const host = document.querySelector('main')
+        if (host === null) return false
+        const form = document.createElement('form')
         form.append(slot)
+        host.append(form)
         return true
       }
       case 'warning-action': {
@@ -154,10 +157,10 @@ test.describe('§20 ad placement', () => {
     const cases = [
       ['above the primary search', 'above-search', '/'],
       ['inside a form', 'inside-form', '/'],
-      ['between a warning and its action', 'warning-action', '/'],
-      ['inside a rights card', 'inside-rights', '/'],
+      ['between a warning and its action', 'warning-action', '/demo/'],
+      ['inside a rights card', 'inside-rights', '/demo/'],
       ['adjacent to a named crisis control', 'beside-named-control', '/'],
-      ['inside or adjacent to an action checklist', 'inside-actions', '/'],
+      ['inside or adjacent to an action checklist', 'inside-actions', '/demo/'],
     ]
 
     for (const [clause, recipe, route] of cases) {

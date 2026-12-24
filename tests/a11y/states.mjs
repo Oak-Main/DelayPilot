@@ -3,7 +3,7 @@
  * STATE ON SCREEN — `docs/ACCESSIBILITY.md §12` item 8, finding F45.
  *
  * Owner: qa-test-architect. States specified by `accessibility-lead`; the drive mechanism is the
- * one `e2e/lookup-states.e2e.mjs` already uses, reused rather than reinvented.
+ * one `e2e/homepage-help.e2e.mjs` uses, reused rather than reinvented.
  *
  * ────────────────────────────────────────────────────────────────────────────────────────────────
  * WHY A SWEEP OF SERVED PAGES CANNOT COVER THESE.
@@ -21,29 +21,19 @@
  * load-bearing rather than decorative.
  *
  * DRIVEN THROUGH THE UI, NEVER BY SETTING `hidden` FROM THE TEST. Every state below is reached by
- * filling the form and submitting it, through the island's own handler. Toggling the attribute
+ * pressing the control a reader presses. Toggling the attribute
  * directly would prove the panel renders and nothing about whether a reader can get to it — and it
  * would make this sweep pass on a build whose island is broken.
  *
- * HOLDING A TRANSIENT STATE STILL, WITHOUT WAITING. `searching` is followed by `unavailable` on a
- * `setTimeout(…, 0)` the island schedules inside its own submit handler. Polling for `searching`
- * from Node is a race by construction and `waitForTimeout` is the flake cure this charter forbids,
- * so the drive swaps `window.setTimeout` for the DURATION OF THE SYNCHRONOUS SUBMIT DISPATCH ONLY,
- * drops the one callback scheduled inside it, and restores the real function before the evaluate
- * returns. Nothing else runs in that window, axe's own timers are untouched, and the result is
- * deterministic instead of timed.
- *
- * The input is synthetic: an airline name that is not a carrier and a flight number that is not a
- * flight (`AGENTS.md §1.1`, `DIRECTIVE.md §28`). Nothing in this file asserts an operational value,
- * and the lookup reaches `Unavailable` because no provider is connected — which is the honest
- * terminal state of this tree, not a stub.
+ * If the lookup form returns, restore its `error summary`, `searching` and `provider unavailable`
+ * drives from git history: `searching` lasts one `setTimeout(…, 0)` and needs the timer held.
  * ────────────────────────────────────────────────────────────────────────────────────────────────
  */
 /*
  * BROWSER GLOBALS. Every `document` reference in this file sits inside a function that Playwright
  * serialises and runs IN THE PAGE, not in Node.
  */
-/* global document, window, HTMLFormElement */
+/* global document */
 
 import { openAxePage, runAxe, summarise } from './axe-sweep.mjs'
 import { CONTEXT_MATRIX } from '../tools/browser.mjs'
@@ -56,16 +46,13 @@ import {
   checkHiddenMeansHidden,
 } from './regressions.mjs'
 
-/** Synthetic lookup input. Not a carrier, not a flight, not a date anyone is travelling on. */
-const SYNTHETIC_QUERY = { airline: 'Demo Airline', flightNumber: '101', date: '2026-03-14' }
-
 /**
  * The states, each with the surface that owns it and the drive that reaches it.
  *
  * `loading: true` tells the `aria-busy` half of the `busy-and-live` check to stand down for that
  * state: while `searching` is on screen the page IS loading, `aria-busy="true"` is correct, and
- * `e2e/lookup-states.e2e.mjs` asserts it is present. Asserting its absence here would be two suites
- * requiring opposite things of the same element.
+ * asserting its absence would be wrong. No served state needs it since the lookup form left the
+ * homepage on 2026-12-24.
  *
  * @type {{
  *   id: string,
@@ -77,48 +64,21 @@ const SYNTHETIC_QUERY = { airline: 'Demo Airline', flightNumber: '101', date: '2
  */
 export const HIDDEN_STATES = [
   {
-    id: 'error summary',
+    id: 'changed flight steps',
     route: '/',
-    container: '.dpx-lookup [data-dp-errors]',
+    container: '#travel-desk details:first-child .steps',
     async drive(page) {
-      /* Submit with every field empty: the island's own validation raises the summary. */
-      await page.locator('form[data-dp-lookup] button[type="submit"]').click()
-      await page.locator('.dpx-lookup [data-dp-errors]').waitFor({ state: 'visible' })
+      await page.locator('#travel-desk details:first-child summary').click()
     },
   },
   {
-    id: 'searching',
+    id: 'connection calculator result',
     route: '/',
-    container: '.dpx-lookup [data-dp-state="searching"]',
-    loading: true,
+    container: '#connection-time .steps',
     async drive(page) {
-      for (const [name, value] of Object.entries(SYNTHETIC_QUERY)) {
-        await page.locator(`[data-dp-field="${name}"]`).fill(value)
-      }
-      await page.evaluate(() => {
-        const form = document.querySelector('form[data-dp-lookup]')
-        if (!(form instanceof HTMLFormElement)) throw new Error('no lookup form on this page')
-        const realSetTimeout = window.setTimeout
-        /* Hold the island's own `setTimeout(…, 0)` — see the header. Restored in `finally`. */
-        window.setTimeout = () => 0
-        try {
-          form.requestSubmit()
-        } finally {
-          window.setTimeout = realSetTimeout
-        }
-      })
-    },
-  },
-  {
-    id: 'provider unavailable',
-    route: '/',
-    container: '.dpx-lookup [data-dp-state="unavailable"]',
-    async drive(page) {
-      for (const [name, value] of Object.entries(SYNTHETIC_QUERY)) {
-        await page.locator(`[data-dp-field="${name}"]`).fill(value)
-      }
-      await page.locator('form[data-dp-lookup] button[type="submit"]').click()
-      await page.locator('.dpx-lookup [data-dp-state="unavailable"]').waitFor({ state: 'visible' })
+      await page.locator('#connection-time summary').click()
+      await page.locator('[data-buffer] input').first().fill('30')
+      await page.locator('[data-buffer] input').last().fill('45')
     },
   },
 ]

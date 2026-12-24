@@ -22,7 +22,7 @@ import { results } from './results.ts'
 import { unavailableReasons } from './provenance.ts'
 
 export const lookup = {
-  heading: 'Track a flight',
+  heading: 'Flight lookup',
   intro:
     'Three details are enough: who is operating it, which flight, and which day. Nothing from your ticket, and no account.',
 

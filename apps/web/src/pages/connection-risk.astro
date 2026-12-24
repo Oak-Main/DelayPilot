@@ -28,6 +28,7 @@ import { ConnectionCockpit, type Maybe } from '../../../../packages/ui/src/patte
 import BaseLayout from '../layouts/BaseLayout.astro'
 import PageHeader from '../components/PageHeader.astro'
 import Section from '../components/Section.astro'
+import TransferCalculator from '../components/TransferCalculator.astro'
 import { connectionCopy } from '../components/pattern-copy.ts'
 
 import { pages } from '../lib/copy/pages.ts'
@@ -46,9 +47,11 @@ const minutesOf = (value: Maybe<number>): number | null => (value.known ? value.
 <BaseLayout title={page.title} description={page.description} nav="connection-risk">
   <PageHeader slot="page-header" title={page.h1} intro={page.intro} />
 
-  <p class="dpx-shell dpx-lookup__note">
-    <a href="/#connection-time">Calculate time between gates</a>
-  </p>
+  <Section id="connection-time" heading="Calculate your time between gates" interactive>
+    <div class="airport-desk">
+      <TransferCalculator />
+    </div>
+  </Section>
 
   <Section heading={page.sections.decomposition.heading} reveal>
     <p class="dpx-section__intro">{page.sections.decomposition.body}</p>

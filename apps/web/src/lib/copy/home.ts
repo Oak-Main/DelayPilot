@@ -18,9 +18,9 @@ export const home = {
   /** `DIRECTIVE.md §7` Promise, verbatim. The `h1`. */
   promise: 'Stay ahead of flight disruptions.',
 
-  /** `DIRECTIVE.md §7` Support, verbatim, em dash and all. */
+  /** `DIRECTIVE.md §7` Support, verbatim. */
   support:
-    'Track a flight, understand connection risk, and see the refund, care, and rebooking rules that may apply—before airport chaos makes the decision for you.',
+    "Open your airline's flight tracker, work out a tight connection, and see the refund, care, and rebooking rules that may apply.",
 
   /** `DIRECTIVE.md §7` Trust line, verbatim, as three items. */
   trustLine: [
@@ -31,24 +31,25 @@ export const home = {
 
   /** `DIRECTIVE.md §7` CTAs, verbatim. */
   ctas: {
-    primary: 'Track a flight',
-    secondary: 'Try the demo',
+    primary: 'Check your airline',
+    secondary: 'See the demo',
   },
 
   hero: {
     heading: 'Stay ahead of flight disruptions.',
     intro:
-      'Track a flight, understand connection risk, and see the refund, care, and rebooking rules that may apply—before airport chaos makes the decision for you.',
+      "Open your airline's flight tracker, work out a tight connection, and see the refund, care, and rebooking rules that may apply.",
     trustLineLabel: 'What that means here',
-    /**
-     * Said before the traveler submits, not after. No licensed provider is connected, so a lookup
-     * ends in the provider-unavailable state every time; letting someone type a flight number to
-     * find that out is a dead control wearing a working one's clothes (`AGENTS.md §1.6`).
-     */
-    availabilityNote:
-      'No licensed flight-data provider is connected in this deployment yet, so a lookup returns the unavailable state rather than a guess. The demonstration itinerary shows the finished result in full.',
     /** ADR 0003 rule 6. Renders as the visible caption of the route-globe motif. */
     motifCaption: 'Illustrative route lines — not live traffic.',
+  },
+
+  /** The airline picker in the hero. */
+  airlines: {
+    heading: 'Check your airline',
+    intro: 'DelayPilot has no live flight data. These links open the airline’s own status page.',
+    fallback: 'If a page is down, use the airline app or the airport display.',
+    faaLabel: 'FAA airport conditions',
   },
 
   /** `§18.3`: trust line and source/freshness explanation. */
@@ -65,118 +66,20 @@ export const home = {
     heading: 'A complete result, end to end',
     intro:
       'This is the demonstration itinerary: two flights, one tightening connection, and the states a real disruption moves through. It is the same interface a live itinerary uses, with fixture data behind it.',
+    previewHeading: 'See what a full disruption report looks like',
+    previewIntro:
+      'The demonstration follows two made-up flights and one tightening connection, from the first delay to the rebooking. It shows the status cards, the connection timing, the rights estimate and the alerts side by side, with a label on every value. Nothing in it is a live flight.',
     /** The banner text lives in `cockpit.demoBanner`; the caption is `results.demo`. */
     caption: results.demo,
   },
 
-  /** `§18.3`: "What DelayPilot tells you". Exactly four tiles. */
-  tells: {
-    heading: 'What DelayPilot tells you',
-    intro:
-      'DelayPilot organizes every disrupted itinerary into four source-linked answers: flight status with response freshness, a labeled heuristic risk band without uncalibrated percentages, connection slack broken down by component provenance, and versioned passenger-rights rules that may apply based on the facts entered.',
-    items: [
-      {
-        title: 'The status, and how much to trust it',
-        body: 'Scheduled and current times with the airport code and time zone, the status, the delay against schedule, and the label that says whether this is live, cached, stale, demo, or unavailable.',
-      },
-      {
-        title: 'A delay and cancellation read',
-        body: 'A heuristic risk band with the factors behind it. No calibrated model is deployed, so DelayPilot shows the band and the reasoning and no percentage — a number nobody validated is worse than no number.',
-      },
-      {
-        title: 'How much room the connection has',
-        body: 'Available time, required transfer time, and the slack between them, with every component labeled as measured, policy-derived, airport-derived, or estimated.',
-      },
-      {
-        title: 'The rights that may apply',
-        body: 'Refund, rebooking, care, and compensation rules that may apply under the rule version shown, with a link to the official source. An estimate based on the facts entered, never a determination.',
-      },
-    ],
-  },
-
-  /** `§18.3`: connection-risk explainer. */
-  connection: {
-    heading: 'How connection risk is measured',
-    intro:
-      'A connection is three quantities and the gap between two of them. DelayPilot shows all three rather than a single score, because the useful question is not how risky it is — it is which part of the transfer is eating the time.',
-    terms: [
-      {
-        term: 'Available time',
-        body: 'From the estimated gate-in of the arriving flight to the gate-close of the next one. Not the published departure time: the door closes earlier.',
-      },
-      {
-        term: 'Required time',
-        body: 'What the transfer itself needs — walking the distance, any security or immigration step, and rechecking a bag where that applies.',
-      },
-      {
-        term: 'Slack',
-        body: 'Available time minus required time. Negative slack means the connection does not work as currently scheduled, and the checklist takes over from the meter.',
-      },
-    ],
-    derivationHeading: 'Where each component comes from',
-    derivationIntro:
-      'Every component is labeled with how it was arrived at, because a measured number and a modeled number deserve different amounts of trust.',
-    derivations: [
-      { term: 'Measured', body: 'Read from an observed value in a source response.' },
-      {
-        term: 'Policy-derived',
-        body: 'Taken from a published airline or airport rule, such as a gate-close time or a minimum connection time.',
-      },
-      {
-        term: 'Airport-derived',
-        body: 'Taken from published airport data about the terminals, the transfer path, and whether it crosses a border control.',
-      },
-      {
-        term: 'Estimated',
-        body: 'Derived rather than observed, and labeled as such wherever it appears. An estimate does not become a measurement by being displayed next to one.',
-      },
-    ],
-    selfTransferHeading: 'Separate tickets are a different problem',
-    selfTransfer: results.selfTransfer,
-    /** `DIRECTIVE.md §26` Connection. Renders inside this section, not only in the footer. */
-    disclaimer: disclaimers.connection,
-  },
-
-  /** `§18.3`: passenger-rights explainer. */
+  /** `§18.3`: passenger-rights comparison. The four cards live in `lib/aeo/content.ts`. */
   rights: {
-    heading: 'Passenger rights, stated as an estimate',
+    heading: 'What may apply to your trip',
     intro:
-      'DelayPilot reads your facts against a dated, versioned rule set and tells you what may apply. It is not a claims company: it never files anything, never acts on your behalf, and never tells you an outcome is settled.',
-    statusHeading: 'The five answers a rule can give',
-    statuses: [
-      {
-        status: 'likely_applies',
-        label: 'Likely applies',
-        body: 'The facts entered meet the conditions in the rule version shown. Still an estimate — the airline or the regulator decides.',
-      },
-      {
-        status: 'may_apply',
-        label: 'May apply',
-        body: 'The rule could cover this, and at least one condition depends on a fact that is unproven or missing.',
-      },
-      {
-        status: 'not_indicated',
-        label: 'Not indicated',
-        body: 'On the facts entered, this rule does not appear to cover what happened.',
-      },
-      {
-        status: 'cannot_determine',
-        label: 'Cannot determine',
-        body: 'A fact the rule turns on is missing, and the card names which one rather than guessing at it.',
-      },
-      {
-        status: 'future_rule_not_active',
-        label: 'Future rule, not active',
-        body: 'A reform has been adopted but does not apply yet. Shown for context, never applied to an event before the date it starts to apply.',
-      },
-    ],
-    disciplineHeading: 'Why it always says "may"',
-    discipline:
-      "Eligibility turns on the full circumstances, on the cause the airline gives in writing, and on a decision DelayPilot does not make. Nearby weather is not proof that a disruption was outside an airline's control, and a provider's reason string is what the airline said, not what was established.",
-    currentVsFutureHeading: 'Current rules and adopted reforms are kept apart',
-    currentVsFuture:
-      'Where a reform has been adopted but has not taken effect, the current rule is the one applied and the future rule is shown separately with its status and its effective date. Applying a future rule early is wrong in exactly the direction that costs a traveler money.',
-    /** `DIRECTIVE.md §26` Rights. Renders inside this explainer. */
+      'Passenger-rights rules depend on where you fly, which airline operates the flight, how late you arrive and what caused it. These four summaries cover the rules in force today. Each one links to the official source, and the airline or the regulator makes the final decision, not DelayPilot.',
+    compareLabel: 'Compare all four in one table',
+    /** `DIRECTIVE.md §26` Rights. Renders beside the cards. */
     disclaimer: disclaimers.rights,
   },
 
@@ -240,7 +143,7 @@ export const home = {
   guidesStrip: {
     heading: 'Guides',
     intro:
-      'DelayPilot publishes plain-language disruption guides covering provenance labels, realistic connection slack, heuristic risk bands, evidence checklists, and airline commitments where a gate decision carries financial consequences. Every published guide displays its last review date and links directly to its governing sources.',
+      'Short, plain guides for the decisions you may face at the gate: what to ask the airline for, what to keep, how much time a transfer really needs, and what a holiday waiver covers. Every guide shows the date it was last reviewed and links to the sources behind it.',
     readMore: 'Read the guide',
   },
 } as const

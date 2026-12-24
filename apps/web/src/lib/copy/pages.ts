@@ -25,7 +25,13 @@ export const pages = {
   home: {
     title: 'DelayPilot — Stay ahead of flight disruptions',
     description:
-      'Track a flight, understand connection risk, and see the refund, care, and rebooking rules that may apply. Every value carries its source and its age.',
+      'Get help with a canceled flight, a tight connection or a missing bag, open your airline’s flight tracker, and see which refund and care rules may apply.',
+  },
+
+  demo: {
+    title: 'Demonstration trip — DelayPilot',
+    description:
+      'A made-up trip with a delay, a tight connection and a cancellation, showing how DelayPilot presents and labels each value. Not a live flight.',
   },
 
   flightStatus: {
@@ -50,7 +56,7 @@ export const pages = {
       },
       today: {
         heading: 'What is connected today',
-        body: 'No licensed flight-data provider is connected in this deployment, so every live status lookup fails closed and reports the labeled Unavailable state rather than inventing a gate, delay, or arrival estimate. The demonstration itinerary below illustrates the complete interface using synthetic fixture data clearly marked as Demo.',
+        body: 'No licensed flight-data provider is connected in this deployment, so DelayPilot cannot look up a real flight. The homepage links to the airlines’ own status pages instead. The cards on this page use made-up flights, clearly marked as Demo, to show how a status should be read.',
       },
     },
     disclaimer: disclaimers.flightData,
@@ -191,7 +197,7 @@ export const pages = {
     sections: {
       today: {
         heading: 'What is connected today',
-        body: 'No licensed flight-data provider is connected in this deployment. Live flight status is therefore unavailable, the lookup returns the unavailable state, and the demonstration itinerary is the only itinerary with data behind it.',
+        body: 'No licensed flight-data provider is connected in this deployment. So DelayPilot shows no live flight status and has no flight lookup. The homepage links to the airlines’ own status pages, and the demonstration is the only itinerary with data behind it.',
       },
       candidates: {
         heading: 'Providers named here are candidates',
@@ -285,7 +291,7 @@ export const pages = {
       },
       noBookingCode: {
         heading: 'It never asks for anything from your ticket',
-        body: 'A flight number and a date are enough to follow a public flight. So there is no field for a booking code anywhere in DelayPilot — not in the lookup, not in a URL, not in a log, not in an analytics event. Nor is there one for a passport, a government identifier, a frequent-flyer login, or a card number.',
+        body: 'A flight number and a date are enough to follow a public flight. So there is no field for a booking code anywhere in DelayPilot — not on a page, not in a URL, not in a log, not in an analytics event. Nor is there one for a passport, a government identifier, a frequent-flyer login, or a card number.',
       },
       whoItIsFor: {
         heading: 'Who it is for',

@@ -152,19 +152,19 @@ test.describe('visual regression', () => {
     const PANELS = [
       {
         name: 'cockpit-segment',
-        path: '/',
+        path: '/demo/',
         selector: 'article.dpp-segment',
         state: 'demo · delayed · airline-stated reason',
       },
       {
         name: 'cockpit-connection',
-        path: '/',
+        path: '/demo/',
         selector: 'section.dpp-connection',
         state: 'connection protected · heuristic risk band · the whole of T beside W and S',
       },
       {
         name: 'cockpit-rights',
-        path: '/',
+        path: '/demo/',
         selector: 'section.dpp-rights',
         state: 'rights may apply · cause unknown · demo rule set',
       },

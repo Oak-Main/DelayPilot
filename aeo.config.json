@@ -3,7 +3,7 @@
   "master_checks": true,
   "origin": "https://delaypilot.app",
   "name": "DelayPilot",
-  "description": "Independent flight-disruption intelligence pairing public flight status, connection-slack decomposition, and version-stamped passenger-rights baselines without requiring a booking code.",
+  "description": "Independent flight-disruption intelligence pairing links to airline flight trackers, connection-slack decomposition, and version-stamped passenger-rights baselines without requiring a booking code.",
   "stale_blacklist": [
     "Reviewed 12 September 2026",
     "Last reviewed 2026-09-12",
@@ -17,7 +17,7 @@
       "path": "/",
       "file": "index.html",
       "title": "DelayPilot — Stay ahead of flight disruptions",
-      "description": "Track a flight, understand connection risk, and compare currently effective passenger-rights baselines without a booking code."
+      "description": "Get help with a canceled flight, a tight connection or a missing bag, and open your airline's flight tracker."
     },
     {
       "id": "flight-status",

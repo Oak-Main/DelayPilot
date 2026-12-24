@@ -1,9 +1,11 @@
-#travel-desk {
+.airport-desk {
+  .airport-desk__title {
+    margin: 0 0 var(--space-12);
+    font-size: var(--font-size-18);
+  }
   .desk {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-    gap: var(--space-12);
-    align-items: start;
+    gap: var(--space-8);
   }
   details {
     background: var(--surface-elevated);
@@ -60,12 +62,6 @@
     border-radius: var(--radius-control);
     margin-top: var(--space-12);
     font-weight: var(--font-weight-semibold);
-  }
-  .links {
-    display: flex;
-    gap: var(--space-16);
-    flex-wrap: wrap;
-    margin: var(--space-16) 0 0;
   }
 }
 #october-2026 {
@@ -129,19 +125,21 @@
 }
 #official-flight-status {
   & {
-    margin-block: var(--space-12);
-    padding: var(--space-12);
+    padding: var(--space-16);
     border: 1px solid var(--border-hairline);
     border-radius: var(--radius-control);
     background: var(--surface-elevated);
     color: var(--text-primary);
     line-height: 1.5;
   }
-  summary {
-    padding-block: var(--space-12);
-    cursor: pointer;
-    font-weight: var(--font-weight-semibold);
-    min-height: var(--target-min);
+  .direct__title {
+    margin: 0 0 var(--space-4);
+    font-size: var(--font-size-18);
+  }
+  p {
+    margin: 0;
+    font-size: var(--font-size-14);
+    color: var(--text-secondary);
   }
   ul {
     list-style: none;
@@ -149,9 +147,9 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-8);
     padding: 0;
-    margin: 0 0 var(--space-12);
+    margin: var(--space-12) 0;
   }
-  a {
+  li a {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -159,4 +157,11 @@
     border: 1px solid var(--border-hairline);
     border-radius: var(--radius-control);
   }
+}
+.dpx-demo-preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-16);
+  margin: 0;
 }

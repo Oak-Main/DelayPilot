@@ -3,7 +3,6 @@
   "owner": "performance-engineer",
   "documentation": "docs/PERFORMANCE.md",
   "unbudgetedRoutes": "fail",
-
   "measurement": {
     "dist": "apps/web/dist",
     "takenAt": "2026-09-20",
@@ -25,7 +24,6 @@
     },
     "criticalPath": "The document plus every same-origin subresource a browser fetches before the page is rendered and interactive: stylesheets, scripts, and preloaded fonts. Icons, the web manifest and the Open Graph images are measured but excluded, because none is on the path to first paint and a headless browser does not request them — verified against the Lighthouse network log, which recorded exactly the 8 critical requests this model predicts for `/`."
   },
-
   "global": {
     "hydratedIslands": {
       "budget": 0,
@@ -49,11 +47,11 @@
       "why": "Same accounting reason as inline scripts, and the same CSP constraint: style-src 'self' with no 'unsafe-inline'. apps/web/astro.config.mjs pins inlineStylesheets to 'never' for exactly this."
     },
     "scriptFileCount": {
-      "budget": 5,
+      "budget": 4,
       "comparison": "max",
       "unit": "file",
       "owner": "frontend-ui-engineer",
-      "why": "Measured 5: /theme-init.js, /ga4.js (the owner-approved GA4 bootstrap, deferred, 2026-09-26) and the three bundled module scripts for the header, the theme control and the lookup form. A sixth script is a decision, not an accident, so this has no headroom."
+      "why": "Measured 3 on 2026-12-24: /theme-init.js, /ga4.js and the bundled header module, which carries the theme control and the calculator. The lookup form's module left with the form. A fifth script is a decision, not an accident."
     },
     "scriptWireBytesTotal": {
       "budget": 2400,
@@ -133,42 +131,40 @@
       "why": "A build that emits fewer routes than it did is a broken build, and a broken build is the cheapest way to make every byte budget pass. Measured 20 (DIRECTIVE §18.1 contract-free routes plus the 404). This is the only floor in the manifest."
     }
   },
-
   "fontFormats": {
     "allowed": [".woff2"],
     "owner": "brand-design-director",
     "why": "woff2 only. A woff, ttf or otf fallback face would double the font payload for browsers that have not needed one since 2018."
   },
-
   "routeClasses": {
     "home": {
       "match": ["/"],
       "owner": "frontend-ui-engineer",
-      "why": "The homepage alone carries the §28 demonstration cockpit, the inline SVG route globe, the scroll-scrubbed chronology and the lookup form, so its document is 2.6x the next heaviest. It gets its own class rather than inflating everyone else's ceiling.",
+      "why": "The homepage carries the airport help, the airline picker, the inline SVG route globe and the FAQ. The demonstration and the lookup form left it on 2026-12-24 (DP-2, DP-5), and its ceilings came down with them.",
       "budgets": {
         "documentWireBytes": {
-          "budget": 34000,
+          "budget": 22000,
           "comparison": "max",
           "unit": "byte",
-          "why": "Measured 28182 B gz (144843 B raw, 20882 B brotli). 20.6% headroom, sized for the structured-data markup seo-engineer is landing in this same session and for the pricing cards and affiliate module the S3 record deliberately omitted."
+          "why": "Measured 18131 on 2026-12-24 after the demonstration and the lookup form left the page."
         },
         "criticalPathWireBytes": {
-          "budget": 81000,
+          "budget": 68000,
           "comparison": "max",
           "unit": "byte",
-          "why": "Measured 74308 B gz. 46126 B of that is shared and fixed (fonts 33128, stylesheet 10948, four scripts 2050); the headroom is the document headroom plus 1 KB."
+          "why": "Measured 64115 on 2026-12-24 after the demonstration and the lookup form left the page."
         },
         "totalRouteWireBytes": {
-          "budget": 84000,
+          "budget": 71000,
           "comparison": "max",
           "unit": "byte",
-          "why": "Measured 76949 B gz — the critical path plus 2641 B of icons and the web manifest. Catches a third icon link or a newly referenced asset."
+          "why": "Measured 66756 on 2026-12-24 after the demonstration and the lookup form left the page."
         },
         "criticalRequestCount": {
-          "budget": 9,
+          "budget": 8,
           "comparison": "max",
           "unit": "request",
-          "why": "Measured 9: document, stylesheet, two preloaded fonts, five same-origin scripts (the fifth is the deferred /ga4.js GA4 bootstrap, owner-approved 2026-09-26). Was 8 against the Lighthouse network log before /ga4.js. A tenth request is an architecture change."
+          "why": "Measured 7 on 2026-12-24 after the demonstration and the lookup form left the page."
         },
         "renderBlockingCount": {
           "budget": 2,
@@ -184,7 +180,49 @@
         }
       }
     },
-
+    "demo": {
+      "match": ["/demo/"],
+      "owner": "frontend-ui-engineer",
+      "why": "The complete §28 demonstration, moved off the homepage on 2026-12-24 (DP-5). It carries the cockpit, the provenance legend and the scroll-scrubbed chronology, so it keeps the ceilings the homepage had while it held them.",
+      "budgets": {
+        "documentWireBytes": {
+          "budget": 17000,
+          "comparison": "max",
+          "unit": "byte",
+          "why": "Measured 13940 on 2026-12-24 when the route was added."
+        },
+        "criticalPathWireBytes": {
+          "budget": 63500,
+          "comparison": "max",
+          "unit": "byte",
+          "why": "Measured 59924 on 2026-12-24 when the route was added."
+        },
+        "totalRouteWireBytes": {
+          "budget": 66500,
+          "comparison": "max",
+          "unit": "byte",
+          "why": "Measured 62565 on 2026-12-24 when the route was added."
+        },
+        "criticalRequestCount": {
+          "budget": 8,
+          "comparison": "max",
+          "unit": "request",
+          "why": "Measured 7 on 2026-12-24 when the route was added."
+        },
+        "renderBlockingCount": {
+          "budget": 2,
+          "comparison": "max",
+          "unit": "resource",
+          "why": "Measured 2: /theme-init.js (a classic script in <head>, deliberately blocking so the theme is applied pre-paint and there is no flash) and the stylesheet. Module scripts are deferred by default and do not block."
+        },
+        "preloadCount": {
+          "budget": 2,
+          "comparison": "max",
+          "unit": "link",
+          "why": ".claude/agents/performance-engineer.md:107 allows at most two <link rel=preload> per route. Measured 2, both font faces. A third preload de-prioritises the LCP resource and is a finding, not an optimisation."
+        }
+      }
+    },
     "tool": {
       "match": ["/flight-status/", "/delay-risk/", "/connection-risk/"],
       "owner": "frontend-ui-engineer",
@@ -228,7 +266,6 @@
         }
       }
     },
-
     "content": {
       "match": [
         "/about/",
@@ -287,9 +324,7 @@
       }
     }
   },
-
   "routeOverrides": {},
-
   "lighthouse": {
     "runner": "scripts/perf/lighthouse.mjs",
     "conditions": {
@@ -308,7 +343,10 @@
         "route": "/",
         "why": "Heaviest document in the build and the only route with four scripts and eight requests. It is also the only route carrying the ADR 0003 motion allowance — scroll-driven reveals, ambient motifs, the scroll-scrubbed chronology — and the §28 demonstration cockpit, so it is the highest risk for both LCP and CLS."
       },
-      { "route": "/connection-risk/", "why": "Heaviest tool document." },
+      {
+        "route": "/connection-risk/",
+        "why": "Heaviest tool document."
+      },
       {
         "route": "/flight-status/",
         "why": "The lookup entry route and the second-heaviest raw document in the build."
@@ -393,7 +431,10 @@
       "runner": "scripts/perf/interaction-latency.mjs",
       "gatedInCi": false,
       "why": "Measured, recorded, and deliberately NOT a gate yet. The worst interaction on the site is the theme control, measured at 160/176/176/192 ms INP across four runs at 1440x900 under a 4x CPU throttle against a 200 ms target — a gate there would fail on noise about a quarter of the time while nothing had regressed. The right sequence is: reduce the theme-switch style recalculation first (see docs/PERFORMANCE.md, finding P-4), then gate. Until then the script reports and exits non-zero only above the DIRECTIVE §22 200 ms target.",
-      "target": { "inpMs": 200, "source": "DIRECTIVE.md §22" },
+      "target": {
+        "inpMs": 200,
+        "source": "DIRECTIVE.md §22"
+      },
       "baseline": {
         "takenAt": "2026-09-20",
         "at375x667cpu4": {

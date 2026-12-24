@@ -1,0 +1,40 @@
+---
+/**
+ * The gate-to-gate calculator. Shown on the homepage and on `/connection-risk/`, once per page:
+ * `transfer-time.ts` wires up the first `[data-buffer]` it finds. Both entries stay in the browser.
+ */
+---
+
+<div class="steps">
+  <p>
+    Count from arrival at the gate until the next gate closes. Confirm both times with the airline.
+  </p>
+  <div class="buffer" data-buffer>
+    <label
+      >Minutes until gate closes after arrival<input
+        type="number"
+        min="0"
+        max="1440"
+        step="1"
+        inputmode="numeric"
+        placeholder="e.g. 45"
+      /></label
+    >
+    <label
+      >Minutes to get there, including checks<input
+        type="number"
+        min="0"
+        max="1440"
+        step="1"
+        inputmode="numeric"
+        placeholder="e.g. 30"
+      /></label
+    >
+    <output>Enter both times in minutes.</output>
+  </div>
+  <p>
+    Include getting off the plane, changing terminals, security and any bag recheck. This estimate
+    uses only your entries and cannot predict whether you will board.
+  </p>
+  <a href="/guides/minimum-connection-time-vs-realistic-connection/">Plan a realistic transfer</a>
+</div>

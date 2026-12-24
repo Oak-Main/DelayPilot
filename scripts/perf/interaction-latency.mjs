@@ -24,7 +24,7 @@
  *
  * WHAT IS EXERCISED. Every interactive control this build actually has. The site hydrates nothing,
  * so the list is short by construction and comes from the four external scripts: the mega-nav
- * disclosure, the mobile drawer, the theme control, and the lookup form's validation and combobox.
+ * disclosure, the mobile drawer, the theme control, and the gate-to-gate calculator.
  * `.claude/agents/performance-engineer.md:139` names six cockpit interactions — choosing a
  * candidate, expanding a segment card, toggling monitoring, checking off a checklist item — and
  * those controls do not exist yet: `/app/**` is not built. They are recorded as not measured in
@@ -208,25 +208,14 @@ async function main() {
     }
 
     measurements.push(
-      await measure(page, 'submit the lookup with nothing entered (validation path)', async () => {
-        await page.click('form[data-dp-lookup] button[type="submit"]')
+      await measure(page, 'open the connection calculator', async () => {
+        await page.click('#connection-time summary')
       }),
     )
     measurements.push(
-      await measure(page, 'type a letter into the airline combobox', async () => {
-        await page.click('input[data-dp-field="airline"]')
-        await page.keyboard.type('b', { delay: 0 })
-      }),
-    )
-    measurements.push(
-      await measure(page, 'type a flight number', async () => {
-        await page.click('input[data-dp-field="flightNumber"]')
-        await page.keyboard.type('421', { delay: 0 })
-      }),
-    )
-    measurements.push(
-      await measure(page, 'submit the lookup with a flight number entered', async () => {
-        await page.click('form[data-dp-lookup] button[type="submit"]')
+      await measure(page, 'type a number into the calculator', async () => {
+        await page.click('[data-buffer] input')
+        await page.keyboard.type('45', { delay: 0 })
       }),
     )
   } finally {

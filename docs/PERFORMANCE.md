@@ -699,3 +699,10 @@ though it were field.
 | Date       | Change                                                                                                                                                              |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 2026-09-20 | First version. Budget manifest, four scripts under `scripts/perf/**`, byte and CWV baseline on the 20 S3 routes, findings P-1…P-7, the CWV beacon spec. Session S4. |
+
+## 2026-12-24: the demonstration moves to `/demo/`
+
+The homepage document went from about 34 KB to 18,131 B gz when the demonstration, the lookup form and
+the long explainers left it. `/demo/` is a new route class at 13,940 B gz. The homepage ceilings came
+down to match, the script-file ceiling went from 5 to 4 (3 measured), and no global byte ceiling was
+raised: documents total 187,450 B of 188,822 B.

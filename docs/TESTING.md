@@ -340,14 +340,14 @@ layout, target geometry and the `<dialog>` drawer, and proves **nothing** about 
 
 ### Spec files
 
-| Spec                         | Tests | What it proves                                                                                                                                                |
-| ---------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `e2e/csp-and-errors.e2e.mjs` | 44    | every route: 200, the served CSP header **equals** `_headers`, zero CSP violations, zero console/page errors, zero cross-origin requests, manifest loads      |
-| `e2e/hidden-states.e2e.mjs`  | 40    | every element carrying `hidden` computes `display: none`                                                                                                      |
-| `e2e/keyboard-walk.e2e.mjs`  | 18    | full Tab walk on five routes: no stop without a focus indicator, nothing obscured, no trap; skip link; mega-nav Enter/Escape; modal drawer + inert background |
-| `e2e/lookup-states.e2e.mjs`  | 10    | `§17` `initial` · `invalid flight` · `searching` · `provider unavailable`, driven through the UI; provenance vocabulary; `§28` demo sentence; `§3.4` footer   |
-| `e2e/ad-placement.e2e.mjs`   | 56    | `§20`'s five positional prohibitions + `AGENTS.md §4`'s two container rules, in the live DOM, with a seeded proof per clause                                  |
-| `e2e/visual.e2e.mjs`         | 69    | §5                                                                                                                                                            |
+| Spec                         | Tests | What it proves                                                                                                                                                                                                 |
+| ---------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `e2e/csp-and-errors.e2e.mjs` | 44    | every route: 200, the served CSP header **equals** `_headers`, zero CSP violations, zero console/page errors, zero cross-origin requests, manifest loads                                                       |
+| `e2e/hidden-states.e2e.mjs`  | 40    | every element carrying `hidden` computes `display: none`                                                                                                                                                       |
+| `e2e/keyboard-walk.e2e.mjs`  | 18    | full Tab walk on five routes: no stop without a focus indicator, nothing obscured, no trap; skip link; mega-nav Enter/Escape; modal drawer + inert background                                                  |
+| `e2e/homepage-help.e2e.mjs`  | 16    | the homepage's airline links, first-screen help, page height, older anchors and calculator; `/demo/` is `noindex` and labelled. Replaced `lookup-states` on 2026-12-24, when the lookup form left the homepage |
+| `e2e/ad-placement.e2e.mjs`   | 56    | `§20`'s five positional prohibitions + `AGENTS.md §4`'s two container rules, in the live DOM, with a seeded proof per clause                                                                                   |
+| `e2e/visual.e2e.mjs`         | 69    | §5                                                                                                                                                                                                             |
 
 Shared code: `e2e/harness.mjs` (fixtures), `e2e/pages/keyboard.mjs`, `e2e/pages/ad-placement.mjs`.
 

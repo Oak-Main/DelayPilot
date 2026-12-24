@@ -114,7 +114,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
 
     <div class="dpx-lookup__actions">
       <button class="dp-button dp-button--primary" type="submit">{lookup.submit}</button>
-      <a class="dp-button dp-button--secondary" href="#demonstration">
+      <a class="dp-button dp-button--secondary" href="/demo/">
         {lookup.demoShortcut.label}
       </a>
     </div>
@@ -152,7 +152,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
         <p class="dpx-lookup__note">{lookup.states.providerUnavailableNextStep}</p>
         <a href="#official-flight-status">Airline flight trackers</a>
         <p class="dpx-lookup__actions">
-          <a class="dp-button dp-button--secondary" href="#demonstration">
+          <a class="dp-button dp-button--secondary" href="/demo/">
             {lookup.demoShortcut.label}
           </a>
         </p>
@@ -296,7 +296,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
         airline: field('airline')?.value.trim() ?? '',
         flight_number: field('flightNumber')?.value.trim() ?? '',
         departure_date: field('date')?.value ?? '',
-        demo_reference: '#demonstration',
+        demo_reference: '/demo/',
       })
       setTimeout(() => {
         show('unavailable')

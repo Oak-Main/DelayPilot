@@ -29,8 +29,8 @@ today.
   facts entered, beside the rule version and the official source.
 - It publishes no percentage from a model that has not been validated. Where a risk reading is
   shown, it is labelled as a heuristic band.
-- No licensed flight-data provider is connected in this deployment, so a flight lookup reports the
-  unavailable state rather than a value.
+- It has no flight lookup and no live flight data, because no licensed flight-data provider is
+  connected. It links to eight U.S. airlines' own flight-status pages instead.
 - It measures aggregate traffic with Google Analytics 4 (which sets Google's `_ga` cookies) and
   Cloudflare Web Analytics (cookieless). It loads no other third-party script.
 
@@ -43,8 +43,8 @@ never a zero.
 
 ## Pages
 
-- [Home](https://delaypilot.app/): what the product does, and the demonstration.
-- [Flight status](https://delaypilot.app/flight-status/): the lookup, and what it reports today.
+- [Home](https://delaypilot.app/): airport help, airline flight-status links and a passenger-rights summary.
+- [Flight status](https://delaypilot.app/flight-status/): how to read a flight status, with made-up examples.
 - [Delay risk](https://delaypilot.app/delay-risk/): how a disruption reading is formed and why no
   percentage is shown.
 - [Connection risk](https://delaypilot.app/connection-risk/): available time, required time, and
