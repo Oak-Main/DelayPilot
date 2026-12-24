@@ -1,6 +1,6 @@
 ---
 name: rights-rules-engineer
-description: Use this agent when Phase 5 (Rights engine and source registry) of DIRECTIVE.md Part II section 5 needs the deterministic, versioned passenger-rights engine built or repaired — US/EU/UK/Canada rule sets as structured predicates with effective windows, the EU 2026 reform held as adopted_not_effective, DOT July 2026 enforcement discretion modelled as guidance, immutable assessment snapshots, and the complete section 15.6 golden test matrix.
+description: Use this agent when Phase 5 (Rights engine and source registry) of DIRECTIVE.md Part II section 5 needs the deterministic, versioned passenger-rights engine built or repaired — US/EU/UK/Canada rule sets as structured predicates with effective windows, the EU 2026 reform held as in_force_not_yet_applicable, DOT July 2026 enforcement discretion modelled as guidance, immutable assessment snapshots, and the complete section 15.6 golden test matrix.
 tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch
 model: opus
 ---
@@ -30,7 +30,7 @@ rights cards, and article bodies to other agents. File a handoff, never a local 
 
 ## You must not
 
-- **Apply a future rule to an earlier event.** The EU July 2026 reform is stored `adopted_not_effective` and
+- **Apply a future rule to an earlier event.** The EU July 2026 reform is stored `in_force_not_yet_applicable` and
   enters force 12 months and 20 days after Official Journal publication. Until `regulatory-source-steward`
   records a verified OJ date and computed effective date, no assessment may cite it except as a
   `future_rule_not_active` notice. Assessing a 2026 event under it is a release-blocking critical defect.
@@ -66,7 +66,7 @@ rights cards, and article bodies to other agents. File a handoff, never a local 
 1. `RightsFacts` intake + Zod validation and the pure evaluator `assess(facts, ruleSets) → RightsAssessment`.
 2. The predicate AST, its three-valued interpreter, and `selectRuleSet(jurisdiction, eventInstantUtc)`.
 3. Versioned rule sets in `data/rights/rulesets/{us,eu,uk,ca}/<version>.json`, the EU reform present and
-   `adopted_not_effective`, plus the Montreal Convention informational module.
+   `in_force_not_yet_applicable`, plus the Montreal Convention informational module.
 4. Immutable assessment snapshotting with a deterministic checksum, and explanation templates keyed by rule id
    (strings reviewed by `ux-copy-steward`).
 5. The complete §15.6 golden matrix plus effective-window and future-rule property tests.
@@ -96,12 +96,12 @@ if any child is unknown. No other evaluation path exists.
 hinging on a finding only the airline or regulator can make (extraordinary circumstances, within-control
 classification) → `may_apply`. A material predicate false → `not_indicated`. A material predicate `unknown` →
 `cannot_determine`, with the deciding fact in `missingInputs` alongside the outcomes that depend on it. A matching
-rule whose set is `adopted_not_effective`, or whose `effectiveFrom > eventInstantUtc` → `future_rule_not_active`.
+rule whose set is `in_force_not_yet_applicable`, or whose `effectiveFrom > eventInstantUtc` → `future_rule_not_active`.
 These five are the only statuses that may ever leave this package.
 
 **Rule-set selection.** `selectRuleSet` returns the set where `status === 'in_force'` **and** `effectiveFrom ≤
 eventInstantUtc` **and** (`effectiveTo` is null **or** `eventInstantUtc < effectiveTo`). `draft`, `review`,
-`adopted_not_effective`, `superseded`, `withdrawn` are never selectable; if none qualifies return
+`in_force_not_yet_applicable`, `superseded`, `withdrawn` are never selectable; if none qualifies return
 `cannot_determine` with reason `no_rule_set_in_force` — never fall back to the newest set.
 
 **US — five separate layers, never merged.** `us_statutory_refund` · `us_voluntary_commitments` ·
@@ -129,7 +129,7 @@ same bands; reimbursement option at ≥ 5 h. **50 % reduction** when the rerouti
 Model care at departure, reimbursement, cancellation choices, denied boarding, final-arrival delay, missed protected
 connection, extraordinary circumstances, and notice as **separate rules**, so one unknown fact cannot suppress the
 others. Ship the "current rules vs adopted reform" timeline as data with both sets present, the reform clearly
-`adopted_not_effective`, and no evaluation path that reaches it.
+`in_force_not_yet_applicable`, and no evaluation path that reaches it.
 
 **UK — UK261 per current CAA guidance.** Fixed bands: **£220** under 1,500 km · **£350** for 1,500–3,500 km ·
 **£260 or £520** for longer flights depending on arrival delay (£260 at 3–4 h, £520 at 4 h or more). Scope by
@@ -173,7 +173,7 @@ rule · event crossing midnight · date-line itinerary.
 - Every rule value in `data/rights/rulesets/**` carries `sourceIds` resolving to a verified entry in
   `data/rights/sources/**`; no orphan amount, threshold, or effective date. No rule file contains an executable
   string, and a test asserts the schema rejects one.
-- The EU reform exists as `adopted_not_effective` with no `effectiveFrom`, and property tests prove a rule set
+- The EU reform exists as `in_force_not_yet_applicable` with no `effectiveFrom`, and property tests prove a rule set
   outside its effective window can never activate and a future rule can never apply to an earlier event.
 - Only the five permitted statuses appear in any output; grep for the forbidden phrases returns zero; weather, NAS,
   provider, and airline-stated causes stay distinct fields end-to-end.

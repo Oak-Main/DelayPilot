@@ -79,9 +79,9 @@ image, not `sr-only`, not behind a "Legal" accordion, not truncated, not hidden 
 information can change quickly. Confirm critical details with the operating airline and airport." beside every status/timeline
 surface. _Prediction_ — "This is an estimate, not an airline decision or safety forecast." beside every delay/cancellation
 assessment, including every `Heuristic risk band`. _Connection_ — "Walking, security, immigration, baggage, gate-close rules,
-and airline assistance can change the outcome." inside the connection cockpit. _Rights_ — "Informational estimate, not legal
-advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination." inside every rights
-card and the evidence packet. _Affiliate_ — "Partner link · DelayPilot may earn a commission if you purchase. This does not
+and airline assistance can change the outcome." inside the connection cockpit. _Rights_ — the `Rights` text of §26 inside
+every rights card and the evidence packet, `Rights article` on every page that explains rules, and `Rights notice` near the top
+of every article. _Affiliate_ — "Partner link · DelayPilot may earn a commission if you purchase. This does not
 change our assessment." beside a standalone affiliate link, with the fuller §20 module text ("…does not change our operational
 or passenger-rights assessment.") in an affiliate module. Audit placement, not just presence: each must sit adjacent to its
 result at 375/768/1024/1440 px and survive print.

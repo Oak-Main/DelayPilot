@@ -482,7 +482,7 @@
       "status": "active",
       "lastFetchAttemptAt": "2026-12-24T18:54:04Z",
       "lastFetchOutcome": "Read via web retrieval; provisions in docs/RIGHTS_SOURCE_REVIEW.md, December 24, 2026.",
-      "notes": "The instrument itself: Regulation (EC) No 261/2004 (ELI eli/reg/2004/261/oj). Relied on as the legal text behind every EU value in DIRECTIVE.md §15.2 — the compensation bands with their distance and delay thresholds, care and rerouting obligations, cancellation-notice periods, the rerouting reduction, and denied boarding. Published only in pair with eu-your-europe-air: an instrument supplies the text, the regulator explanation supplies the reading, and neither alone is a source for a legal value (DIRECTIVE.md §33, finding R-1). A verification must record which consolidated version was read, because an ELI URL resolves to the version current at fetch time. This is the regulation the July 2026 reform amends; that reform is adopted_not_effective and is never read into this record."
+      "notes": "The instrument itself: Regulation (EC) No 261/2004 (ELI eli/reg/2004/261/oj). Relied on as the legal text behind every EU value in DIRECTIVE.md §15.2 — the compensation bands with their distance and delay thresholds, care and rerouting obligations, cancellation-notice periods, the rerouting reduction, and denied boarding. Published only in pair with eu-your-europe-air: an instrument supplies the text, the regulator explanation supplies the reading, and neither alone is a source for a legal value (DIRECTIVE.md §33, finding R-1). A verification must record which consolidated version was read, because an ELI URL resolves to the version current at fetch time. This is the regulation the July 2026 reform amends; that reform is in_force_not_yet_applicable and is never read into this record."
     },
     {
       "id": "eu-reg-2026-2202",
@@ -502,7 +502,7 @@
       "status": "active",
       "lastFetchAttemptAt": "2026-12-24T19:05:38Z",
       "lastFetchOutcome": "Official Journal text read via web retrieval: Articles 1 to 3 and the list of extraordinary circumstances.",
-      "notes": "The 2026 reform of Regulation (EC) No 261/2004 and Regulation (EC) No 2027/97, dated 16 September 2026. Footnote 2 records the Council decision of 13 July 2026. Article 3: it enters into force on the twentieth day following publication (22 October 2026, matching the EUR-Lex metadata) and applies from 23 October 2027. effectiveDate records the application date, because that is when it starts to govern. Article 1 was read on 2026-12-24, and its compensation, delay and care provisions are shown as future rules only. The reform stays adopted_not_effective until 23 October 2027."
+      "notes": "The 2026 reform of Regulation (EC) No 261/2004 and Regulation (EC) No 2027/97, dated 16 September 2026. Footnote 2 records the Council decision of 13 July 2026. Article 3: it enters into force on the twentieth day following publication (22 October 2026, matching the EUR-Lex metadata) and applies from 23 October 2027. effectiveDate records the application date, because that is when it starts to govern. Article 1 was read on 2026-12-24, and its compensation, delay and care provisions are shown as future rules only. The reform stays in_force_not_yet_applicable until 23 October 2027."
     },
     {
       "id": "uk-reg-261-2004",

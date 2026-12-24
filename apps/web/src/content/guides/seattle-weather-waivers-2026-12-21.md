@@ -75,4 +75,4 @@ Keep a record of the date you contacted the airline or seller, the offered alter
 
 The official links below identify the notices reviewed for this page. Airline advisories can change during an operational event, and a carrier's advisory page may subsequently describe a different event. Use the date in this article when comparing the record to a later version of the notice.
 
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Flight information can change quickly. Confirm critical details with the operating airline and airport.

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24.1",
+  "version": "2026-12-24.2",
   "purpose": "Regulatory values that guides and rights pages show through {{rule:<jurisdiction>:<path>}} slots. Reference text for readers. It is not an input to any assessment of an individual trip.",
   "reviewedAt": "2026-12-24",
   "jurisdictions": {
@@ -8,7 +8,7 @@
       "instrument": "14 CFR Parts 250 and 260, DOT notices and the DOT dashboard",
       "values": {
         "refund.triggers": {
-          "text": "A refund may be due when the airline cancels your flight, or changes or delays it significantly, and you do not travel and do not accept the rebooking, voucher or credit it offers.",
+          "text": "A refund may be due when the airline cancels your flight, or changes or delays it significantly, and you do not travel on the changed flight and do not accept the rebooking, voucher or credit it offers.",
           "sourceIds": ["us-14cfr-260", "dot-refunds"]
         },
         "refund.significantChange": {
@@ -24,11 +24,11 @@
           "sourceIds": ["us-14cfr-260", "dot-refunds"]
         },
         "refund.timing": {
-          "text": "Within 7 business days for a credit card payment and within 20 calendar days for other payments.",
+          "text": "Within 7 business days for a credit card payment and within 20 calendar days for other payments. The time runs from the triggering event the rule specifies, not necessarily from the first announcement of a delay.",
           "sourceIds": ["us-14cfr-260", "dot-refunds"]
         },
         "refund.automaticConditions": {
-          "text": "The airline cancels and offers no alternative, you reject the alternative, or you do not answer and the flight leaves without you.",
+          "text": "The airline cancels and offers no alternative, you reject the alternative, or you do not respond and the flight leaves without you. If the offer was a voucher or credit, no response by the departure date counts too.",
           "sourceIds": ["us-14cfr-260", "dot-refunds"]
         },
         "dashboard.commitmentCategories": {
@@ -40,7 +40,7 @@
           "sourceIds": ["us-14cfr-250"]
         },
         "deniedBoarding.amounts": {
-          "text": "At least 200% of the fare or $1,075, whichever is lower, when the replacement was planned to arrive 1 to 2 hours late on a domestic trip or 1 to 4 hours late on an international one. At least 400% of the fare or $2,150, whichever is lower, when it was planned to arrive later than that. Nothing when it was planned to arrive within 1 hour.",
+          "text": "At least 200% of the one-way fare or $1,075, whichever is lower, when the alternative transportation is planned to arrive more than 1 but less than 2 hours late on a domestic trip, or more than 1 but less than 4 hours late on an international one. At least 400% of the fare or $2,150, whichever is lower, when no alternative arriving in less than 2 hours (4 hours international) is offered. Nothing is required when the alternative is planned to arrive within 1 hour.",
           "sourceIds": ["us-14cfr-250"]
         },
         "enforcementDiscretion.scope": {
@@ -48,8 +48,16 @@
           "sourceIds": ["dot-renumbered-flight-enforcement"]
         },
         "enforcementDiscretion.window": {
-          "text": "July 7, 2026 to July 7, 2027.",
+          "text": "On July 7, 2026, DOT extended its previously announced, narrowly limited enforcement discretion for qualifying renumbered flights through July 7, 2027.",
           "sourceIds": ["dot-renumbered-flight-enforcement"]
+        },
+        "refund.scope": {
+          "text": "Qualifying scheduled flights to, from or within the United States, including flights operated by covered foreign airlines.",
+          "sourceIds": ["us-14cfr-260", "dot-refunds"]
+        },
+        "deniedBoarding.fareBasis": {
+          "text": "The one-way fare to your destination or first stopover, including mandatory taxes and fees. The arrival time that counts is the one planned when the alternative transportation is arranged. Airlines may pay more than the minimum.",
+          "sourceIds": ["us-14cfr-250"]
         }
       }
     },
@@ -70,7 +78,7 @@
           "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
         },
         "care.thresholds": {
-          "text": "Care starts after a wait of 2 hours for flights up to 1,500 km, 3 hours for longer flights inside the EU and other flights of 1,500 to 3,500 km, and 4 hours for the rest. It covers meals and refreshments, two calls or emails, and a hotel with transport to it when the new departure is the next day or later.",
+          "text": "For a delayed departure, care starts when the delay reaches 2 hours for flights up to 1,500 km, 3 hours for longer flights inside the EU and other flights of 1,500 to 3,500 km, and 4 hours for the rest. It covers meals and refreshments, two calls or emails, and a hotel with transport to it when the new departure is the next day or later.",
           "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
         },
         "delay.reimbursementThreshold": {
@@ -108,6 +116,14 @@
         "reform.care.thresholds": {
           "text": "Refreshments every 2 hours, a meal after 3 hours and then every 5 hours (at most three a day), internet access and two calls. The hotel stay may be capped at three nights in extraordinary circumstances.",
           "sourceIds": ["eu-reg-2026-2202"]
+        },
+        "compensation.longHaulDelay": {
+          "text": "On qualifying flights over 3,500 km between the EU and a non-EU country, €300 may apply for arriving at least 3 but less than 4 hours late, and €600 for arriving 4 or more hours late.",
+          "sourceIds": ["eu-your-europe-air"]
+        },
+        "reimbursement.terms": {
+          "text": "Within seven days. It covers the unused parts of the ticket and, when the trip no longer serves your original travel plan, the parts already flown, together with a return flight to your first departure point where relevant.",
+          "sourceIds": ["eu-reg-261-2004", "eu-your-europe-air"]
         }
       }
     },
@@ -120,7 +136,7 @@
           "sourceIds": ["uk-caa-delays", "uk-reg-261-2004"]
         },
         "care.thresholds": {
-          "text": "Care starts after a wait of 2 hours for flights up to 1,500 km, 3 hours for flights of 1,500 to 3,500 km, and 4 hours for longer flights. It covers meals and refreshments, a way to communicate, and a hotel with transport to it when the wait runs overnight.",
+          "text": "For a delayed departure, care starts when the delay reaches 2 hours for flights up to 1,500 km, 3 hours for flights of 1,500 to 3,500 km, and 4 hours for longer flights. It covers meals and refreshments, a way to communicate, and a hotel with transport to it when the wait runs overnight.",
           "sourceIds": ["uk-reg-261-2004", "uk-caa-delays"]
         },
         "delay.refundThreshold": {
@@ -142,6 +158,14 @@
         "cancellation.noticeBands": {
           "text": "No fixed sum when you were told 14 or more days ahead. With 7 to 14 days of notice, none if the replacement flight leaves no more than 2 hours early and arrives less than 4 hours late. With under 7 days, none if it leaves no more than 1 hour early and arrives less than 2 hours late.",
           "sourceIds": ["uk-reg-261-2004", "uk-caa-delays"]
+        },
+        "reimbursement.terms": {
+          "text": "Within seven days. It covers the unused parts of the ticket and, when the trip no longer serves your original travel plan, the parts already flown, together with a return flight to your first departure point where relevant.",
+          "sourceIds": ["uk-reg-261-2004"]
+        },
+        "complaint.escalation": {
+          "text": "The next step opens after the airline's final response, or when more than eight weeks have passed without one.",
+          "sourceIds": ["uk-caa-delays"]
         }
       }
     },
@@ -154,23 +178,23 @@
           "sourceIds": ["cta-delays-cancellations", "ca-appr-sor-2019-150"]
         },
         "obligations.byCategory": {
-          "text": "Within control: updates, care, rebooking or a refund, and possibly a fixed sum. Within control but required for safety: the same, without the fixed sum. Outside control: updates and rebooking, or a refund when no flight is found in time.",
+          "text": "Within control: updates, care, rebooking or a refund, and possibly a fixed sum. Within control but required for safety: the same, without the fixed sum. Outside control: updates and rebooking, or your choice of a refund when no qualifying flight is found in time.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-delays-cancellations"]
         },
         "carrierClass.definition": {
-          "text": "An airline is large when it carried 2 million or more passengers in each of the two preceding calendar years. The large Canadian airlines are Air Canada, WestJet, Sunwing, Air Transat, Porter and Flair.",
+          "text": "An airline is large when it carried 2 million or more passengers in each of the two preceding calendar years. The CTA guidance accessed on December 24, 2026 lists the following Canadian airlines as large carriers: Air Canada (including Jazz and Rouge), WestJet, Sunwing Airlines, Air Transat, Porter and Flair Airlines. Confirm the responsible carrier's current classification and tariff for your booking.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
         },
         "compensation.largeCarrier": {
-          "text": "CA$400, CA$700 or CA$1,000 for the three delay bands. If you took a refund instead of rebooking, CA$400.",
+          "text": "CA$400, CA$700 or CA$1,000 for the three delay bands.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
         },
         "compensation.smallCarrier": {
-          "text": "CA$125, CA$250 or CA$500 for the three delay bands. If you took a refund instead of rebooking, CA$125.",
+          "text": "CA$125, CA$250 or CA$500 for the three delay bands.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
         },
         "compensation.arrivalDelayBands": {
-          "text": "Arriving 3 to 6 hours late, 6 to 9 hours late, or 9 or more hours late, when you were told 14 days or less before departure.",
+          "text": "Arriving at least 3 but less than 6 hours late, at least 6 but less than 9 hours late, or 9 or more hours late, when you were told 14 days or less before departure.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
         },
         "communication.cadence": {
@@ -182,16 +206,32 @@
           "sourceIds": ["ca-appr-sor-2019-150", "cta-delays-cancellations"]
         },
         "rebooking.windows": {
-          "text": "Within its control, a large airline looks first for its own or a partner's flight leaving within 9 hours of the original departure, then any airline's within 48 hours, then a flight from another airport nearby. Outside its control, it looks for its own or a partner's flight leaving within 48 hours, and after that you choose a refund or another airline. A small airline offers its own or a partner's next flight.",
+          "text": "Within its control, a large airline looks first for its own or a commercial partner's flight leaving within 9 hours of the original departure, then any airline's within 48 hours, then a flight from another airport nearby. A small airline offers its own or a commercial partner's next flight.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
         },
         "refund.conditions": {
-          "text": "Within the airline's control: after a cancellation or a delay of 3 or more hours, if the alternatives offered do not meet your needs. Outside its control: when it has no seat for you on its own or a partner's flight leaving within 48 hours. A refund is paid within 30 days to the original form of payment.",
+          "text": "Within the airline's control: after a cancellation or a delay of 3 or more hours, if the alternatives offered do not meet your needs. Outside its control: when it cannot provide its own or a commercial partner's flight leaving within 48 hours.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
         },
         "claim.deadline": {
-          "text": "You have 1 year to ask the airline, and it has 30 days to answer.",
+          "text": "You have 1 year to file a request with the airline. Within 30 days after receiving it, the airline must provide compensation or explain why it is not payable.",
           "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "compensation.withRefund": {
+          "text": "Where the APPR compensation conditions are met and the ticket is refunded under subsection 17(2), minimum inconvenience compensation is CA$400 for a large carrier or CA$125 for a small carrier.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "rebooking.outsideControl": {
+          "text": "The airline must first look for its own or a commercial partner's flight leaving within 48 hours of the original departure time. If it cannot provide one, you may choose a refund. If you still want to travel, a large carrier's duty extends to other airlines and nearby airports, while a small carrier's generally stays with its own or a commercial partner's next flight.",
+          "sourceIds": ["ca-appr-sor-2019-150", "cta-rebooking-refunds-compensation"]
+        },
+        "refund.returnToOrigin": {
+          "text": "If you are no longer at your point of origin and the trip no longer serves a purpose because of the disruption, the airline must refund the ticket and give you a free confirmed flight back to that point.",
+          "sourceIds": ["ca-appr-sor-2019-150"]
+        },
+        "refund.timing": {
+          "text": "Within 30 days, running from the day the carrier becomes obligated to provide the refund. The original form of payment is the default. Another form that does not expire may be used only when the regulation's written disclosure and choice conditions are met.",
+          "sourceIds": ["ca-appr-sor-2019-150"]
         }
       }
     }

@@ -197,6 +197,8 @@ describe('DIRECTIVE.md §26 disclaimers are byte-exact', () => {
     ['Prediction', disclaimers.prediction],
     ['Connection', disclaimers.connection],
     ['Rights', disclaimers.rights],
+    ['Rights article', disclaimers.rightsArticle],
+    ['Rights notice', disclaimers.rightsNotice],
     ['Affiliate', disclaimers.affiliate],
   ]
 
@@ -206,9 +208,17 @@ describe('DIRECTIVE.md §26 disclaimers are byte-exact', () => {
     })
   }
 
-  it('covers all five and invents none', () => {
+  it('covers every one and invents none', () => {
     expect(Object.keys(section26).sort()).toEqual(
-      ['Affiliate', 'Connection', 'Flight data', 'Prediction', 'Rights'].sort(),
+      [
+        'Affiliate',
+        'Connection',
+        'Flight data',
+        'Prediction',
+        'Rights',
+        'Rights article',
+        'Rights notice',
+      ].sort(),
     )
   })
 

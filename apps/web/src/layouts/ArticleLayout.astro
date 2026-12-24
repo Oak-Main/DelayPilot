@@ -37,7 +37,7 @@
  */
 import BaseLayout from './BaseLayout.astro'
 import { advisoryState } from '../components/advisory.ts'
-import { cockpit } from '../lib/copy/cockpit.ts'
+import { disclaimers } from '../lib/copy/disclaimers.ts'
 import { pages } from '../lib/copy/pages.ts'
 import { resolveContextSources, resolveSources } from '../components/source-registry.ts'
 import type { FaqItemInput } from '../lib/seo/schema.ts'
@@ -149,6 +149,10 @@ const articleId =
         {status !== 'published' && <span>{pages.article.awaitingReview}</span>}
       </p>
 
+      <p class="dpx-article__meta" role="note" aria-label={disclaimers.labels.rights}>
+        {disclaimers.rightsNotice}
+      </p>
+
       {
         keyFacts.length > 0 && (
           <aside class="aeo-key-facts" aria-label="Key facts">
@@ -214,7 +218,7 @@ const articleId =
                   {' · '}
                   {source.lastVerifiedAt === null
                     ? pages.article.notYetVerified
-                    : `${cockpit.rights.lastVerified} ${source.lastVerifiedAt}`}
+                    : `${pages.article.accessedLabel} ${source.lastVerifiedAt.slice(0, 10)}`}
                 </li>
               ))}
             </ul>

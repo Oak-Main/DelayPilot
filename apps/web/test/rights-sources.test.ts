@@ -44,6 +44,6 @@ describe('regulatory source statements', () => {
 
   it('states when the EU reform applies', () => {
     expect(matrix.adoptedVsEffectiveNote).toContain('2026/2202')
-    expect(matrix.adoptedVsEffectiveNote).toContain('applies only from October 23, 2027')
+    expect(matrix.adoptedVsEffectiveNote).toContain('does not apply until October 23, 2027')
   })
 })

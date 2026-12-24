@@ -3,8 +3,8 @@ title: 'Travel insurance, timing, and a disruption that has already started'
 description: 'Insurance is a contract, and its own definitions decide whether an event counts as already known. Buying after the news breaks raises that question.'
 pageType: guide
 status: published
-intent: 'Explain why the purchase moment matters for travel cover, that the policy wording is the only authority on what it does, and that statutory layers exist independently of it.'
-answerFirst: 'A travel policy is a contract, and only its own wording decides what it covers and when cover began. Whether a disruption counts as already known when you bought is a question the policy answers with its own definitions, not one this page can answer for you. What is certain is that insurance does not replace the statutory layers — those exist whether you hold a policy or not.'
+intent: 'Explain why the purchase moment matters for travel cover, that the policy wording is the only authority on what it does, and that passenger-rights rules exist independently of it.'
+answerFirst: 'A travel policy is a contract, and only its own wording decides what it covers and when cover began. Whether a disruption counts as already known when you bought is a question the policy answers with its own definitions, not one this page can answer for you. What is certain is that insurance does not replace the passenger-rights rules that bind airlines — those exist whether you hold a policy or not.'
 sources:
   - us-14cfr-260
   - eu-reg-261-2004
@@ -37,7 +37,7 @@ Where the line sits for your policy is written in your policy. What is general i
 
 If you are reading this while a disruption is already underway, the honest expectation is that a policy bought now is being bought for the rest of the trip and for things that have not happened yet, and that the insurer will assess the current event against its own definitions.
 
-## Insurance does not replace the statutory layers
+## Insurance does not replace passenger-rights rules
 
 This is where the two subjects meet, and where people lose money by assuming one substitutes for the other.
 
@@ -66,6 +66,8 @@ The reason for spelling this out on a page about insurance is that this is the c
 
 Three things, and none requires an insurer to answer: when you bought the policy, what your certificate says under definitions and exclusions, and what the airline has offered you so far. The third often reduces the insurance question considerably — a refund or a rebooking from the airline changes what is left to claim.
 
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
+
 ## What to do now, in order
 
 1. **Find the actual certificate,** not the marketing page you bought from. The wording is the thing.
@@ -80,6 +82,4 @@ Three things, and none requires an insurer to answer: when you bought the policy
 - 14 CFR Part 260: the US refund rule, which applies whether or not you are insured.
 - Regulation (EC) No 261/2004: the EU rule, cited for the same point.
 
-Each source was opened and checked on December 24, 2026. Nothing here describes the terms of any insurance product. Your own policy is the only source for that.
-
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page. Nothing here describes the terms of any insurance product. Your own policy is the only source for that.

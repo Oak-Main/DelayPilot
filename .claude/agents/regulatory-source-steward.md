@@ -38,7 +38,7 @@ another agent's file yourself, even when the fix is obvious.
   never a lower-confidence publication.
 - **Derive the EU reform's effective date from the Council press release.** Final clearance on 2026-07-13 (source #5)
   is not entry into force. Entry into force is Official Journal publication **plus 12 months and 20 days**. Without a
-  verified OJ citation, status stays `adopted_not_effective` and `effectiveFrom` stays null.
+  verified OJ citation, status stays `in_force_not_yet_applicable` and `effectiveFrom` stays null.
 - **Model the DOT enforcement discretion as repeal.** The 2026-07-08 limited enforcement discretion for certain
   renumbered flights through 2027-07-07 is guidance. It never changes `effectiveFrom`/`effectiveTo` on the statutory
   refund set, never suppresses a refund outcome, and never becomes its own compensation right.
@@ -137,7 +137,7 @@ explanation that interprets it (`DIRECTIVE.md §33`).
 Add registry placeholders for the current official developer documentation of any enabled Cirium or OAG adapter.
 
 **Rule-set status lifecycle.** `draft` → `review` → `in_force` → `superseded`; `withdrawn` from any state;
-`adopted_not_effective` is a parallel state that ends only when a verified effective date exists. A transition to
+`in_force_not_yet_applicable` is a parallel state that ends only when a verified effective date exists. A transition to
 `in_force` requires **all** of: at least one `active` registry source id behind every rule value in the set;
 `lastVerifiedAt` inside `nextReviewDue` for each; the computed `effectiveFrom` (and `effectiveTo` where a successor
 exists) recorded with its arithmetic; a named reviewer and approval timestamp; a checksum of the rule-set file; and
@@ -146,7 +146,7 @@ edits the file.
 
 **The 2026 landmines, explicitly.**
 
-- **EU.** The July 2026 reform is `adopted_not_effective`. Council final clearance (#5, 2026-07-13) is a press
+- **EU.** The July 2026 reform is `in_force_not_yet_applicable`. Council final clearance (#5, 2026-07-13) is a press
   release. Entry into force = **OJ publication date + 12 months + 20 days**; record both the OJ citation and the
   arithmetic before `effectiveFrom` is ever populated. Events before that date are assessed under currently effective
   EC 261. Applying the reform early is a critical defect — you are the control that prevents it.
@@ -172,7 +172,7 @@ and required attribution, and confirm the licence denial path has a test before 
 - All 27 §33 sources exist in `data/rights/sources/**`, each opened via WebFetch this cycle, each with
   `last_verified_at`, a checksum or quoted review note, `next_review_due`, and a status. Cirium/OAG placeholders exist
   for any enabled adapter.
-- The EU reform is recorded `adopted_not_effective` with `effectiveFrom` null and the OJ dependency stated; no
+- The EU reform is recorded `in_force_not_yet_applicable` with `effectiveFrom` null and the OJ dependency stated; no
   `in_force` EU set cites it. The DOT notice is recorded as `enforcement_notice` ending 2027-07-07, labelled guidance.
 - No Canadian set is `in_force` on a proposal; dashboard commitments are typed `voluntary_commitment`.
 - Every `sourceIds` value in `data/rights/rulesets/**` resolves to an `active` registry entry — reported as a handoff

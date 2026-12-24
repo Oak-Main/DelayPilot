@@ -720,3 +720,7 @@ The owner approved publishing 17 pages. Each one passes the existing guide ceili
 budget moved. The two site-wide totals count every page and rose with them: documents to 319,500 B
 (317,872 B measured) and the whole build to 438,500 B (434,810 B measured). No visitor downloads
 either total.
+
+Later on 2026-12-24 the owner asked for a passenger-rights wording revision: a notice at the top of every
+article, a fuller disclaimer, separate EU and UK rows and dated corrections. Documents rose to 328,500 B
+(327,054 B measured) and the whole build to 447,500 B (445,622 B measured). Per-page budgets did not move.

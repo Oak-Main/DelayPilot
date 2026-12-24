@@ -4,7 +4,7 @@ description: 'A cancellation is a sequence of decisions, and some cannot be undo
 pageType: guide
 status: published
 intent: 'Give a disrupted passenger a reversibility-ordered sequence of actions for a cancellation, before they know which jurisdiction applies.'
-answerFirst: 'Get yourself onto a new flight first, then deal with money, then deal with rights. The decision to be careful about at the desk is accepting a voucher or a changed itinerary before you know what else was available, because acceptance is the step you usually cannot take back. Everything else on this page can be done later; that decision cannot.'
+answerFirst: 'Get yourself onto a new flight first, then deal with money, then deal with rights. The decision to be careful about at the desk is accepting a voucher or a changed itinerary before you know what else was available, because valid acceptance can replace a refund or other options otherwise available. Most other steps on this page can be done later.'
 sources:
   - us-14cfr-260
   - eu-reg-261-2004
@@ -34,7 +34,7 @@ Four facts do most of the work, and three of them are fixed the moment the cance
 
 **When you were told.** Notice is a live test in more than one framework. The message that told you, with its timestamp, is evidence. Screenshot it before the app refreshes and replaces it with the new itinerary.
 
-**What the airline says happened, and who says so.** An airline-stated reason is an assertion. It is not a determination by a regulator or a court, and it is not proved by the weather you can see out of the window. It still matters, because it is the input that most often decides whether anything beyond rebooking and a refund is in play.
+**What the airline says happened, and who says so.** An airline-stated reason is the airline's position. It is not a finding by a regulator or a court, and it is not proved by the weather you can see out of the window. It still matters, because it is the input that most often decides whether anything beyond rebooking and a refund is in play.
 
 One thing does not depend on cause at all in several frameworks: the obligation to look after you while you wait. Ask for it even while the cause is being argued about.
 
@@ -44,11 +44,13 @@ You will probably leave the airport without knowing the cause classification, an
 
 If you are unsure whether your flights were on one reservation, that question has its own guide, because it changes both the connection analysis and the rights analysis. See [self-transfer risk](/guides/self-transfer-risk/) and [missed connection on one ticket](/guides/missed-connection-on-one-ticket/).
 
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
+
 ## What to do now, in order
 
 The order below runs from reversible to irreversible. Do the early items even if you are certain about the later ones.
 
-1. **Screenshot everything before it changes.** The original itinerary, the cancellation message with its timestamp, and the departure board if it shows a status. This takes under a minute and cannot be recreated tomorrow.
+1. **Screenshot everything before it changes.** The original itinerary, the cancellation message with its timestamp, and the departure board if it shows a status. This takes under a minute, and these records may become harder to retrieve later.
 
 2. **Get in two queues at once.** Join the physical desk queue and start the airline's app, phone line, or chat at the same time. Whichever answers first is the one you use. This is free and costs you nothing if both work.
 
@@ -58,11 +60,11 @@ The order below runs from reversible to irreversible. Do the early items even if
 
 5. **Decide between travelling and not travelling.** This is the fork. Being rerouted, travelling later, or asking for the fare back are separate choices with separate consequences, and which ones are available to you depends on the framework and the facts. Read the relevant explainer before you commit: [United States](/passenger-rights/us/), [European Union](/passenger-rights/eu/), [United Kingdom](/passenger-rights/uk/), [Canada](/passenger-rights/canada/).
 
-6. **Do not accept a voucher or credit while you are still deciding.** A voucher is the airline's product. Accepting it can end the question of getting your money back. If someone is pressing you to accept quickly, that is a reason to slow down, not to hurry.
+6. **Review a voucher or credit offered instead of a refund before you accept it.** Valid acceptance can replace the refund otherwise available. If someone is pressing you to accept quickly, slow down. A meal or hotel voucher while you wait is a different thing: accepting that kind of help does not by itself give up a refund that is due.
 
-7. **Ask for the reason in writing.** One sentence by email: please confirm the reason recorded for the cancellation of this flight. The answer is an assertion, not a finding, and it is still where every framework's cause test starts.
+7. **Ask for the reason in writing.** One sentence by email: please confirm the reason recorded for the cancellation of this flight. The answer is the airline's position, not a finding, and it helps wherever cause matters.
 
-8. **File with the airline first, then escalate.** Every framework expects you to ask the airline before you ask anyone else. If the airline's answer does not match its own published position, the regulator's complaint route is the next step.
+8. **File with the airline first, then escalate.** Airlines initially handle claims. If you cannot resolve it, the next route may be a regulator, an alternative dispute resolution (ADR) scheme, or a court, depending on the country.
 
 ## Two things that quietly cost people money
 
@@ -77,6 +79,4 @@ The order below runs from reversible to irreversible. Do the early items even if
 - UK Civil Aviation Authority: guidance on delays and cancellations.
 - Air Passenger Protection Regulations (SOR/2019-150): the Canadian rule.
 
-Each source was opened and checked on December 24, 2026. The amounts and time limits are on the four country pages linked in step 5.
-
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page. The amounts and time limits are on the four country pages linked in step 5.

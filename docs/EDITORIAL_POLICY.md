@@ -170,12 +170,12 @@ to promote a press release to an authority in order to reach a number.
 
 Verbatim, never paraphrased, beside the content and not only in the footer:
 
-| Subject                            | Closing paragraph                                                                                                                           |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Any rights-bearing page            | Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination. |
-| A risk or prediction method        | This is an estimate, not an airline decision or safety forecast.                                                                            |
-| A connection method                | Walking, security, immigration, baggage, gate-close rules, and airline assistance can change the outcome.                                   |
-| Flight data, freshness, provenance | Flight information can change quickly. Confirm critical details with the operating airline and airport.                                     |
+| Subject                            | Closing paragraph                                                                                                                                   |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Any rights-bearing page            | The `Rights article` text of `DIRECTIVE.md §26`, before the action checklist. The layout adds the `Rights notice` text at the top of every article. |
+| A risk or prediction method        | This is an estimate, not an airline decision or safety forecast.                                                                                    |
+| A connection method                | Walking, security, immigration, baggage, gate-close rules, and airline assistance can change the outcome.                                           |
+| Flight data, freshness, provenance | Flight information can change quickly. Confirm critical details with the operating airline and airport.                                             |
 
 ---
 
@@ -332,12 +332,11 @@ defined scope and window, never as repeal.
 
 **European Union.** Only the currently effective EC 261 is applied. Bands, distance boundaries, the
 rerouting reduction, notice periods and delay thresholds render from the rule set. Extraordinary
-circumstances is an airline assertion subject to determination.
+circumstances has to be established by the airline, and affects fixed compensation, not care.
 
-**The EU 2026 reform.** Stored as `adopted_not_effective` until `regulatory-source-steward` verifies
-the Official Journal publication date and the computed effective date. Described side by side with
-the rule in force, applied to nothing — not early, not retroactively. **Applying it early is a
-critical defect.**
+**The EU 2026 reform.** Stored as `in_force_not_yet_applicable`: it entered into force on 2026-10-22 and
+applies from 2027-10-23. Described beside the rules that apply today. **Presenting it as already
+applicable is a critical defect.** Avoid unqualified statements about transition or retroactivity.
 
 **United Kingdom.** UK261 per the CAA's own guidance, as a framework separate from the EU one. The
 rule set never models a separate-ticket self-transfer as a protected through journey; bodies say the

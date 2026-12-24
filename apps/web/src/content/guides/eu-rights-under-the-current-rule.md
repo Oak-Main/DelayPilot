@@ -4,7 +4,7 @@ description: 'Five facts decide an EC 261 assessment. Here is how to establish e
 pageType: guide
 status: published
 intent: 'Walk a traveller through establishing the five facts an EU assessment needs — operating carrier, topology, notice, arrival time, stated cause — from documents they already have.'
-answerFirst: 'An EU assessment is decided by five facts you can establish yourself: who actually operated the flight, whether your journey was one reservation, when the airline told you, when you really arrived at your final destination, and what the airline stated as the cause. Collect those five and the rest is arithmetic against a published rule. Collect none of them and no figure anyone quotes you means anything.'
+answerFirst: 'An EU assessment is decided by five facts you can establish yourself: who actually operated the flight, whether your journey was one reservation, when the airline told you, when you really arrived at your final destination, and what the airline stated as the cause. Those five facts are the starting point for comparing your trip with the published rule.'
 sources:
   - eu-reg-261-2004
   - eu-your-europe-air
@@ -52,7 +52,7 @@ The delay that matters for the fixed-sum question is measured at your final dest
 
 ## Fact five: what the airline stated as the cause
 
-Ask for it in writing, and store it as what it is: an assertion by the airline. An airline can argue that the disruption was caused by extraordinary circumstances that could not have been avoided even with all reasonable measures. That argument is assessed by a national enforcement body or a court, not settled by the airline saying it.
+Ask for it in writing. The airline initially assesses the claim and states its position. An airline invoking extraordinary circumstances must establish the relevant circumstances and show that the disruption could not have been avoided even if all reasonable measures had been taken. If disputed, the issue may be considered through the applicable enforcement, ADR, or court process.
 
 It is also not settled by the weather. A storm over the airport is context; it does not establish that your specific disruption was outside the carrier's control, and it says nothing about whether all reasonable measures were taken. Keep the airline's stated cause and the weather apart in your notes, so that neither quietly becomes a determination.
 
@@ -60,19 +60,21 @@ It is also not settled by the weather. A storm over the airport is context; it d
 
 Three different outcomes, and it is worth knowing which one you are chasing.
 
-**Care while you wait** — refreshments, a means of communication, accommodation where an overnight is involved. It is triggered by distance and waiting time, not by fault. {{rule:eu:care.thresholds}}
+**Care while you wait** — refreshments, a means of communication, accommodation where an overnight is involved. It does not depend on fault. {{rule:eu:care.thresholds}} Cancellation and denied-boarding assistance follows the rules for those events.
 
-**A choice after a cancellation** — rerouting now, rerouting later at your convenience, or reimbursement of the fare. Choosing is the least reversible thing you will do.
+**A choice after a cancellation** — rerouting now, rerouting later at your convenience, or reimbursement of the fare. Each choice can change what else remains available. If you choose reimbursement: {{rule:eu:reimbursement.terms}}
 
-**A fixed sum,** where the conditions are met. {{rule:eu:compensation.distanceBands}} {{rule:eu:rerouting.reduction}}
+**A fixed sum,** where the conditions are met. {{rule:eu:compensation.distanceBands}} {{rule:eu:compensation.longHaulDelay}} {{rule:eu:rerouting.reduction}}
 
 ## Which version of the rule applies to you
 
-The rule applied to an event is the one in force on the date of the event. A reform of the EU framework was adopted in 2026 and applies only from October 23, 2027; until then it governs nothing. See [the 2026 EU reform timeline](/guides/eu-2026-reform-timeline/) for the adopted-versus-effective picture. If you read an article that applies the reform to a flight that has already happened, close it.
+The 2026 reform of the EU framework has entered into force but does not apply until October 23, 2027. Until its application date, assess disruptions under the applicable existing rules and any relevant transitional provisions. See [the 2026 EU reform timeline](/guides/eu-2026-reform-timeline/).
 
 ## What you still need to know
 
 If any of the five facts is missing, say which one. An assessment that names its gap is useful; an assessment that guesses is worse than none. The gap most often is the stated cause, and a single written request to the airline is the step that can close it.
+
+DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.
 
 ## What to do now, in order
 
@@ -81,8 +83,8 @@ If any of the five facts is missing, say which one. An assessment that names its
 3. **Write down your actual arrival time at the final destination** while you still remember it.
 4. **Ask for care at the airport,** and keep receipts for whatever you buy yourself.
 5. **Email the airline for its stated reason,** in one sentence, before you do anything else with the claim.
-6. **Make the reroute-or-reimburse choice last,** because it is the one you cannot unmake.
-7. **Escalate to the national enforcement body** of the relevant country if the airline's answer does not match its published position.
+6. **Make the reroute-or-reimburse choice last,** because it can change what else remains available.
+7. **If you dispute the answer, use the route that applies:** the national enforcement body, an ADR body, or a court, depending on the country.
 
 ## Sources
 
@@ -90,6 +92,4 @@ If any of the five facts is missing, say which one. An assessment that names its
 - Your Europe: the EU's own guidance, including the 3-hour arrival delay.
 - Regulation (EU) 2026/2202: the reform dates.
 
-Each source was opened and checked on December 24, 2026.
-
-Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.
+Official sources accessed: December 24, 2026. Legal currency is limited to the dates and versions displayed by those sources. Automated source retrieval does not constitute legal review. No attorney has reviewed this page.

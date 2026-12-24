@@ -190,10 +190,10 @@ export const pages = {
   dataSources: {
     title: 'Flight delay data sources and coverage — DelayPilot',
     description:
-      'See which sources DelayPilot uses for flight disruptions, when they were checked and where coverage ends. No licensed flight data feed is connected.',
+      'See which sources DelayPilot uses for flight disruptions, when they were accessed and where coverage ends. No licensed flight data feed is connected.',
     h1: 'Data sources',
     intro:
-      'DelayPilot prefers a primary source over a summary of one, and records when each source was last checked. Where a source has not been connected, this page says so rather than leaving the impression that it has.',
+      'DelayPilot prefers a primary source over a summary of one, and records when each source was last accessed. Where a source has not been connected, this page says so rather than leaving the impression that it has.',
     sections: {
       today: {
         heading: 'What is connected today',
@@ -209,7 +209,7 @@ export const pages = {
       },
       verification: {
         heading: 'How a regulatory source is handled',
-        body: 'A regulator page is opened, confirmed current, and recorded with the date it was last verified before any rule that depends on it is published. A change in the law is never auto-published from a diff, and a news summary never outranks the regulator.',
+        body: 'A regulator page is opened and recorded with the date it was last accessed. Legal currency is limited to the dates and versions the page itself displays, and automated retrieval is not legal review. A change in the law is never auto-published from a diff, and a news summary never outranks the regulator.',
       },
     },
     /** `DIRECTIVE.md §33`, by name and intended use. */
@@ -267,8 +267,8 @@ export const pages = {
      */
     registryVersionLabel: 'Source registry revision',
     registryVersionNote:
-      'The revision is a version identifier, not a check date. Each article shows when its own sources were last checked.',
-    registryCheckedLabel: 'Sources opened and checked',
+      'The revision is a version identifier, not a check date. Each article shows when its own sources were last accessed.',
+    registryCheckedLabel: 'Sources accessed',
     registryChecked: (verified: number, total: number): string =>
       `${String(verified)} of ${String(total)}. The rest could not be opened, so no rule relies on them.`,
   },
@@ -308,14 +308,14 @@ export const pages = {
   passengerRightsIndex: {
     title: 'Passenger rights — DelayPilot',
     description:
-      'Refund, rebooking, care, and compensation rules by jurisdiction, with the rule version, the effective date, and the official source shown beside every statement.',
+      'Refund, rebooking, care, and compensation rules by jurisdiction, compared by remedy, with links to the official sources and to the pages for the US, the EU, the UK and Canada.',
     h1: 'Passenger rights',
     intro:
       'What may apply after a delay, a cancellation, or a denied boarding depends on where you flew, who operated the flight, how much notice you had, and why it happened. These pages set out each framework on its own terms and link to the regulator that publishes it.',
     jurisdictionsHeading: 'By jurisdiction',
     estimateNote:
-      'Every rights page is an informational explanation of a published rule, not an assessment of your case. An assessment happens against the facts you enter, and it says "may apply" because the airline or the regulator is the one that decides.',
-    disclaimer: disclaimers.rights,
+      'Every rights page is a general explanation of published rules, not an assessment of your case. DelayPilot does not issue binding legal determinations. Airlines initially handle claims; unresolved disputes may proceed through the applicable regulator, ADR process, tribunal, or court, depending on the jurisdiction.',
+    disclaimer: disclaimers.rightsArticle,
   },
 
   /** Shell chrome only. Guide bodies come from `content-editorial-lead`. */
@@ -571,10 +571,12 @@ export const pages = {
     answerFirstLabel: 'The short answer',
     reviewedLabel: 'Reviewed',
     /** Above an article that shows regulatory values; followed by a date and the laws. */
-    ruleValuesLabel: 'Amounts and time limits checked on',
+    ruleValuesLabel: 'Sources for the amounts and time limits accessed on',
+    /** Before the date on which a cited source was last opened. */
+    accessedLabel: 'Accessed',
     sourcesHeading: 'Sources',
     sourcesIntro:
-      'The registry entries this page is built on. Each one is checked against the publisher before any rule that depends on it is published.',
+      'The official sources behind this page, with the date each was last accessed. Accessing a source is not legal review.',
     /**
      * A registry record whose `lastVerifiedAt` is null, rendered where the verified date would be.
      *

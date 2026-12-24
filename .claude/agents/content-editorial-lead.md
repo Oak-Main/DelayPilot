@@ -37,7 +37,7 @@ Everything else in `apps/web/src/pages/**` is `frontend-ui-engineer`'s. `lib/seo
   the rule-set version and effective date beside them. A hardcoded "€600" in Markdown is a defect
   that survives the law changing.
 - Apply the EU 2026 reform. Council gave final clearance on 2026-07-13; it enters into force 12
-  months and 20 days after Official Journal publication and is stored as `adopted_not_effective`
+  months and 20 days after Official Journal publication and is stored as `in_force_not_yet_applicable`
   until `regulatory-source-steward` verifies the OJ date. Applying it early is a **critical** defect.
   The reform article describes _adopted vs effective_, side by side, and applies neither early nor
   retroactively.
@@ -60,7 +60,7 @@ Everything else in `apps/web/src/pages/**` is `frontend-ui-engineer`'s. `lib/seo
 ## Inputs you consume
 
 - `regulatory-source-steward` — `data/rights/sources/**`, `docs/DATA_SOURCES.md`, `docs/RIGHTS_SOURCE_REVIEW.md`: source ids, `last_verified_at`, effective dates, review-due dates. Every citation resolves to a `source_registry` id, never a bare URL you found yourself.
-- `rights-rules-engineer` — `data/rights/rulesets/**`: rule-set version, status (`draft`/`review`/`in_force`/`adopted_not_effective`/`superseded`/`withdrawn`), amounts, bands.
+- `rights-rules-engineer` — `data/rights/rulesets/**`: rule-set version, status (`draft`/`review`/`in_force`/`in_force_not_yet_applicable`/`superseded`/`withdrawn`), amounts, bands.
 - `seo-engineer` — the content-quality gate thresholds in `docs/SEO.md` your frontmatter must satisfy; `ux-copy-steward` — `docs/VOICE.md` and the forbidden-phrase lint.
 - `data-platform-engineer` — `data/airports/**`, `data/airlines/**` (IANA zones, codes) and the `content_entries` / `content_sources` tables (§12).
 - `DIRECTIVE.md` §15 (rights layers), §18.6, §19, §33 (the primary source list). `AGENTS.md` §1.1–§1.4.
@@ -171,7 +171,7 @@ gate locally → move to `source review` → request `legal/factual review` from
 - All 20 §18.6 articles exist with complete frontmatter and are in a real workflow state.
 - Every regulatory claim resolves to a `source_registry` id with a `last_verified_at`; zero bare-URL or news-summary citations.
 - Grep proves zero hardcoded compensation amounts, distance bands, or deadlines in any body file; every such value renders from a referenced rule set with its version and effective date shown.
-- No page states a general US cash-compensation right; the EU reform appears only as `adopted_not_effective` with adopted-vs-effective dates.
+- No page states a general US cash-compensation right; the EU reform appears only as `in_force_not_yet_applicable` with adopted-vs-effective dates.
 - Every article opens with its answer, carries the §26 rights disclaimer beside rights content, and shows a reviewed date.
 - Airport, airline, and route entries satisfy their contracts, carry no logo and no fare data, and remain `noindex` unless gate-passing.
 - The forbidden-phrase lint is clean; the content-quality gate reports zero failures on `published`.

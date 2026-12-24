@@ -2,7 +2,7 @@
  * The required disclaimers. Owner: `ux-copy-steward`.
  *
  * FIXED TEXT. Every string below is transcribed byte for byte from `DIRECTIVE.md` — `§26` for the
- * five result disclaimers, `§3.4` for the footer independence disclaimer, `§20` for the affiliate
+ * result and article disclaimers, `§3.4` for the footer independence disclaimer, `§20` for the affiliate
  * module block. None of them is a draft, none is tunable for tone, and no caller may override one
  * or substitute a shorter version because it fits better. `copy.test.ts` re-reads `DIRECTIVE.md` at
  * test time and fails the build on a single changed character, in either direction.
@@ -20,7 +20,7 @@
  */
 
 /**
- * The seven fixed sentences. Private, because `DisclaimerKey` is derived from it: the exported
+ * The nine fixed texts. Private, because `DisclaimerKey` is derived from it: the exported
  * `disclaimers` object also carries the accessible names below, and a key set that mixed sentences
  * with labels would let `disclaimerPlacement` claim a surface for something that is not a
  * disclaimer.
@@ -44,9 +44,17 @@ const sentences = {
   connection:
     'Walking, security, immigration, baggage, gate-close rules, and airline assistance can change the outcome.',
 
-  /** `DIRECTIVE.md §26` Rights, verbatim. */
+  /** `DIRECTIVE.md §26` Rights, verbatim. The compact notice inside every result card. */
   rights:
-    "Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.",
+    'Automated informational result based on the inputs and rule-set version shown. Not a binding determination, guarantee of payment, or substitute for legal advice. Missing or inaccurate facts, exceptions, and overlapping legal frameworks may change the result. Review the identified uncertainties and official sources before making a decision.',
+
+  /** `DIRECTIVE.md §26` Rights article, verbatim. The full notice on pages that explain rules. */
+  rightsArticle:
+    'DelayPilot is an independent information service, not a law firm, airline, or government agency. This page provides general information about selected passenger-rights rules as of the source-check date shown. It is not legal advice or an assessment of your individual circumstances, and using it does not create an attorney-client relationship. Coverage and available remedies depend on the complete facts and applicable law. Airlines initially handle claims; unresolved disputes may require the applicable regulator, ADR process, tribunal, or court. Confirm important choices and deadlines using the linked official sources or qualified counsel.',
+
+  /** `DIRECTIVE.md §26` Rights notice, verbatim. The short notice near the top of every article. */
+  rightsNotice:
+    'General information, not legal advice or an assessment of your trip. DelayPilot is independent and is not a law firm, an airline, or a government agency. No attorney has reviewed this page.',
 
   /** `DIRECTIVE.md §26` Affiliate, verbatim. The short form, for a single link. */
   affiliate:
@@ -87,7 +95,7 @@ export type NotedDisclaimerKey = Extract<
  * They are NOT headings and are not rendered visually: the visible context is the panel the note
  * sits in, and a visible duplicate of a heading is noise for everyone else.
  *
- * Four, not seven. The independence disclaimer is footer content in the `contentinfo` landmark,
+ * Not every text has one. The independence disclaimer is footer content in the `contentinfo` landmark,
  * which is already named; the two affiliate strings render inside an affiliate module, which is
  * named by its own heading, and no such module ships in this release.
  */
@@ -99,7 +107,7 @@ const labels: Readonly<Record<NotedDisclaimerKey, string>> = {
 }
 
 /**
- * The disclaimers as callers consume them: the seven fixed sentences, plus `labels`.
+ * The disclaimers as callers consume them: the nine fixed texts, plus `labels`.
  *
  * `labels` is the only member that is not a `DIRECTIVE.md` sentence. Everything else here is fixed
  * text and `copy.test.ts` holds the two key sets apart.
@@ -128,7 +136,13 @@ export const disclaimerPlacement: Readonly<Record<DisclaimerKey, readonly string
     'connection cockpit, next to slack and the transfer components',
     'connection-risk explainer',
   ],
-  rights: ['every rights card', 'every rights explainer', 'the evidence packet'],
+  rights: ['every rights card', 'the evidence packet'],
+  rightsArticle: [
+    'beside the framework comparison table',
+    'before the action checklist of every rights page and guide',
+    'beside the homepage rights summaries',
+  ],
+  rightsNotice: ['near the top of every article'],
   affiliate: ['a single affiliate link outside a module'],
   affiliateModule: ['inside every affiliate module, above the links'],
 }

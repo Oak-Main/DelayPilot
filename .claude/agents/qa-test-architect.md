@@ -92,7 +92,7 @@ rather than offsets (`AGENTS.md §3.3`).
 **Suite 2 — property (fast-check, seed recorded in each spec).** Ten invariants: (1) Haversine symmetric,
 non-negative, ~0 at a point; (2) a rule set outside its effective window can never activate — generate arbitrary event
 instants against `effective_from`/`effective_to` pairs and assert no rule fires outside `[from, to)`; (3) a future
-rule can never apply to an earlier event, including every `adopted_not_effective` set such as the EU 2026 reform; (4)
+rule can never apply to an earlier event, including every `in_force_not_yet_applicable` set such as the EU 2026 reform; (4)
 `W' > W ⇒ P_miss(W') ≤ P_miss(W)`; (5) `T' > T ⇒ P_miss(T') ≥ P_miss(T)`; (6) every emitted probability stays in
 `[0,1]`; (7) every confidence stays in `[0,100]` and is never labelled a statistical confidence interval; (8) N
 duplicate alert events inside the dedupe window yield exactly one `notification_deliveries` row; (9) the AES-GCM

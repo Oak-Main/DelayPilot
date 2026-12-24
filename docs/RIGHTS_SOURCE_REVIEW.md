@@ -572,3 +572,27 @@ part. The values are in `data/rights/values/reference-values.json`. Provisions r
 - FAA Order JO 7210.3, chapter 18, and the Aviation Weather Center help page.
 
 `guides/family-monitoring-without-sharing-a-password` stays a draft, because the feature does not exist.
+
+## December 24, 2026 – Wording review requested by the owner
+
+The owner supplied an issue-spotting and drafting review of the five rights pages. It says it is not an
+attorney's opinion, and no attorney has reviewed the site. Claude compared each proposed correction with
+the official text before applying it. No contradiction was found. Provisions reread:
+
+- 14 CFR 260.6(a)(2) and 260.7: refunds when a passenger does not respond; no deemed acceptance of vouchers.
+  260.1 to 260.3: covered flights and merchant of record. 260.11: contract terms cannot be inconsistent.
+- 14 CFR 250.1 and 250.5: fare definition and the "more than one hour but less than two (four) hours" bands.
+  The simplified tables in 250.9 say "over". Aviation counsel should confirm the exact boundary.
+- 91 FR 41556: an extension of earlier enforcement discretion, dated July 7, 2026.
+- DOT dashboard: airlines must adhere to their customer service plans and DOT will hold them accountable.
+- Your Europe: €300 for 3 to under 4 hours on flights over 3,500 km between the EU and a non-EU country.
+- UK Regulation 261/2004, Articles 5(3), 6(3) to 6(4), 7, 8(1)(a) and 12: proof of extraordinary
+  circumstances, seven-day reimbursement, and further compensation with deduction.
+- CAA delays page: airline first, then ADR after a final response or more than eight weeks, otherwise PACT.
+- APPR sections 17, 18, 18.2, 19 and the CTA rebooking page: carrier-size differences, refund choice, return
+  to the point of origin, the 30-day periods and the sum with a refund under subsection 17(2).
+
+Status name: `adopted_not_effective` is now `in_force_not_yet_applicable`. Older documents keep the old name.
+
+Left to counsel: California unauthorized-practice review of the assessment engine before it is offered,
+terms and liability wording, the UK wording on the Montreal Convention, and the denied-boarding boundary.

@@ -113,7 +113,7 @@ could not run is **Not run**, and the row it supports cannot score full points.
    "guaranteed compensation", "legally entitled", "approved claim", "we will win", "the airline must pay",
    "guaranteed connection", "your flight will be cancelled". Verify rights statuses are only `likely_applies`,
    `may_apply`, `not_indicated`, `cannot_determine`, `future_rule_not_active`. Verify the EU 2026 reform is stored
-   `adopted_not_effective` and cannot activate — applying it early is a **critical** defect — and that the DOT
+   `in_force_not_yet_applicable` and cannot activate — applying it early is a **critical** defect — and that the DOT
    July 2026 discretion is modelled as enforcement guidance, not repeal. Verify a provider's disruption reason
    renders as _airline-stated_ or _provider-stated_, never as a determination, and that nearby weather is never
    converted into an extraordinary circumstance. Spot-check the bands: EU €250/€400/€600 with the 50 % rerouting
