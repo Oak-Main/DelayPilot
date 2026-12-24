@@ -9,6 +9,9 @@
  *     request came from. In the EU, EEA, UK and Switzerland, and wherever the country is unknown,
  *     the visitor is asked first. Everywhere else Analytics loads as before.
  *
+ * The question is one short line per paragraph on purpose: a wrapped line sits over different page
+ * content than the line above it, and the axe contrast rule then cannot decide.
+ *
  * The answer is kept in this browser under `dp-analytics`. Every visitor gets an "Analytics choice"
  * button in the footer to change it; saying no also deletes the `_ga` cookies already set.
  *
@@ -81,20 +84,25 @@ const SOURCE = `(function () {
     return el;
   }
 
+  function line(words) {
+    var el = document.createElement("p");
+    el.textContent = words;
+    return el;
+  }
+
   function ask(focus) {
     if (!box) {
       box = document.createElement("section");
       box.className = "dpx-consent";
       box.setAttribute("aria-label", "Analytics choice");
-      var text = document.createElement("p");
-      text.textContent = "May we count your visit? Google Analytics shows us which pages help. It sets cookies, and sends nothing to Google unless you allow it.";
+      var text = line("May Google Analytics count this visit?");
+      var note = line("It sets cookies only if you allow it.");
       var link = document.createElement("a");
       link.href = "/privacy/";
       link.textContent = "Privacy";
-      text.append(" ", link);
       var row = document.createElement("div");
-      row.append(button("Allow", "yes"), button("No thanks", "no"));
-      box.append(text, row);
+      row.append(button("Allow", "yes"), button("No thanks", "no"), link);
+      box.append(text, note, row);
       document.querySelector("header").before(box);
     }
     if (focus) box.querySelector("button").focus();
