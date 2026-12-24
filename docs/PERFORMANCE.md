@@ -706,3 +706,10 @@ The homepage document went from about 34 KB to 18,131 B gz when the demonstratio
 the long explainers left it. `/demo/` is a new route class at 13,940 B gz. The homepage ceilings came
 down to match, the script-file ceiling went from 5 to 4 (3 measured), and no global byte ceiling was
 raised: documents total 187,450 B of 188,822 B.
+
+## 2026-12-24: the analytics question
+
+`/ga4.js` grew to 1,406 B gz because it now decides whether to ask before it loads Google's script.
+Three ceilings rose for it, each to the measurement plus a few percent: all scripts 2,700 B, largest
+script 1,500 B, and the tool pages' critical path 55,600 B. Google's own loader is no longer in the
+HTML, so a European or UK page view that has not agreed makes no Google request at all.

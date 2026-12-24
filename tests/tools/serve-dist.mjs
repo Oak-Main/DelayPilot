@@ -131,6 +131,12 @@ export function startServer(options = {}) {
 
   const server = createServer((req, res) => {
     const url = new URL(req.url ?? '/', 'http://localhost')
+    /* Cloudflare answers this on the live site; `/ga4.js` reads the country from it. */
+    if (url.pathname === '/cdn-cgi/trace') {
+      res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' })
+      res.end('loc=US\n')
+      return
+    }
     const path = decodeURIComponent(url.pathname)
     let file = join(dist, path)
     if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html')

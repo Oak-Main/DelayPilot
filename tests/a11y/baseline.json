@@ -56,8 +56,22 @@
       "status-pill": 0,
       "hidden-attribute": 4
     },
+    "/privacy/ [analytics choice]": {
+      "state-container-elements": 6,
+      "progressbar": 0,
+      "progressbar-readout": 0,
+      "table": 0,
+      "th": 0,
+      "aria-busy": 0,
+      "live-candidate": 0,
+      "dl-row": 0,
+      "dl-named-value": 0,
+      "dt-label-word": 0,
+      "status-pill": 0,
+      "hidden-attribute": 4
+    },
     "/": {
-      "body-elements": 381,
+      "body-elements": 383,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -71,7 +85,7 @@
       "hidden-attribute": 4
     },
     "/404.html": {
-      "body-elements": 162,
+      "body-elements": 164,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -85,7 +99,7 @@
       "hidden-attribute": 4
     },
     "/about/": {
-      "body-elements": 178,
+      "body-elements": 180,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -99,7 +113,7 @@
       "hidden-attribute": 4
     },
     "/advertising-policy/": {
-      "body-elements": 218,
+      "body-elements": 220,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -113,7 +127,7 @@
       "hidden-attribute": 4
     },
     "/affiliate-disclosure/": {
-      "body-elements": 211,
+      "body-elements": 213,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -127,7 +141,7 @@
       "hidden-attribute": 4
     },
     "/connection-risk/": {
-      "body-elements": 668,
+      "body-elements": 670,
       "progressbar": 3,
       "progressbar-readout": 3,
       "table": 3,
@@ -141,7 +155,7 @@
       "hidden-attribute": 4
     },
     "/data-sources/": {
-      "body-elements": 299,
+      "body-elements": 301,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 1,
@@ -155,7 +169,7 @@
       "hidden-attribute": 4
     },
     "/delay-risk/": {
-      "body-elements": 260,
+      "body-elements": 262,
       "progressbar": 1,
       "progressbar-readout": 1,
       "table": 0,
@@ -169,7 +183,7 @@
       "hidden-attribute": 4
     },
     "/demo/": {
-      "body-elements": 1372,
+      "body-elements": 1374,
       "progressbar": 2,
       "progressbar-readout": 2,
       "table": 2,
@@ -183,7 +197,7 @@
       "hidden-attribute": 4
     },
     "/editorial-policy/": {
-      "body-elements": 281,
+      "body-elements": 283,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -197,7 +211,7 @@
       "hidden-attribute": 4
     },
     "/flight-status/": {
-      "body-elements": 721,
+      "body-elements": 723,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -211,7 +225,7 @@
       "hidden-attribute": 4
     },
     "/guides/": {
-      "body-elements": 208,
+      "body-elements": 210,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -225,7 +239,7 @@
       "hidden-attribute": 5
     },
     "/guides/controllable-vs-uncontrollable-us-disruption/": {
-      "body-elements": 214,
+      "body-elements": 216,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -239,7 +253,7 @@
       "hidden-attribute": 4
     },
     "/guides/data-freshness-and-provider-limits/": {
-      "body-elements": 255,
+      "body-elements": 257,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 1,
@@ -253,7 +267,7 @@
       "hidden-attribute": 4
     },
     "/guides/holiday-weather-waivers-2026-12-22/": {
-      "body-elements": 274,
+      "body-elements": 276,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -267,7 +281,7 @@
       "hidden-attribute": 5
     },
     "/guides/how-delaypilot-estimates-connection-risk/": {
-      "body-elements": 229,
+      "body-elements": 231,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -281,7 +295,7 @@
       "hidden-attribute": 4
     },
     "/guides/how-delaypilot-estimates-disruption-risk/": {
-      "body-elements": 240,
+      "body-elements": 242,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -295,7 +309,7 @@
       "hidden-attribute": 4
     },
     "/guides/minimum-connection-time-vs-realistic-connection/": {
-      "body-elements": 209,
+      "body-elements": 211,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -309,7 +323,7 @@
       "hidden-attribute": 4
     },
     "/guides/saving-receipts-and-evidence/": {
-      "body-elements": 217,
+      "body-elements": 219,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -323,7 +337,7 @@
       "hidden-attribute": 4
     },
     "/guides/seattle-weather-waivers-2026-12-21/": {
-      "body-elements": 214,
+      "body-elements": 216,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -337,7 +351,7 @@
       "hidden-attribute": 4
     },
     "/methodology/": {
-      "body-elements": 311,
+      "body-elements": 313,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -351,7 +365,7 @@
       "hidden-attribute": 4
     },
     "/passenger-rights/": {
-      "body-elements": 332,
+      "body-elements": 334,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 2,
@@ -365,7 +379,7 @@
       "hidden-attribute": 4
     },
     "/privacy/": {
-      "body-elements": 239,
+      "body-elements": 245,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,
@@ -379,7 +393,7 @@
       "hidden-attribute": 4
     },
     "/terms/": {
-      "body-elements": 204,
+      "body-elements": 206,
       "progressbar": 0,
       "progressbar-readout": 0,
       "table": 0,

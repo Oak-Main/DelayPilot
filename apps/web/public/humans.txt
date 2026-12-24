@@ -29,8 +29,9 @@ this file credits the work, and no private individual is identified anywhere on 
   Typeface: Geist Sans, self-hosted, two weights
   Language: English
   Doctype: HTML5
-  Last update: 2026-09-20
+  Last update: 2026-12-24
 
-  Google Analytics 4 measures aggregate traffic (Google sets _ga cookies); Cloudflare Web
+  Google Analytics 4 measures aggregate traffic (Google sets _ga cookies; visitors in the EEA,
+  the UK and Switzerland are asked first). Cloudflare Web
   Analytics counts page views without cookies. No other third-party scripts, no tracking pixels.
-  The only value DelayPilot itself stores in a browser is the theme you chose.
+  The only value DelayPilot itself stores in a browser is the theme and the analytics answer you chose.

@@ -81,6 +81,15 @@ export const HIDDEN_STATES = [
       await page.locator('[data-buffer] input').last().fill('45')
     },
   },
+  {
+    id: 'analytics choice',
+    route: '/privacy/',
+    container: '.dpx-consent',
+    async drive(page) {
+      await page.locator('.dpx-footer__button').click()
+      await page.locator('.dpx-consent').waitFor({ state: 'visible' })
+    },
+  },
 ]
 
 /**

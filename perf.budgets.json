@@ -54,18 +54,18 @@
       "why": "Measured 3 on 2026-12-24: /theme-init.js, /ga4.js and the bundled header module, which carries the theme control and the calculator. The lookup form's module left with the form. A fifth script is a decision, not an accident."
     },
     "scriptWireBytesTotal": {
-      "budget": 2400,
+      "budget": 2700,
       "comparison": "max",
       "unit": "byte",
       "owner": "frontend-ui-engineer",
-      "why": "Measured 2050 B gz across all four scripts. 17% headroom — enough for the lookup reducer to grow a state, not enough to hide a library."
+      "why": "Measured 2554 B gz on 2026-12-24, when /ga4.js began asking European and UK visitors before Analytics loads (DP-7). Deliberate raise from 2400."
     },
     "largestScriptWireBytes": {
-      "budget": 1200,
+      "budget": 1500,
       "comparison": "max",
       "unit": "byte",
       "owner": "frontend-ui-engineer",
-      "why": "Measured 944 B gz (the lookup form's combobox reducer). 27% headroom. Catches a single script swelling even when the total is masked by another shrinking."
+      "why": "Measured 1406 B gz (/ga4.js) on 2026-12-24, when /ga4.js began asking European and UK visitors before Analytics loads (DP-7). Deliberate raise from 1200."
     },
     "stylesheetFileCount": {
       "budget": 1,
@@ -235,10 +235,10 @@
           "why": "Measured worst case 7266 B gz (/connection-risk/). 23.9% headroom — the widest in the manifest, because these are the routes that gain real result states first."
         },
         "criticalPathWireBytes": {
-          "budget": 55000,
+          "budget": 55600,
           "comparison": "max",
           "unit": "byte",
-          "why": "Measured worst case 52448 B gz. Shared and fixed: 45182 B."
+          "why": "Measured worst case 55105 B gz (/flight-status/) on 2026-12-24, when /ga4.js began asking European and UK visitors before Analytics loads (DP-7). Deliberate raise from 55000."
         },
         "totalRouteWireBytes": {
           "budget": 58000,
