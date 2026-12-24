@@ -1439,7 +1439,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Both notices, waiver conditions."
         },
         {
@@ -1459,17 +1459,17 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "U.S. East Coast notice."
         },
         {
-          "claim": "Delta Northeast and Mid-Atlantic: listed airports, travel December 23–24, issued by December 21, change and new departure by December 27.",
+          "claim": "Delta Northeast and Mid-Atlantic: listed airports, travel December 23–25, issued by December 24, change and new departure by December 29.",
           "sourceId": "delta-northeast-weather-2026-12-22",
           "evidenceClass": "primary",
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Affected cities, dates, terms."
         },
         {
@@ -1479,7 +1479,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Affected cities, dates, terms."
         },
         {
@@ -1489,7 +1489,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Manage Your Trip; Terms and Conditions."
         },
         {
@@ -1499,7 +1499,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "East Coast storm fee waiver."
         },
         {
@@ -1509,7 +1509,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Rebooking eligibility in each section."
         },
         {
@@ -1519,7 +1519,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Refund eligibility in each section."
         },
         {
@@ -1529,7 +1529,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Florida weather fee waiver."
         },
         {
@@ -1539,7 +1539,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Original travel dates, airports affected and purchase cutoff in each table."
         },
         {
@@ -1549,7 +1549,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "lastVerifiedAt": "2026-12-24T18:54:04Z",
           "provision": "Flight options in each section."
         },
         {

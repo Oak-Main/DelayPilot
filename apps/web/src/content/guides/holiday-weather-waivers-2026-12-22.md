@@ -1,10 +1,10 @@
 ---
 title: 'Holiday weather waivers: five airlines, December 24, 2026'
-description: 'American, Delta, JetBlue, Southwest and United weather waivers for December 22–24, 2026: airports, travel dates, ticket cutoffs and rebooking deadlines.'
+description: 'American, Delta, JetBlue, Southwest and United weather waivers for December 22–25, 2026: airports, travel dates, ticket cutoffs and rebooking deadlines.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'American, Delta, JetBlue, Southwest and United list weather waivers for trips between December 22 and 24, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s East Coast changes must be booked by December 24, and United’s replacement flight must depart by December 25. Air Canada has a separate offer, not tied to weather, for some Toronto and Montréal connections. Match your original ticket to the carrier’s terms before changing anything.'
+answerFirst: 'American, Delta, JetBlue, Southwest and United list weather waivers for trips between December 22 and 25, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s East Coast changes must be booked by December 24, and United’s replacement flight must depart by December 25. Air Canada has a separate offer, not tied to weather, for some Toronto and Montréal connections. Match your original ticket to the carrier’s terms before changing anything.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
@@ -15,7 +15,7 @@ sources:
   - air-canada-nonstop-2026-12-22
 reviewedAt: '2026-12-24'
 nextReviewDue: '2027-01-20'
-travelDatesEnd: '2026-12-24'
+travelDatesEnd: '2026-12-25'
 indexable: false
 author: content-editorial-lead
 topics:
@@ -45,15 +45,25 @@ An earlier Dallas-Fort Worth notice covered travel on December 22, with changes 
 
 ## Delta Air Lines
 
-Delta publishes two separate airport lists. Both cover travel to, from or through the airport on **December 23–24, 2026**, on tickets issued on or before **December 21, 2026**. Change the flight and begin the new trip on or before **December 27, 2026**. Delta waives the fare difference for the same cabin within that window, but a difference may apply if the original booking class is not available, or if you change the origin or destination. Voluntary cancellation is listed as an eCredit for future travel. The notices give dates without a cutoff hour or time zone.
+Delta publishes two separate airport lists, with different dates. Both cover travel to, from or through the listed airport. Delta waives the fare difference for the same cabin within that window, but a difference may apply if the original booking class is not available, or if you change the origin or destination. Canceling by choice gives a credit toward a later Delta ticket, not a refund. The notices give dates without a cutoff hour or time zone.
 
 ### Northeast and Mid-Atlantic
 
-ALB, BDL, BOS, BUF, BWI, CLT, DCA, EWR, FAY, GSO, HPN, IAD, JFK, LGA, MDT, ORF, PHL, PVD, PWM, RDU, RIC, ROA, ROC, YYZ.
+Delta has extended this notice since our first reading.
+
+- **Original travel:** December 23–25, 2026.
+- **Ticket issued by:** December 24, 2026.
+- **Change the flight and begin the new trip by:** December 29, 2026.
+
+**Airports:** ALB, BDL, BOS, BUF, BWI, CLT, DCA, EWR, FAY, GSO, HPN, IAD, JFK, LGA, MDT, ORF, PHL, PVD, PWM, RDU, RIC, ROA, ROC, YYZ.
 
 ### Southeast and Midwest
 
-AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, HSV, IAH, ICT, INL, JAN, JAX, LFT, LIT, MCI, MEM, MLU, MSP, MSY, MYR, OKC, OMA, RST, SAV, SHV, TLH, TUL.
+- **Original travel:** December 23–24, 2026.
+- **Ticket issued by:** December 21, 2026.
+- **Change the flight and begin the new trip by:** December 27, 2026.
+
+**Airports:** AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, HSV, IAH, ICT, INL, JAN, JAX, LFT, LIT, MCI, MEM, MLU, MSP, MSY, MYR, OKC, OMA, RST, SAV, SHV, TLH, TUL.
 
 ## JetBlue
 
