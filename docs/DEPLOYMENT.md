@@ -44,6 +44,13 @@ Two consequences follow, and both are easy to forget:
 
 ### 1.1 What has to be green before anything deploys
 
+**Vercel publishes every merge to `main`, so the gate is the merge.** The `main` branch rule requires
+two checks from `ci.yml` and `aeo-gate.yml`, by name: "Verify (11 of the 18 DIRECTIVE.md §23 checks)"
+and "AEO Markdown Mirrors & Build Linter". Renaming either job means updating the rule.
+
+**The Cloudflare workflow is not in use and runs only by hand.** It needs a typed confirmation as well
+as both secrets, because its first run moves the domain.
+
 `.github/workflows/deploy.yml` is two jobs. `guard` reads whether `CLOUDFLARE_API_TOKEN` and
 `CLOUDFLARE_ACCOUNT_ID` exist; `deploy` runs only when both do, so an unarmed repository **skips**
 rather than fails — a missing credential is a pending setup task, not a broken pipeline.

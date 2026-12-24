@@ -48,6 +48,7 @@ import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 
 import { COMMITTED_ORIGIN, normalizeSiteUrl } from '../../apps/web/src/lib/seo/site-url.mjs'
+import { expectedSitemap } from './conditional-sitemap.mjs'
 import { validateSchemaNode, visibleTextClaims } from '../../apps/web/src/lib/seo/schema-policy.mjs'
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -215,6 +216,9 @@ export async function collectSite({ dist = DIST, publicDir = PUBLIC, env = proce
       built: readIfPresent(join(dist, name)),
     }
   }
+
+  const sitemap = rootFiles['sitemap.xml']
+  if (sitemap.source !== undefined) sitemap.source = expectedSitemap(sitemap.source, dist)
 
   return {
     configuredOrigin: configured.ok ? configured.origin : undefined,
