@@ -68,7 +68,7 @@ Three different outcomes, and it is worth knowing which one you are chasing.
 
 ## Which version of the rule applies to you
 
-The rule applied to an event is the one in force on the date of the event. A reform of the EU framework was adopted in 2026 and has not reached its effective date; DelayPilot stores it as adopted and not effective, shows it beside the current rule, and applies it to nothing. See [the 2026 EU reform timeline](/guides/eu-2026-reform-timeline/) for the adopted-versus-effective picture. If you read an article that applies the reform to a flight that has already happened, close it.
+The rule applied to an event is the one in force on the date of the event. A reform of the EU framework was adopted in 2026 and applies only from October 23, 2027; DelayPilot stores it as adopted and not effective, shows it beside the current rule, and applies it to nothing. See [the 2026 EU reform timeline](/guides/eu-2026-reform-timeline/) for the adopted-versus-effective picture. If you read an article that applies the reform to a flight that has already happened, close it.
 
 ## What you still need to know
 

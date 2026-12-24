@@ -164,7 +164,7 @@ export const pages = {
       },
       futureRules: {
         heading: 'Adopted is not the same as effective',
-        body: 'A reform that has been adopted but has not entered into force is modeled separately, with its status and its effective date, and is never applied to an event before that date. Enforcement guidance from a regulator is modeled as guidance and never as a repeal.',
+        body: 'A reform that has been adopted but does not apply yet is modeled separately, with its status and the date it starts to apply, and is never applied to an event before that date. Enforcement guidance from a regulator is modeled as guidance and never as a repeal.',
       },
       demo: {
         heading: 'Demo mode',
@@ -256,22 +256,15 @@ export const pages = {
      * explained nothing. A reader cannot tell a revision identifier from a verification date by
      * looking at it, and on this page the wrong guess is the flattering one: "checked on that day".
      *
-     * So the label says REVISION, and `registryVersionNote` says outright that it is not a date on
-     * which anything was checked. Every record in this build has a null `lastVerifiedAt`
-     * (`pages.article.notYetVerified`), which makes the distinction load-bearing rather than
-     * pedantic.
-     *
-     * AND THE NOTE SAYS THAT, RATHER THAN DESCRIBING A RENDERING THAT DOES NOT EXIST. It closed
-     * with "each source carries its own verified date, or says that it has none" — read as a claim
-     * about the eight entries listed directly above it, which carry a name and a use and nothing
-     * else. A sentence that tells a reader a verification date is on the page when it is not is the
-     * same overclaim as the token it was written to correct, one paragraph further down. The
-     * re-check found it in the built page; the note now states the deployment's real position, and
-     * if a record is ever verified this sentence changes with `data/rights/sources/registry.json`.
+     * So the label says REVISION, and `registryVersionNote` says it is not a check date. The number
+     * of sources checked is counted from the registry (`registryCounts`), never typed here.
      */
     registryVersionLabel: 'Source registry revision',
     registryVersionNote:
-      'The revision of the registry this page is built from. It is a version identifier, not a date on which a source was checked: no record in this build has been re-verified against its publisher, so no source here carries a verified date, and every rights card and article that cites one says so beside the citation.',
+      'The revision is a version identifier, not a check date. Each article shows when its own sources were last checked.',
+    registryCheckedLabel: 'Sources opened and checked',
+    registryChecked: (verified: number, total: number): string =>
+      `${String(verified)} of ${String(total)}. The rest could not be opened, so no rule relies on them.`,
   },
 
   about: {
@@ -576,6 +569,11 @@ export const pages = {
      * does not apologize for the gap and does not promise when it will close.
      */
     notYetVerified: 'Not yet verified against the publisher',
+
+    /** A dated advisory whose travel dates have passed (`components/advisory.ts`). */
+    advisoryEndedLabel: 'Expired: these travel dates have passed',
+    advisoryEndedBody:
+      'This page is kept as a record. Do not use it to plan a new trip. If you still hold a ticket covered here, a rebooking window may have run later than the travel dates, so check the notice on the airline’s own site.',
     /**
      * `internalRefs` are this repository's own documents — `DIRECTIVE.md §15.2`, `AGENTS.md §1.3`.
      * They get their own heading because listing them under "Sources" beside a regulator would

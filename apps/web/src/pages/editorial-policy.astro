@@ -42,12 +42,7 @@
  * build when one reaches a rendered page (AGENTS.md §1.6). A public policy page does not need the
  * internal spelling to explain the rule, and printing it would trip the check that enforces it.
  *
- * CURRENT-STATE CLAIMS VERIFIED against the repository this session: every one of the 27 records in
- * data/rights/sources/registry.json carries `status: "unreachable"` and `lastVerifiedAt: null`,
- * with `verifiedSourceCount: 0` and the publication gate `closed`; apps/web/dist/sitemap.xml lists
- * thirteen route shells and policy pages and no article; the five served guides and
- * /passenger-rights/ carry `<meta name="robots" content="noindex">` and the visible line
- * "Editorial status: awaiting final review".
+ * CURRENT-STATE CLAIMS are counted at build time from the content collections and the source registry.
  *
  * The `/terms/` cross-link near the foot of this page names that document by its title, "Terms of
  * use", not by the footer's nav label "Terms" (`nav.footer.links['/terms/']`). Two registers, both
@@ -64,7 +59,9 @@ import PageHeader from '../components/PageHeader.astro'
  */
 import { nav } from '../lib/copy/nav.ts'
 import { pages } from '../lib/copy/pages.ts'
+import { getCollection } from 'astro:content'
 import { contactEmail } from '../components/routes.ts'
+import { registryCounts } from '../components/source-registry.ts'
 
 const title = 'Editorial policy — DelayPilot'
 const description =
@@ -74,7 +71,13 @@ const intro =
   'Every DelayPilot article moves through seven states, and only one of them reaches a search engine. The states exist to stop a fluent, plausible sentence from becoming a published fact.'
 
 /** The reviewed date. BaseLayout renders it; this page does not print a second copy. */
-const REVIEWED_AT = '2026-09-12'
+const REVIEWED_AT = '2026-12-24'
+
+const guideEntries = await getCollection('guides')
+const rightsEntries = await getCollection('passengerRights')
+const entries = [...guideEntries, ...rightsEntries]
+const countWith = (status: string): number =>
+  entries.filter((entry) => entry.data.status === status).length
 
 /**
  * DIRECTIVE.md §18.6 and docs/EDITORIAL_POLICY.md §2, in order.
@@ -320,10 +323,10 @@ const workflow = [
             from the rule set. Extraordinary circumstances is an airline's assertion, subject to determination.
           </li>
           <li>
-            <strong>The 2026 EU reform.</strong> Held as adopted and not yet effective until the official
-            publication date and the computed effective date are verified. It is described side by side
-            with the rule in force and applied to nothing — not early, not retroactively. Applying it
-            early is treated as a critical defect.
+            <strong>The 2026 EU reform.</strong> Regulation (EU) 2026/2202 applies from October 23, 2027.
+            Until then it is held as adopted and not yet effective. It is described side by side with
+            the rule in force and applied to nothing — not early, not retroactively. Applying it early
+            is treated as a critical defect.
           </li>
           <li>
             <strong>United Kingdom.</strong> Written from the UK regulator's own guidance, as a framework
@@ -486,37 +489,17 @@ const workflow = [
         <h2>Where the content stands today</h2>
 
         <p>
-          Twenty-five entries exist — twenty guides and five passenger-rights explainers. Eighteen
-          of them are held at source review for one checkable reason: <strong
-            >not one primary source has been opened.</strong
-          > The source registry holds twenty-seven records, every one of them marked unreachable with
-          no verification date, because every attempt to fetch a regulator page was refused by the network
-          policy of the environment this site is built in. Its publication gate is closed, no rule set
-          exists or can come into force, and nothing that depends on a rule value may be published.
+          {entries.length} entries exist: {guideEntries.length} guides and {rightsEntries.length} passenger-rights
+          explainers. {countWith('published')} are published, {countWith('source_review')} are held at
+          source review, and {countWith('draft')} is a draft because it describes a feature that does
+          not exist yet.
         </p>
 
         <p>
-          Six entries have reached publishable. Every one of them makes no claim about any
-          regulator's text — they explain how DelayPilot itself estimates risk, assesses a
-          connection, labels freshness, and reaches a rights status — which is why they clear source
-          review with no external citations at all. They are served, marked not to be indexed, and
-          carry the line that says they are awaiting a final human read.
-        </p>
-
-        <p>
-          One entry stays at draft because it describes a feature that does not exist yet.
-          Describing an unbuilt feature as though it were built is the defect the draft state is
-          for.
-        </p>
-
-        <p>
-          The consequence is visible rather than hidden: no article has reached published, no
-          article appears in the sitemap, and no rule set is in force. What unblocks it is external
-          — the environment has to allow outbound access to the regulator hosts, or the verification
-          has to run somewhere that already does. Then each source is opened and verified, each
-          mapped claim is confirmed or rejected, the rule sets are published, and the entries move
-          through the remaining states in the order above. Nothing in the writing needs to change
-          for that to happen; the claim map is already the work order.
+          The source registry holds {registryCounts.total} sources, and {registryCounts.verified} of them
+          have been opened and checked. The entries at source review wait for each claim to be confirmed
+          against its source, and for the versioned rule sets that would supply exact thresholds and deadlines.
+          No rule set is in force, so DelayPilot does not assess an individual trip.
         </p>
 
         <h2>{pages.policy.relatedHeading}</h2>

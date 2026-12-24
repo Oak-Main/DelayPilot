@@ -12,7 +12,7 @@ today.
 
 - Explains its own method in the first person: how a value is labelled, how a risk band is formed,
   how a connection is decomposed, and what each unknown state means.
-- Lists the official and operational sources it reads, and the date each one was last verified.
+- Lists the official and operational sources it reads, and how many have been opened and checked.
 - Publishes plain-language guides to disruption, refunds, connections, evidence and the terms
   airlines use, each one carrying its sources and the date it was reviewed.
 - Shows a labelled demonstration of a disrupted trip. It is built from fixture data, every panel

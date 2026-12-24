@@ -61,7 +61,12 @@ const headingId = 'air-passenger-rights-frameworks-compared-title'
       </table>
     </div>
 
-    <p class="dpx-lookup__note">{matrix.adoptedVsEffectiveNote}</p>
+    <p class="dpx-lookup__note">
+      {matrix.adoptedVsEffectiveNote}{' '}
+      <a href={matrix.noteSourceUrl} rel="noopener noreferrer" target="_blank">
+        {matrix.noteSourceLabel}</a
+      >.
+    </p>
     <Disclaimer label={disclaimers.labels.rights}>{disclaimers.rights}</Disclaimer>
   </div>
 </section>

@@ -8,9 +8,8 @@ directory. `rights-rules-engineer` reads it; `trust-compliance-officer` reviews 
 number, threshold, amount, or date in `data/rights/rulesets/**` does not resolve to an `active`
 record here, that rule set may not be published.
 
-**Current state (2026-09-12): nothing in this file has been verified.** All 27 records are
-`status: "unreachable"` with `lastVerifiedAt: null`, because the build environment's network egress
-policy denied every fetch. See `docs/RIGHTS_SOURCE_REVIEW.md` for the cycle and the two remedies.
+**Current state:** `registry.json` carries the counts and each record's own dates. See
+`docs/RIGHTS_SOURCE_REVIEW.md` for every review cycle.
 
 ---
 
@@ -73,11 +72,8 @@ All five, at the moment of publication:
 | US refunds   | `us-14cfr-260`         | `dot-refunds` (+ `dot-whats-new` as guidance annotation)         |
 | US oversales | `us-14cfr-250`         | `dot-refunds`                                                    |
 
-The EU reform has no instrument record yet: its Official Journal citation does not exist in the
-registry, which is why `effectiveFrom` is `null` and the reform is `adopted_not_effective`.
-
-13 records are marked citable; none satisfies conditions 2–4 today, so no rule value may cite
-anything at present.
+The EU reform is recorded as `eu-reg-2026-2202`. It stays `adopted_not_effective` until it applies on
+2027-10-23. Its amended provisions have not been reviewed, so no reform value may be cited yet.
 
 ## 3. Verification procedure (every source, every cycle)
 
@@ -96,9 +92,9 @@ anything at present.
 
 ## 4. Standing constraints carried in the records
 
-- **EU.** The July 2026 reform is `adopted_not_effective`. Entry into force is Official Journal
-  publication plus 12 months and 20 days; `effectiveFrom` stays `null` until a verified OJ citation
-  exists. `eu-council-2026-07-13` is a press release and can never supply that date.
+- **EU.** The 2026 reform is `adopted_not_effective`. It entered into force on 2026-10-22 and applies from
+  2027-10-23 (`eu-reg-2026-2202`, Article 3). `eu-council-2026-07-13` is a press release and never
+  supplies a date.
 - **US.** The 2026-07-08 enforcement discretion through 2027-07-07 is guidance in the
   `us_enforcement_discretion` layer. It never edits `effectiveFrom` or `effectiveTo` on the
   statutory refund set and never suppresses a refund outcome.

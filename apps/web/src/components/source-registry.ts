@@ -1,7 +1,7 @@
 /**
  * The rights source registry, read at build time.
  *
- * `regulatory-source-steward` owns `data/rights/sources/registry.json` — 27 records, one per
+ * `regulatory-source-steward` owns `data/rights/sources/registry.json` — one record per
  * registry id (`dot-refunds`, `eu-your-europe-air`, `uk-caa-delays`, …). Content frontmatter cites
  * those ids, and an article's source block has to render an AUTHORITY, the canonical address, and
  * the date the source was last verified — not an opaque slug.
@@ -64,6 +64,12 @@ export interface ResolvedSource {
 }
 
 export const registryVersion: string = registry.registryVersion
+
+/** Counted from the records, so no page can state a number the registry does not support. */
+export const registryCounts = {
+  total: records.size,
+  verified: [...records.values()].filter((record) => record.lastVerifiedAt !== null).length,
+} as const
 
 export function resolveSource(id: string): ResolvedSource {
   const record = records.get(id)

@@ -254,7 +254,7 @@
       "inSitemap": false,
       "reviewedAt": "2026-09-12",
       "nextReviewDue": "2026-10-12",
-      "sources": ["eu-your-europe-air"],
+      "sources": ["eu-your-europe-air", "eu-reg-2026-2202"],
       "contextSources": ["eu-council-2026-07-13"],
       "internalRefs": ["DIRECTIVE.md §3.5", "DIRECTIVE.md §15.2", "AGENTS.md §1.3"],
       "ruleSetRefs": [
@@ -272,13 +272,10 @@
         "{{rule:eu:reform.adoptedOn}}",
         "{{rule:eu:reform.care.thresholds}}",
         "{{rule:eu:reform.compensation.bands}}",
-        "{{rule:eu:reform.delay.compensationThreshold}}",
-        "{{rule:eu:reform.effectiveFrom}}",
-        "{{rule:eu:reform.entryIntoForceOffset}}",
-        "{{rule:eu:reform.officialJournalPublishedOn}}"
+        "{{rule:eu:reform.delay.compensationThreshold}}"
       ],
       "claimCount": 5,
-      "unsourcedClaimCount": 3
+      "unsourcedClaimCount": 0
     },
     {
       "slug": "guides/eu-rights-under-the-current-rule",
@@ -767,7 +764,7 @@
       "inSitemap": false,
       "reviewedAt": "2026-09-12",
       "nextReviewDue": "2026-10-12",
-      "sources": ["eu-your-europe-air"],
+      "sources": ["eu-your-europe-air", "eu-reg-2026-2202"],
       "contextSources": ["eu-council-2026-07-13"],
       "internalRefs": ["DIRECTIVE.md §15.2", "DIRECTIVE.md §3.5"],
       "ruleSetRefs": [
@@ -787,7 +784,7 @@
         "{{rule:eu:rerouting.reduction}}"
       ],
       "claimCount": 10,
-      "unsourcedClaimCount": 1
+      "unsourcedClaimCount": 0
     },
     {
       "slug": "passenger-rights/overview",
@@ -798,9 +795,9 @@
       "indexable": true,
       "servedThisBuild": true,
       "inSitemap": true,
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-24",
       "nextReviewDue": "2027-06-12",
-      "sources": [],
+      "sources": ["eu-reg-2026-2202"],
       "contextSources": [],
       "internalRefs": [
         "DIRECTIVE.md §15",
@@ -812,7 +809,7 @@
       ],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 0,
+      "claimCount": 1,
       "unsourcedClaimCount": 0
     },
     {
@@ -892,7 +889,7 @@
       "servedThisBuild": true,
       "inSitemap": false,
       "reviewedAt": "2026-12-21",
-      "nextReviewDue": "2026-12-24",
+      "nextReviewDue": "2027-01-20",
       "sources": ["alaska-seattle-weather-2026-12-21", "delta-seattle-weather-2026-12-21"],
       "contextSources": ["port-seattle-recovery-2026-12-20"],
       "internalRefs": [],
@@ -910,21 +907,22 @@
       "indexable": false,
       "servedThisBuild": true,
       "inSitemap": false,
-      "reviewedAt": "2026-12-22",
-      "nextReviewDue": "2026-12-24",
+      "reviewedAt": "2026-12-24",
+      "nextReviewDue": "2027-01-20",
       "sources": [
         "american-weather-2026-12-22",
         "delta-northeast-weather-2026-12-22",
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
         "southwest-weather-2026-12-22",
+        "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22"
       ],
       "contextSources": [],
       "internalRefs": [],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 12,
+      "claimCount": 15,
       "unsourcedClaimCount": 0
     }
   ]

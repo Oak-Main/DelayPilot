@@ -390,14 +390,15 @@ describe('the evidence class decides which list a source lands in', () => {
 })
 
 /**
- * Trust sweep F2. The registry records the reform's only source as non-citable for rule values, and
- * no Official Journal record exists in it at all. A stated interval is a rule value.
+ * Trust sweep F2. The reform's application date comes from Article 3 of Regulation (EU) 2026/2202
+ * (`eu-reg-2026-2202`). The copy states that date, never an interval a reader would have to compute.
  */
 describe('the EU reform states no interval it cannot source', () => {
   it('does not name a period between publication and entry into force', () => {
     const detail = demoRightsEuropeanUnion.futureRule?.detail ?? ''
     expect(detail).not.toMatch(/twelve months|12 months|twenty days|20 days/i)
-    expect(detail).toContain('has not been verified here')
+    expect(resolveSource('eu-reg-2026-2202').lastVerifiedAt).not.toBeNull()
+    expect(detail).toContain('applies only from October 23, 2027')
   })
 })
 
