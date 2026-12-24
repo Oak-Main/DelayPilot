@@ -9,7 +9,7 @@
     "unsourced": "No registry record supports this claim yet. It is named here rather than published, and the sentence around it renders as an unresolvable rule slot so the page cannot be served."
   },
   "verificationState": "partially-verified",
-  "verificationNote": "Cycle 2026-10-05: 24 of 27 registry sources opened and confirmed on-subject from a host with egress (registry blocker remedy 2). Claims citing those sources are confirmable and no longer blocked; claims citing eu-council-2026-07-13, eu-reg-261-2004, or bts-airlines-airports remain blocked (see registry blocker). The eu-reg-261-2004 text itself was read via legislation.gov.uk (uk-reg-261-2004), which is a separate record.",
+  "verificationNote": "Cycle 2026-10-05: 24 of 27 registry sources opened and confirmed on-subject from a host with egress (registry blocker remedy 2). Claims citing those sources are confirmable and no longer blocked; claims citing eu-council-2026-07-13, eu-reg-261-2004, or bts-airlines-airports remain blocked (see registry blocker). The eu-reg-261-2004 text itself was read via legislation.gov.uk (uk-reg-261-2004), which is a separate record. Cycle 2026-12-24: the EU reform instrument (eu-reg-2026-2202) was read for its dates, and the four sources past their review date were reread.",
   "unblockedBy": "Remaining: entry-level source review per EDITORIAL_POLICY §2.2 (open each cited source, confirm or reject each mapped claim), which is now unblocked for the 24 verified sources.",
   "entries": [
     {
@@ -188,7 +188,7 @@
     {
       "slug": "guides/eu-2026-reform-timeline",
       "status": "source_review",
-      "sources": ["eu-your-europe-air"],
+      "sources": ["eu-your-europe-air", "eu-reg-2026-2202"],
       "contextSources": ["eu-council-2026-07-13"],
       "internalRefs": ["DIRECTIVE.md §3.5", "DIRECTIVE.md §15.2", "AGENTS.md §1.3"],
       "externalClaims": [
@@ -209,30 +209,32 @@
           "lastVerifiedAt": null
         },
         {
-          "claim": "Entry into force is computed from Official Journal publication plus a defined offset.",
-          "sourceId": null,
-          "evidenceClass": null,
-          "verification": "unsourced",
-          "blocker": "no-official-journal-citation-in-registry",
-          "needs": "A primary Official Journal citation added to data/rights/sources/registry.json. Until then this claim renders as a rule slot that cannot resolve, so the page cannot be served.",
-          "lastVerifiedAt": null
+          "claim": "Regulation (EU) 2026/2202 was published October 2, 2026, entered into force October 22, 2026, and applies from October 23, 2027.",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:00:00Z",
+          "sourceId": "eu-reg-2026-2202",
+          "provision": "Article 3; Official Journal publication date."
         },
         {
-          "claim": "The instrument governs events from its entry into force, not before.",
-          "sourceId": null,
-          "evidenceClass": null,
-          "verification": "unsourced",
-          "blocker": "no-official-journal-citation-in-registry",
-          "needs": "A primary Official Journal citation added to data/rights/sources/registry.json. Until then this claim renders as a rule slot that cannot resolve, so the page cannot be served.",
-          "lastVerifiedAt": null
+          "claim": "The instrument governs events from its application date, not before.",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:00:00Z",
+          "sourceId": "eu-reg-2026-2202",
+          "provision": "Article 3."
         },
         {
           "claim": "The reform changes compensation structure, delay thresholds and care obligations relative to the rule in force.",
-          "sourceId": null,
-          "evidenceClass": null,
-          "verification": "unsourced",
-          "blocker": "no-official-journal-citation-in-registry",
-          "needs": "A primary Official Journal citation added to data/rights/sources/registry.json. Until then this claim renders as a rule slot that cannot resolve, so the page cannot be served.",
+          "sourceId": "eu-reg-2026-2202",
+          "evidenceClass": "primary",
+          "verification": "pending",
+          "blocker": null,
+          "needs": "A review of the amended provisions in Article 1.",
           "lastVerifiedAt": null
         }
       ],
@@ -245,10 +247,7 @@
         "{{rule:eu:reform.adoptedOn}}",
         "{{rule:eu:reform.care.thresholds}}",
         "{{rule:eu:reform.compensation.bands}}",
-        "{{rule:eu:reform.delay.compensationThreshold}}",
-        "{{rule:eu:reform.effectiveFrom}}",
-        "{{rule:eu:reform.entryIntoForceOffset}}",
-        "{{rule:eu:reform.officialJournalPublishedOn}}"
+        "{{rule:eu:reform.delay.compensationThreshold}}"
       ],
       "blocker": "source-unreachable-no-egress"
     },
@@ -1026,7 +1025,7 @@
     {
       "slug": "passenger-rights/eu",
       "status": "source_review",
-      "sources": ["eu-your-europe-air"],
+      "sources": ["eu-your-europe-air", "eu-reg-2026-2202"],
       "contextSources": ["eu-council-2026-07-13"],
       "internalRefs": ["DIRECTIVE.md §15.2", "DIRECTIVE.md §3.5"],
       "externalClaims": [
@@ -1096,13 +1095,14 @@
           "lastVerifiedAt": null
         },
         {
-          "claim": "The reform enters into force on a date computed from Official Journal publication.",
-          "sourceId": null,
-          "evidenceClass": null,
-          "verification": "unsourced",
-          "blocker": "no-official-journal-citation-in-registry",
-          "needs": "A primary Official Journal citation added to data/rights/sources/registry.json. Until then this claim renders as a rule slot that cannot resolve, so the page cannot be served.",
-          "lastVerifiedAt": null
+          "claim": "Regulation (EU) 2026/2202 was published October 2, 2026, entered into force October 22, 2026, and applies from October 23, 2027.",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:00:00Z",
+          "sourceId": "eu-reg-2026-2202",
+          "provision": "Article 3; Official Journal publication date."
         }
       ],
       "ruleSlots": [
@@ -1120,7 +1120,7 @@
     {
       "slug": "passenger-rights/overview",
       "status": "published",
-      "sources": [],
+      "sources": ["eu-reg-2026-2202"],
       "contextSources": [],
       "internalRefs": [
         "DIRECTIVE.md §15",
@@ -1130,7 +1130,18 @@
         "AGENTS.md §1.3",
         "docs/EDITORIAL_POLICY.md"
       ],
-      "externalClaims": [],
+      "externalClaims": [
+        {
+          "claim": "Regulation (EU) 2026/2202 was published October 2, 2026, entered into force October 22, 2026, and applies from October 23, 2027.",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:00:00Z",
+          "sourceId": "eu-reg-2026-2202",
+          "provision": "Article 3; Official Journal publication date."
+        }
+      ],
       "ruleSlots": [],
       "blocker": null
     },
@@ -1415,23 +1426,24 @@
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
         "southwest-weather-2026-12-22",
+        "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22"
       ],
       "contextSources": [],
       "internalRefs": [],
       "externalClaims": [
         {
-          "claim": "American’s DFW and East Coast waivers require a ticket bought by December 20, unchanged origin and destination, and the same cabin or payment of the difference.",
+          "claim": "American’s East Coast waiver requires a ticket bought by December 20, unchanged origin and destination, and the same cabin or payment of the difference.",
           "sourceId": "american-weather-2026-12-22",
           "evidenceClass": "primary",
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "Both notices, waiver conditions."
         },
         {
-          "claim": "American DFW: travel December 22, change booked by December 22, replacement travel through December 25.",
+          "claim": "American DFW: travel and change both on December 22; the notice is no longer listed on December 24.",
           "sourceId": "american-weather-2026-12-22",
           "evidenceClass": "primary",
           "verification": "verified",
@@ -1447,7 +1459,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "U.S. East Coast notice."
         },
         {
@@ -1457,7 +1469,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "Affected cities, dates, terms."
         },
         {
@@ -1467,7 +1479,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "Affected cities, dates, terms."
         },
         {
@@ -1477,7 +1489,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "Manage Your Trip; Terms and Conditions."
         },
         {
@@ -1487,7 +1499,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "East Coast storm fee waiver."
         },
         {
@@ -1497,7 +1509,7 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "Rebooking eligibility in each section."
         },
         {
@@ -1507,8 +1519,38 @@
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-22T18:13:00Z",
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
           "provision": "Refund eligibility in each section."
+        },
+        {
+          "claim": "JetBlue Florida: 9 listed airports, December 23–24 travel booked before December 22, change before departure for travel through December 30.",
+          "sourceId": "jetblue-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "provision": "Florida weather fee waiver."
+        },
+        {
+          "claim": "United: East Coast airports for December 24 travel, and Southeast and Iowa/Wisconsin airports for December 23 travel, on tickets bought by December 21.",
+          "sourceId": "united-weather-2026-12-24",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "provision": "Original travel dates, airports affected and purchase cutoff in each table."
+        },
+        {
+          "claim": "United waives change fees and fare differences for a new United flight departing December 22–25 in the same cabin between the same cities.",
+          "sourceId": "united-weather-2026-12-24",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-24T12:05:00Z",
+          "provision": "Flight options in each section."
         },
         {
           "claim": "Air Canada tickets bought by December 17 for travel December 18–24 with a connection at YYZ or YUL can be changed free of charge to a nonstop flight, subject to availability.",

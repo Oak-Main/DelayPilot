@@ -638,7 +638,7 @@ export const demoRightsEuropeanUnion: RightsAssessment = {
     label: 'The 2026 reform of the EU air passenger rights regulation',
     status: 'future_rule_not_active',
     detail:
-      'The reform has been adopted but is not in force: it enters into force on a date computed from its publication in the Official Journal, and that date has not been verified here. Events before it are assessed under the rule currently in effect.',
+      'The reform, Regulation (EU) 2026/2202, has been adopted but applies only from October 23, 2027. Events before that date are assessed under the current rule.',
   },
   provenance: demoProvenance,
 }

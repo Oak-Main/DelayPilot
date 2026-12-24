@@ -359,3 +359,8 @@ The Air Canada record in registry version 2026-12-22.2 supports one section of t
 `/guides/holiday-weather-waivers-2026-12-22/` only. It is a primary source for that carrier's own
 voluntary rebooking terms, which are not a weather waiver. It supplies no flight-instance status and
 activates no rights rule set.
+
+## December 24, 2026 – United waiver source
+
+The United record in registry version 2026-12-24.1 supports the dated advisory at
+`/guides/holiday-weather-waivers-2026-12-22/` only, on the same terms as the carrier records above.

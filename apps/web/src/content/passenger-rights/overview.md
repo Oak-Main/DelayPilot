@@ -1,12 +1,13 @@
 ---
 title: 'How DelayPilot assesses passenger rights'
-description: 'The five rights statuses DelayPilot can report, the facts that decide which one applies, and why each jurisdiction page waits for source verification.'
+description: 'The five rights statuses DelayPilot can report, the facts that decide which one applies, and why the jurisdiction pages are not published yet.'
 pageType: rights-explainer
 jurisdiction: overview
 status: published
 intent: 'Teach a reader to interpret any DelayPilot rights result by explaining the five statuses, the facts that produce them, and the rule-set versioning behind every value.'
-answerFirst: 'DelayPilot reports which of five statuses your situation reaches under a dated rule set. It never reports that a payment is due, because that determination belongs to the airline or the regulator, not to us. Every value we show comes from a versioned rule set with an effective date, and every fact we are missing is named rather than assumed.'
-sources: []
+answerFirst: 'DelayPilot reports which of five statuses your situation reaches under a dated rule set. It never reports that a payment is due, because that determination belongs to the airline or the regulator, not to us. Every regulatory value we show comes from versioned, dated reference data, and every fact we are missing is named rather than assumed.'
+sources:
+  - eu-reg-2026-2202
 internalRefs:
   - 'DIRECTIVE.md §15'
   - 'DIRECTIVE.md §17'
@@ -14,7 +15,7 @@ internalRefs:
   - 'DIRECTIVE.md §27'
   - 'AGENTS.md §1.3'
   - 'docs/EDITORIAL_POLICY.md'
-reviewedAt: '2026-12-14'
+reviewedAt: '2026-12-24'
 nextReviewDue: '2027-06-12'
 indexable: true
 author: content-editorial-lead
@@ -58,7 +59,7 @@ Across every framework DelayPilot models, the same small set of facts does most 
 
 ## Rule sets, versions, and effective dates
 
-Every regulatory value DelayPilot displays is rendered from a versioned rule set, beside the version identifier and the effective date that produced it. Nothing is typed into an article body, because a number typed into prose survives the law changing and quietly becomes wrong.
+Every regulatory value DelayPilot displays comes from versioned reference data, shown with its version and review date. Nothing is typed into an article body, because a number typed into prose survives the law changing and quietly becomes wrong.
 
 A rule set carries one of six statuses: `draft`, `review`, `in_force`, `adopted_not_effective`, `superseded`, or `withdrawn`. Only `in_force` is applied to an event, and only if the event date falls inside its effective window. A rule that has been adopted but has not reached its effective date is shown side by side with the rule in force, labelled `future_rule_not_active`, and applied to nothing. Applying an adopted rule early would be as wrong as applying a superseded one late.
 
@@ -67,7 +68,7 @@ A rule set carries one of six statuses: `draft`, `review`, `in_force`, `adopted_
 DelayPilot models four bodies of passenger-rights material, and describes them as four separate things because they are not versions of each other.
 
 - **United States.** Not one rule but five layers: a federal refund rule, voluntary airline commitments published on a government dashboard, denied-boarding rules, enforcement guidance from the regulator, and each airline's own contract of carriage. DelayPilot never states a general US federal cash-compensation right for an ordinary delay or cancellation. The layers are written separately because they have different authors and different force.
-- **European Union.** EC 261, applied as currently in force. A reform was adopted in 2026 and has not reached its effective date; it is stored as adopted, not effective, and is never applied early or retroactively.
+- **European Union.** EC 261, applied as currently in force. A reform, Regulation (EU) 2026/2202, was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then the current rules continue to apply, and DelayPilot never applies the reform early or retroactively.
 - **United Kingdom.** UK261, read from the UK Civil Aviation Authority's own guidance. It is a separate framework from the EU one, and a change to one is not automatically a change to the other.
 - **Canada.** The Air Passenger Protection Regulations, which sort a disruption into within the airline's control, within its control but required for safety, or outside its control, and treat large and small carriers differently. Proposals under consultation are not law and are never written as law.
 
@@ -75,9 +76,9 @@ Baggage liability under the Montreal Convention is a separate framework again, w
 
 ## Why the jurisdiction pages are not published
 
-The four jurisdiction explainers are written, complete, and unpublished. Each regulatory sentence in them is mapped to a specific entry in our source registry, and none of those entries has been opened and verified in the environment that produced this build, because outbound network access to the regulators' own sites is blocked there. Under our editorial policy a page resting on a regulatory claim cannot pass source review on memory, so those pages stay unpublished until a reviewer opens each source, records the date it was verified, and a rule set reaches in-force status.
+The four jurisdiction explainers are written but not published. We have opened and checked most of the official sources behind them. What remains is to confirm each regulatory sentence against its source, and to complete the versioned rule sets that hold the exact thresholds and deadlines.
 
-That is a slower answer than a confident one. It is the answer this page can defend, and it is the reason this overview contains no amount, no threshold, and no deadline.
+Until then, the comparison table on this page gives a dated summary of each framework, with a link to its source. It is reference material, not an assessment of your trip.
 
 ## What to do while the jurisdiction pages wait
 
@@ -89,6 +90,8 @@ That is a slower answer than a confident one. It is the answer this page can def
 
 ## Sources
 
-This page makes no external regulatory claim. It documents DelayPilot's own method, and cites the repository documents that define it: `DIRECTIVE.md §15` (rights engine, statuses, inputs, outputs), `DIRECTIVE.md §17` (rights UI states), `DIRECTIVE.md §26` (required disclaimers), `DIRECTIVE.md §27` (result microcopy), `AGENTS.md §1.3` (the permitted statuses and forbidden phrasing), and `docs/EDITORIAL_POLICY.md` (workflow states and citation rules).
+The EU reform dates come from Article 3 of Regulation (EU) 2026/2202. The comparison table links each framework to its own source. The rest of this page documents DelayPilot's own method, and cites the repository documents that define it: `DIRECTIVE.md §15` (rights engine, statuses, inputs, outputs), `DIRECTIVE.md §17` (rights UI states), `DIRECTIVE.md §26` (required disclaimers), `DIRECTIVE.md §27` (result microcopy), `AGENTS.md §1.3` (the permitted statuses and forbidden phrasing), and `docs/EDITORIAL_POLICY.md` (workflow states and citation rules).
+
+**Correction, December 24, 2026.** An earlier version said that the EU reform was still waiting for publication, that none of our regulatory sources had been opened, and that this page contained no amounts. The reform was published on October 2, 2026, most sources had been checked by October 5, and the comparison table does give amounts.
 
 Informational estimate, not legal advice. Eligibility depends on the full facts, current law, and the airline or regulator's determination.

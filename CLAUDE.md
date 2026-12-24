@@ -41,8 +41,8 @@ the verification commands expected back.
    Rights statuses are limited to
    `likely_applies`, `may_apply`, `not_indicated`, `cannot_determine`, `future_rule_not_active`.
    Weather near an airport is not proof of cause.
-4. **Applying a future rule early.** The EU 2026 reform is `adopted_not_effective` until its
-   Official Journal publication and computed effective date are verified. The DOT's July 2026
+4. **Applying a future rule early.** The EU 2026 reform (Regulation (EU) 2026/2202) is
+   `adopted_not_effective` until it applies on October 23, 2027. The DOT's July 2026
    enforcement discretion is guidance, not repeal.
 5. **Claiming a command passed without running it.** Use the vocabulary in `AGENTS.md §6`:
    Passing / Failing / Not run / Blocked (external).

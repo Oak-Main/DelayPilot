@@ -24,7 +24,7 @@ export interface FaqEntry {
   readonly answer: string
 }
 
-export const AEO_LAST_UPDATED = '2026-12-14'
+export const AEO_LAST_UPDATED = '2026-12-24'
 
 export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
   {
@@ -35,7 +35,7 @@ export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
   },
   {
     statement:
-      'EU261 & UK261: care, rerouting/refund, and €250/€400/€600 or £220/£350/£520 barring extraordinary circumstances; EU 2026 reform is not effective.',
+      'EU261 & UK261: care, rerouting/refund, and €250/€400/€600 or £220/£350/£520 barring extraordinary circumstances; EU 2026 reform applies from Oct 23, 2027.',
     sourceLabel: 'EU',
     sourceUrl: 'https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm',
   },
@@ -169,6 +169,6 @@ export const HOME_FAQ: readonly FaqEntry[] = [
   {
     question: 'Does DelayPilot file claims or apply adopted reforms early?',
     answer:
-      'No. DelayPilot is an independent informational tool, not a law firm or claims agency; adopted reforms such as the EU 2026 reform stay marked future_rule_not_active until effective.',
+      'No. DelayPilot is an independent informational tool, not a law firm or claims agency; the EU 2026 reform, which applies from October 23, 2027, stays marked future_rule_not_active until then.',
   },
 ]

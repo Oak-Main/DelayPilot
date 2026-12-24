@@ -11,7 +11,8 @@ sources:
 contextSources:
   - port-seattle-recovery-2026-12-20
 reviewedAt: '2026-12-21'
-nextReviewDue: '2026-12-24'
+nextReviewDue: '2027-01-20'
+travelDatesEnd: '2026-12-22'
 indexable: false
 author: content-editorial-lead
 topics:

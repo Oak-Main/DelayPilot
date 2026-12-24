@@ -23,6 +23,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro'
 import PageHeader from '../../components/PageHeader.astro'
 import Section from '../../components/Section.astro'
 import UsDisruptionUpdate from '../../components/UsDisruptionUpdate.astro'
+import { advisoryState } from '../../components/advisory.ts'
 import { entryRobots, servedGuides, type GuideEntry } from '../../components/routes.ts'
 import { assertNoUnresolvedRuleSlots } from '../../components/rule-slots.ts'
 
@@ -56,6 +57,7 @@ const rendered = article === undefined ? undefined : await render(article)
 const Content = rendered?.Content
 const index = pages.guidesIndex
 const guidesAeo = ROUTE_AEO_META.guidesIndex
+const builtAt = new Date()
 ---
 
 {
@@ -74,6 +76,15 @@ const guidesAeo = ROUTE_AEO_META.guidesIndex
                 {index.reviewedLabel}{' '}
                 <time datetime={guide.data.reviewedAt}>{guide.data.reviewedAt}</time>
               </p>
+              {guide.data.travelDatesEnd !== undefined && (
+                <p
+                  class="dpx-entry-card__meta"
+                  data-dp-ends={advisoryState(guide.data.travelDatesEnd, builtAt).flipsAt}
+                  hidden={!advisoryState(guide.data.travelDatesEnd, builtAt).passed}
+                >
+                  {pages.article.advisoryEndedLabel}
+                </p>
+              )}
             </li>
           ))}
         </ul>
@@ -87,6 +98,7 @@ const guidesAeo = ROUTE_AEO_META.guidesIndex
       answerFirst={article.data.answerFirst}
       status={article.data.status}
       reviewedAt={article.data.reviewedAt}
+      travelDatesEnd={article.data.travelDatesEnd}
       robots={entryRobots(article)}
       sources={article.data.sources}
       contextSources={article.data.contextSources}

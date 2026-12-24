@@ -503,3 +503,34 @@ and a two-hour cutoff before departure. The carrier's notice states neither, so 
 
 The section is labelled as not a weather waiver. The guide stays noindex, out of the sitemap and due for
 review December 24, 2026. No refund logic or rule set changed.
+
+## December 24, 2026 – Holiday weather advisory refresh
+
+Reviewer: Claude, under the owner's December 24 approval of the first accuracy fixes. Official pages read
+about 12:05Z.
+
+- United: https://www.united.com/en/us/fly/travel/trip-planning/travel-alerts.html. Three waivers with full
+  terms. This closes the gap recorded on December 22.
+- JetBlue: page last updated December 23, 11:10am ET. East Coast terms unchanged; a Florida waiver was added.
+- American: the Dallas-Fort Worth notice is gone. The East Coast notice is unchanged.
+- Southwest: the Seattle and Houston Hobby sections are gone. Midwest and Northeast are unchanged.
+- Delta: both notices unchanged.
+- Air Canada and the two Seattle notices were not reread.
+
+Both dated advisories now carry `travelDatesEnd`. After that date the page shows an expiry notice and leaves
+the homepage. They stay noindex and out of the sitemap. No refund logic or rule set changed.
+
+## December 24, 2026 – EU reform instrument and overdue sources
+
+Reviewer: Claude, under the owner's December 24 approval of the first accuracy fixes. A human read of the
+changed rights wording is requested in the pull request.
+
+- Regulation (EU) 2026/2202: https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng, published October 2, 2026.
+  Article 3: "This Regulation shall enter into force on the twentieth day following that of its publication"
+  and "It shall apply from 23 October 2027." EUR-Lex metadata gives October 22, 2026 as the entry into force.
+  Only Article 2 onward was read. Article 1, which amends the compensation, delay and care rules, was not
+  reviewed, so no reform value is published.
+- Reread because their review dates had passed: DOT latest news, Your Europe, and the two Canadian
+  Transportation Agency pages. No change found to the values shown on the site. Each record carries the
+  date of the copy that was read.
+- The public pages that said no source had been opened now take their counts from the registry.

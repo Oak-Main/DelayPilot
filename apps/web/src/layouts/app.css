@@ -1229,6 +1229,10 @@ html:has(.dpx-drawer[open]) {
   }
 }
 
+.dpx-article__expired {
+  margin-block-end: var(--space-16);
+}
+
 .dpx-entry-card {
   display: flex;
   flex-direction: column;

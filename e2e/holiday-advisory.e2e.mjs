@@ -1,7 +1,7 @@
 import { test, expect } from './harness.mjs'
 
 const advisory = '/guides/holiday-weather-waivers-2026-12-22/'
-const title = 'Holiday weather waivers: four airlines, December 22, 2026'
+const title = 'Holiday weather waivers: five airlines, December 24, 2026'
 
 test('dated holiday advisory keeps carrier terms separate and remains discoverable', async ({
   page,
@@ -12,8 +12,9 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
 
   const main = page.locator('main')
-  await expect(main).toContainText('through December 25, 2026')
+  await expect(main).toContainText('departing December 22–25, 2026')
   await expect(main).toContainText('before Monday, December 21, 2026')
+  await expect(main).toContainText('before Tuesday, December 22, 2026')
   await expect(main).toContainText('through Wednesday, December 30, 2026')
   await expect(main).toContainText('does not by itself make a ticket refundable')
   await expect(
@@ -28,8 +29,30 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
     'https://www.delta.com/us/en/advisories/weather-alerts/severe-weather-southeast-midwest-united-states',
     'https://www.jetblue.com/travel-alerts',
     'https://www.southwest.com/travel-advisory/',
+    'https://www.united.com/en/us/fly/travel/trip-planning/travel-alerts.html',
     'https://www.aircanada.com/ca/en/aco/home/fly/flight-information/flight-disruption-guide.html?advisory=holiday-rebooking',
   ]) {
     await expect(page.locator(`a[href="${url}"]`)).toBeVisible()
   }
+})
+
+test('dated advisories say they expired and leave the homepage after their travel dates', async ({
+  page,
+}) => {
+  await page.clock.setFixedTime(new Date('2026-12-31T12:00:00Z'))
+
+  for (const path of [advisory, '/guides/seattle-weather-waivers-2026-12-21/']) {
+    await page.goto(path)
+    await expect(page.getByText('Expired: these travel dates have passed')).toBeVisible()
+  }
+
+  await page.goto('/')
+  await expect(
+    page.locator('#guides a[href="/guides/saving-receipts-and-evidence/"]'),
+  ).toBeVisible()
+  await expect(page.locator(`#guides a[href="${advisory}"]`)).toBeHidden()
+  await expect(page.locator('#guides a[href*="seattle-weather"]')).toBeHidden()
+
+  await page.goto('/guides/')
+  await expect(page.getByText('Expired: these travel dates have passed')).toHaveCount(2)
 })

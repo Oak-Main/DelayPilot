@@ -1,19 +1,21 @@
 ---
-title: 'Holiday weather waivers: four airlines, December 22, 2026'
-description: 'American, Delta, JetBlue and Southwest weather waivers for December 21–24, 2026: listed airports, travel dates, ticket cutoffs and rebooking deadlines.'
+title: 'Holiday weather waivers: five airlines, December 24, 2026'
+description: 'American, Delta, JetBlue, Southwest and United weather waivers for December 22–24, 2026: airports, travel dates, ticket cutoffs and rebooking deadlines.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'American, Delta, JetBlue and Southwest list weather waivers for trips between December 21 and 24, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s Dallas-Fort Worth changes must be booked on December 22. Air Canada has a separate offer, not tied to weather, for some Toronto and Montréal connections. Match your original ticket to the carrier’s terms before changing anything.'
+answerFirst: 'American, Delta, JetBlue, Southwest and United list weather waivers for trips between December 22 and 24, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s East Coast changes must be booked by December 24, and United’s replacement flight must depart by December 25. Air Canada has a separate offer, not tied to weather, for some Toronto and Montréal connections. Match your original ticket to the carrier’s terms before changing anything.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
   - delta-southeast-midwest-weather-2026-12-22
   - jetblue-weather-2026-12-22
   - southwest-weather-2026-12-22
+  - united-weather-2026-12-24
   - air-canada-nonstop-2026-12-22
-reviewedAt: '2026-12-22'
-nextReviewDue: '2026-12-24'
+reviewedAt: '2026-12-24'
+nextReviewDue: '2027-01-20'
+travelDatesEnd: '2026-12-24'
 indexable: false
 author: content-editorial-lead
 topics:
@@ -24,20 +26,13 @@ topics:
 
 Find the airline that issued your ticket, then check your airport and original travel date against that carrier’s entry below. A waiver from one airline does not apply to another airline’s ticket.
 
-**Dated advisory — December 22, 2026.** This page records the airline notices reviewed on that date. Some deadlines fall on December 22 itself. If you are reading later, check the carrier’s current notice. It covers only the four weather waivers and the separate Air Canada offer named here. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+**Dated advisory — December 24, 2026.** This page records the airline weather notices reviewed on that date. Some deadlines fall on December 24 itself. If you are reading later, check the carrier’s current notice. It covers only the five airlines’ weather waivers and the separate Air Canada offer named here. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
 
 A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
 
 ## American Airlines
 
-Both notices below apply to American flights to, through or from the listed airports, in any fare class including Basic Economy. The ticket must have been bought by **December 20, 2026**. Keep the same origin and destination, and rebook in the same cabin or pay the difference. Travel outside the notice can involve a fare difference.
-
-### Dallas-Fort Worth
-
-- **Airport:** DFW.
-- **Original travel:** December 22, 2026.
-- **Book the change by:** December 22, 2026.
-- **Replacement travel:** through December 25, 2026. Confirm the earliest eligible replacement date with American before choosing an earlier departure.
+The notice below applies to American flights to, through or from the listed airports, in any fare class including Basic Economy. The ticket must have been bought by **December 20, 2026**. Keep the same origin and destination, and rebook in the same cabin or pay the difference. Travel outside the notice can involve a fare difference.
 
 ### East Coast
 
@@ -45,6 +40,8 @@ Both notices below apply to American flights to, through or from the listed airp
 - **Original travel:** December 23–24, 2026.
 - **Book the change by:** December 24, 2026.
 - **Replacement travel:** December 22–27, 2026.
+
+An earlier Dallas-Fort Worth notice covered travel on December 22, with changes booked that same day. American no longer lists it.
 
 ## Delta Air Lines
 
@@ -60,24 +57,44 @@ AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, 
 
 ## JetBlue
 
+JetBlue lists two waivers, with different travel dates and booking cutoffs. Both cover JetBlue-operated flights to or from the listed cities.
+
+### East Coast
+
 - **Airports:** ALB, ATL, BDL, BOS, BWI, CHS, CLT, DCA, EWR, HPN, ISP, JFK, LGA, ORH, PHL, PQI, PVD, PWM.
-- **Original travel:** JetBlue-operated flights to or from these cities on Thursday, December 24, 2026.
+- **Original travel:** Thursday, December 24, 2026.
 - **Booked:** before Monday, December 21, 2026.
 - **Book the change:** before the originally scheduled flight departs.
 - **Replacement travel:** through Wednesday, December 30, 2026.
 
-JetBlue says it will waive change and cancellation fees and fare differences. Its notice separately says customers whose flights are cancelled may opt for a refund to the original form of payment. Groups of ten or more must call JetBlue to make changes.
+### Florida
+
+- **Airports:** EYW, FLL, JAX, MCO, RSW, SRQ, TPA, VRB and West Palm Beach (listed as DJT).
+- **Original travel:** Wednesday, December 23, through Thursday, December 24, 2026.
+- **Booked:** before Tuesday, December 22, 2026.
+- **Book the change:** before the originally scheduled flight departs.
+- **Replacement travel:** through Wednesday, December 30, 2026.
+
+For both waivers, JetBlue says it will waive change and cancellation fees and fare differences. Its notices separately say customers whose flights are cancelled may opt for a refund to the original form of payment. Groups of ten or more must call JetBlue to make changes.
 
 ## Southwest Airlines
 
 Southwest lists travel to, from or through the airports below. Eligible customers may rebook or travel standby between the original city pair, within 14 days of the original travel date, without paying a change in airfare. The notice reviewed states no ticket purchase cutoff.
 
-- **Seattle (SEA):** December 21–22, 2026.
 - **Midwest — DSM, ICT, MCI, MSP, OMA:** December 22–24, 2026.
 - **Northeast — ALB, BDL, BOS, BUF, BWI, DCA, ISP, LGA, MHT, ORF, PHL, PVD, PWM, RIC, ROC:** December 22–24, 2026.
-- **Houston Hobby (HOU):** December 22, 2026.
+
+Earlier sections for Seattle (December 21–22) and Houston Hobby (December 22) are no longer listed.
 
 The notice also says a refund may be available if Southwest cancels or significantly delays your flight and you cancel for that reason.
+
+## United Airlines
+
+United lists three waivers for travel to or from the airports below. All three cover tickets bought on or before **December 21, 2026**. United says it will waive change fees and fare differences when the new flight is a United flight departing **December 22–25, 2026**, in the same cabin and between the same cities as originally booked. The notice gives no separate deadline for making the change.
+
+- **East Coast — BDL, BOS, EWR, JFK, LGA, PHL, PVD:** original travel December 24, 2026.
+- **Southeast — ATL, CAE, CHS, CLT, FLL, GSO, ILM, JAX, MCO, MIA, MYR, RDU, RSW, SAV, SRQ, TPA and West Palm Beach (listed as DJT):** original travel December 23, 2026.
+- **Iowa and Wisconsin — CID, DSM, EAU, FOD, MCW:** original travel December 23, 2026.
 
 ## Air Canada: nonstop switch, not a weather waiver
 

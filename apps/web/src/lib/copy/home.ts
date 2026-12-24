@@ -167,7 +167,7 @@ export const home = {
       {
         status: 'future_rule_not_active',
         label: 'Future rule, not active',
-        body: 'A reform has been adopted but is not yet in force. Shown for context, never applied to an event before its effective date.',
+        body: 'A reform has been adopted but does not apply yet. Shown for context, never applied to an event before the date it starts to apply.',
       },
     ],
     disciplineHeading: 'Why it always says "may"',

@@ -43,6 +43,7 @@ import ProvenanceLegend from '../components/ProvenanceLegend.astro'
 import RouteGlobe from '../components/RouteGlobe.astro'
 import Section from '../components/Section.astro'
 import WhenToUseDelayPilot from '../components/WhenToUseDelayPilot.astro'
+import { advisoryState } from '../components/advisory.ts'
 import { contactRoutesEnabled, servedGuides } from '../components/routes.ts'
 
 import { HOME_FAQ, ROUTE_AEO_META } from '../lib/aeo/content.ts'
@@ -52,7 +53,11 @@ import { home } from '../lib/copy/home.ts'
 import { nav } from '../lib/copy/nav.ts'
 import { pages } from '../lib/copy/pages.ts'
 
-const guides = await servedGuides()
+/** A dated advisory leaves the homepage once its travel dates have passed. */
+const builtAt = new Date()
+const guides = (await servedGuides()).filter(
+  (entry) => !advisoryState(entry.data.travelDatesEnd, builtAt).passed,
+)
 const homeAeo = ROUTE_AEO_META.home
 
 /**
@@ -301,7 +306,7 @@ const severityTone = severityToStatusTone
       <Section heading={home.guidesStrip.heading} intro={home.guidesStrip.intro} id="guides" reveal>
         <ul class="dpx-card-list">
           {guides.map((entry) => (
-            <li>
+            <li data-dp-ends={advisoryState(entry.data.travelDatesEnd, builtAt).flipsAt}>
               <Card as="article">
                 <h3 class="dpx-entry-card__title">
                   <a href={`/guides/${entry.id}/`}>{entry.data.title}</a>

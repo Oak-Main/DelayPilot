@@ -67,6 +67,8 @@ const base = z.object({
   ruleSetRefs: z.array(z.object({ jurisdiction: z.string(), version: z.string() })).optional(),
   reviewedAt: isoDate,
   nextReviewDue: isoDate,
+  /** Dated advisories only: the last original travel date covered (`components/advisory.ts`). */
+  travelDatesEnd: isoDate.optional(),
   indexable: z.boolean(),
   author: z.string().min(1),
   topics: z.array(z.string()).optional(),

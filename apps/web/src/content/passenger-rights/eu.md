@@ -8,6 +8,7 @@ intent: 'Explain the structure of the EU framework in force today — coverage, 
 answerFirst: 'The EU framework in force today can require an airline to look after you, to reroute or reimburse you, and in defined circumstances to pay a fixed sum. Whether it reaches your flight depends on where you departed, where you arrived and who operated it, and whether it produces a payment depends on notice, arrival delay at your final destination and the cause. A reform adopted in 2026 has not taken effect and is applied to nothing.'
 sources:
   - eu-your-europe-air
+  - eu-reg-2026-2202
 contextSources:
   - eu-council-2026-07-13
 ruleSetRefs:
@@ -60,9 +61,9 @@ It is **subject to determination** by the airline first and then, if you press i
 
 It does not switch off care. The obligation to look after you while you wait does not depend on winning the cause argument.
 
-## The 2026 reform is adopted, and is not in effect
+## The 2026 reform is adopted, and does not apply yet
 
-A reform of the EU framework received final clearance from the Council in 2026. It enters into force on a date computed from its publication in the Official Journal, and that publication date has not been verified by DelayPilot. Until it is, the reform is stored with the status `adopted_not_effective`, it is displayed beside the rule in force rather than instead of it, and it is applied to no event — neither early, nor retroactively to a disruption that happened before its effective date. The side-by-side timeline is in our guide to the 2026 reform.
+A reform of the EU framework received final clearance from the Council in 2026. Regulation (EU) 2026/2202 was published on October 2, 2026 and entered into force on October 22, 2026, but it applies only from October 23, 2027. Until then, the reform is stored with the status `adopted_not_effective`, it is displayed beside the rule in force rather than instead of it, and it is applied to no event — neither early, nor retroactively to a disruption that happened before its effective date. The side-by-side timeline is in our guide to the 2026 reform.
 
 ## What you still need to know
 

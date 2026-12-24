@@ -36,6 +36,7 @@
  * this block honest until one of them is published.
  */
 import BaseLayout from './BaseLayout.astro'
+import { advisoryState } from '../components/advisory.ts'
 import { cockpit } from '../lib/copy/cockpit.ts'
 import { pages } from '../lib/copy/pages.ts'
 import { resolveContextSources, resolveSources } from '../components/source-registry.ts'
@@ -49,6 +50,8 @@ interface Props {
   answerFirst: string
   status: string
   reviewedAt: string
+  /** Dated advisories only. Past this date the page opens with an expiry notice. */
+  travelDatesEnd?: string | undefined
   robots: 'index' | 'noindex'
   sources: readonly string[]
   /** Registry ids that report on a rule without being it. Rendered as context, never as authority. */
@@ -67,6 +70,7 @@ const {
   answerFirst,
   status,
   reviewedAt,
+  travelDatesEnd,
   robots,
   sources,
   contextSources,
@@ -77,6 +81,7 @@ const {
   nav,
 } = Astro.props
 
+const advisory = advisoryState(travelDatesEnd, new Date())
 const resolved = resolveSources(sources)
 const resolvedContext = resolveContextSources(contextSources ?? [])
 
@@ -108,6 +113,23 @@ const articleId =
   <header class="dpx-article__header" slot="page-header">
     <div class="dpx-shell">
       <h1 class="dpx-article__title">{heading}</h1>
+
+      {
+        travelDatesEnd !== undefined && (
+          <div
+            class="dpx-article__expired"
+            data-dp-ends={advisory.flipsAt}
+            hidden={!advisory.passed}
+          >
+            <div class="dp-callout dp-callout--watch">
+              <div class="dp-callout__content">
+                <p class="dp-callout__title">{pages.article.advisoryEndedLabel}</p>
+                <p class="dp-callout__body">{pages.article.advisoryEndedBody}</p>
+              </div>
+            </div>
+          </div>
+        )
+      }
 
       <div class="dpx-article__answer">
         <span class="dpx-article__answer-label">{pages.article.answerFirstLabel}</span>
@@ -145,6 +167,8 @@ const articleId =
       }
     </div>
   </header>
+
+  <slot name="before-body" />
 
   <div class="dpx-article__body">
     <div class="dpx-shell">

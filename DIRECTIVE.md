@@ -74,6 +74,8 @@ be re-verified by `regulatory-source-steward` before any rule set is published.
   20 days after Official Journal publication. Status = `adopted_not_effective` until the OJ
   publication date and computed effective date are verified. Events before that date are assessed
   under the currently effective EC 261 framework. **Applying the reform early is a critical defect.**
+  _Update 2026-12-24:_ verified. Regulation (EU) 2026/2202 was published 2026-10-02, entered into force
+  2026-10-22 and applies from 2027-10-23 (Article 3). It stays `adopted_not_effective` until that date.
 - **US:** on 2026-07-08 the DOT extended limited enforcement discretion for certain renumbered
   flights through 2027-07-07. Model as _enforcement guidance_, never as repeal of the refund rule.
 - **Canada:** proposed reforms are not law because a consultation document exists. Activate a
