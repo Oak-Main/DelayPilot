@@ -31,8 +31,9 @@ today.
   shown, it is labelled as a heuristic band.
 - It has no flight lookup and no live flight data, because no licensed flight-data provider is
   connected. It links to eight U.S. airlines' own flight-status pages instead.
-- It measures aggregate traffic with Google Analytics 4 (which sets Google's `_ga` cookies) and
-  Cloudflare Web Analytics (cookieless). It loads no other third-party script.
+- It measures aggregate traffic with Google Analytics 4 (which sets Google's `_ga` cookies, and in
+  the EEA, the UK and Switzerland loads only after the visitor agrees) and Cloudflare Web Analytics
+  (cookieless). It loads no other third-party script.
 
 ## How a value is labelled
 

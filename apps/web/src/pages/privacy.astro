@@ -17,7 +17,8 @@
  *
  * EVIDENCE FOR EVERY CLAIM BELOW, verified in this session at the reviewed date:
  *
- *  · Browser storage — the ONLY key is `dp-theme`. Written at
+ *  · Browser storage — two keys. `dp-analytics` (`yes` or `no`) is written by src/pages/ga4.js.ts
+ *    when the visitor answers. `dp-theme` is the other. Written at
  *    apps/web/src/components/ThemeToggle.astro, at `const STORAGE_KEY = 'dp-theme'` and at
  *    (`localStorage.setItem(STORAGE_KEY, target.value)`), inside a `change` listener, so nothing is
  *    written until a reader picks an option. Read in the same file and at
@@ -31,8 +32,8 @@
  *    runs the Worker first only for /api/*, /auth/*, /webhooks/* and /go/* — no Worker is in the
  *    path of an HTML response, so no Set-Cookie can be added to one. Google's gtag.js sets `_ga` and
  *    `_ga_*` (first-party cookies written by Google's script).
- *  · Third parties: exactly the analytics origins. BaseLayout loads Google's gtag.js
- *    (G-PH0X9DNQ3J) with the same-origin /ga4.js bootstrap, and the served CSP admits the GA4 and
+ *  · Third parties: exactly the analytics origins. /ga4.js loads Google's gtag.js
+ *    (G-PH0X9DNQ3J) after a yes, or outside Europe and the UK (2026-12-24), and the served CSP admits the GA4 and
  *    Cloudflare Web Analytics hosts and nothing else third-party (scripts/validate-security-headers.mjs
  *    pins the list). Corrected 2026-09-26: the previous revision said no analytics ran, which
  *    stopped being true when the GA4 tag shipped.
@@ -86,13 +87,13 @@ const REVIEWED_AT = '2026-09-26'
     <div class="dpx-shell">
       <article class="prose">
         <p>
-          Reading this site sends DelayPilot the request your browser has to make to fetch the page,
-          and sends an aggregate page-view measurement to Google Analytics 4 and Cloudflare Web
-          Analytics, described below. Beyond those two, there is no tracking pixel inside the page
-          and no third-party resource the page reaches for afterwards. Everything below was checked
-          against the code this site is built from on the reviewed date, not against a plan — where
-          the product does not yet do something, this page says so rather than describing it in
-          advance.
+          Reading this site sends DelayPilot the request your browser has to make to fetch the page.
+          A visit is also counted by Cloudflare Web Analytics and, where it is allowed, by Google
+          Analytics 4, both described below. Beyond those two, there is no tracking pixel inside the
+          page and no third-party resource the page reaches for afterwards. Everything below was
+          checked against the code this site is built from on the reviewed date, not against a plan
+          — where the product does not yet do something, this page says so rather than describing it
+          in advance.
         </p>
 
         <h2>What is collected today</h2>
@@ -104,15 +105,20 @@ const REVIEWED_AT = '2026-09-26'
           <li>
             <strong>Cookies: Google Analytics only.</strong> DelayPilot's own code sets none — not a session
             cookie, not a preference cookie. Google Analytics sets its own cookies,{' '}
-            <code>_ga</code> and <code>_ga_*</code>, to tell visits apart.
+            <code>_ga</code> and <code>_ga_*</code>, to tell visits apart, and only once it is
+            allowed to run.
           </li>
           <li>
             <strong>Google Analytics 4.</strong> Measures aggregate traffic: which pages are viewed, approximate
             location, and device. Google handles that data under the{' '}
-            <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and you can
-            turn it off with the <a href="https://tools.google.com/dlpage/gaoptout"
-              >Google Analytics opt-out browser add-on</a
-            >.
+            <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+          </li>
+          <li>
+            <strong>In Europe and the United Kingdom, we ask first.</strong> If your visit comes from
+            the European Economic Area, the United Kingdom or Switzerland, or if we cannot tell where
+            it comes from, Google Analytics does not load and sets no cookie until you allow it. Elsewhere
+            it loads with the page. Anyone can change their mind with "Analytics choice" at the foot of
+            every page. Saying no stops it and deletes its cookies.
           </li>
           <li>
             <strong>Cloudflare Web Analytics.</strong> A cookieless, aggregate page-view count. No session
@@ -133,24 +139,26 @@ const REVIEWED_AT = '2026-09-26'
         <h2>What is stored in your browser</h2>
 
         <p>
-          One value, and you have to ask for it. When you choose an appearance in the theme control
-          — <code>System</code>, <code>Light</code>, or <code>Dark</code> — that choice is saved in your
-          browser's local storage under the key <code>dp-theme</code>. It is the only key DelayPilot
-          writes anywhere.
+          Two values, and you have to choose each one. When you choose an appearance in the theme
+          control — <code>System</code>, <code>Light</code>, or <code>Dark</code> — that choice is saved
+          in your browser's local storage under the key <code>dp-theme</code>. When you answer the
+          analytics question, your answer is saved as{' '}
+          <code>yes</code> or <code>no</code> under <code>dp-analytics</code>, so you are not asked
+          again. DelayPilot writes nothing else.
         </p>
 
         <ul>
           <li>
-            <strong>It is written only when you pick an option</strong>, never on page load. If you
-            never touch the control, nothing is stored at all and the pages simply follow the light
-            or dark preference your operating system already publishes to your browser.
+            <strong>Each is written only when you pick an option</strong>, never on page load. If
+            you never touch either control, nothing is stored at all and the pages simply follow the
+            light or dark preference your operating system already publishes to your browser.
           </li>
           <li>
-            <strong>It holds one of three words</strong> and nothing else. It is not an identifier, it
-            is not a cookie, it is never attached to a request, and no DelayPilot server can read it.
+            <strong>Each holds one word</strong> and nothing else. It is not an identifier, it is not
+            a cookie, it is never attached to a request, and no DelayPilot server can read it.
           </li>
           <li>
-            <strong>Clearing this site's data in your browser removes it</strong>, and that is the
+            <strong>Clearing this site's data in your browser removes both</strong>, and that is the
             whole of the clean-up.
           </li>
         </ul>
@@ -158,8 +166,8 @@ const REVIEWED_AT = '2026-09-26'
         <h2>The scripts this site loads, and what each one does</h2>
 
         <p>
-          Five small scripts are served from this site's own address, and one more — Google's
-          analytics loader — comes from Google. Only the analytics pair measures anything. Named
+          A few small scripts are served from this site's own address, and one more, Google's
+          analytics loader, comes from Google. Only the analytics pair measures anything. Named
           honestly, they are:
         </p>
 
@@ -171,14 +179,13 @@ const REVIEWED_AT = '2026-09-26'
           </li>
           <li>
             <strong>The theme control.</strong> Keeps the appearance control in step with the saved choice
-            and writes your choice when you make one. This is the only DelayPilot code on the site that
-            writes to storage.
+            and writes your choice when you make one.
           </li>
           <li>
-            <strong>The analytics start-up and Google's loader.</strong> Together they send the aggregate
-            page-view measurement described above to Google Analytics 4. Google's loader sets the{
-              ' '
-            }
+            <strong>The analytics start-up and Google's loader.</strong> The start-up reads your saved
+            answer or, without one, the country Cloudflare reports for your request. It asks you first
+            where we must, and only then fetches Google's loader. Together they send the aggregate page-view
+            measurement described above to Google Analytics 4. Google's loader sets the{' '}
             <code>_ga</code> cookies.
           </li>
           <li>

@@ -31,7 +31,7 @@
  * · **`/theme-init.js`** is a blocking classic script, deliberately: see the endpoint's own
  *   docblock. It is the only blocking script in `<head>` and it is external, so `script-src 'self'`
  *   admits it with no hash and no header change.
- * · **GA4** is `/ga4.js` (same-origin bootstrap, deferred) plus Google's async gtag.js loader —
+ * · **GA4** is `/ga4.js` (same-origin bootstrap, deferred) which asks first in Europe and the UK and then adds Google's gtag.js loader —
  *   both external, neither inline; see the comment at the tags.
  *
  * MOTION AND ADS BY KIND. `policy` and `utility` pages get no ambient motif, no scroll reveal and
@@ -66,7 +66,6 @@ import {
   type ListItemInput,
   type WebApplicationInput,
 } from '../lib/seo/schema.ts'
-import { GA4_MEASUREMENT_ID } from '../pages/ga4.js.ts'
 import { COMMITTED_ORIGIN } from '../lib/seo/site-url.mjs'
 import { bingSiteVerification, googleSiteVerification } from '../lib/seo/verification.ts'
 
@@ -292,18 +291,14 @@ const reviewedDate =
 
     {
       /*
-       * GA4 — aggregate traffic measurement. Two EXTERNAL scripts, no inline one: `/ga4.js` is the
-       * same-origin bootstrap (`src/pages/ga4.js.ts`: defines `gtag()`, pushes `js` + `config`),
-       * and the async loader is Google's gtag.js for the same measurement ID. `script-src` admits
-       * `https://www.googletagmanager.com`; `connect-src` / `img-src` admit the GA collection hosts
-       * (all four policy copies — `scripts/validate-security-headers.mjs`).
+       * GA4 — aggregate traffic measurement. One EXTERNAL same-origin script (`src/pages/ga4.js.ts`)
+       * asks first in Europe and the UK, then adds Google's loader itself. No Google address appears
+       * in the HTML. `script-src` admits `https://www.googletagmanager.com`; `connect-src` /
+       * `img-src` admit the GA collection hosts (all four policy copies —
+       * `scripts/validate-security-headers.mjs`).
        */
     }
     <script is:inline defer src="/ga4.js"></script>
-    <script
-      is:inline
-      async
-      src={`https://www.googletagmanager.com/gtag/js?id=${GA4_MEASUREMENT_ID}`}></script>
   </head>
 
   <body class="dpx-body" data-page-kind={kind}>

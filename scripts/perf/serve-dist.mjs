@@ -171,6 +171,12 @@ export function createDistServer({
 
   const server = createServer((req, res) => {
     const url = new URL(req.url ?? '/', 'http://localhost')
+    /* Cloudflare answers this on the live site; `/ga4.js` reads the country from it. */
+    if (url.pathname === '/cdn-cgi/trace') {
+      res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' })
+      res.end('loc=US\n')
+      return
+    }
     const { status, file } = resolveRequestPath(distRoot, url.pathname)
     if (!file) {
       res.writeHead(status, { 'content-type': 'text/plain; charset=utf-8' })

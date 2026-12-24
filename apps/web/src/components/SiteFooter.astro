@@ -126,7 +126,7 @@ const groups = [productGroup, rightsGroup, aboutGroup, legalGroup].filter(
         groups.map((group) => (
           <div>
             <p class="dpx-footer__group-label">{group.label}</p>
-            <ul class="dpx-footer__list">
+            <ul class="dpx-footer__list" data-dp-legal={group === legalGroup ? true : undefined}>
               {group.items.map((item) => (
                 <li>
                   <a
