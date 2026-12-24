@@ -13,6 +13,7 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
 
   const main = page.locator('main')
   await expect(main).toContainText('departing December 22–25, 2026')
+  await expect(main).toContainText('begin the new trip by: December 29, 2026')
   await expect(main).toContainText('before Monday, December 21, 2026')
   await expect(main).toContainText('before Tuesday, December 22, 2026')
   await expect(main).toContainText('through Wednesday, December 30, 2026')

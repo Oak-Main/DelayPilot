@@ -534,3 +534,15 @@ changed rights wording is requested in the pull request.
   Transportation Agency pages. No change found to the values shown on the site. Each record carries the
   date of the copy that was read.
 - The public pages that said no source had been opened now take their counts from the registry.
+
+## December 24, 2026 – Second reading of the holiday weather advisories
+
+Reviewer: Claude, under the owner's December 24 approval of all remaining fixes. All six airline notices
+below were reread. The recorded time, 18:54:04Z, is a clock reading taken right after the last page. It
+replaces the 12:05Z time recorded earlier that day, which was an estimate.
+
+- Delta, Northeast and Mid-Atlantic: extended. Travel December 23–25, tickets issued by December 24, change
+  and new departure by December 29. The earlier terms were December 23–24, December 21 and December 27.
+- Delta, Southeast and Midwest; American; JetBlue (page updated December 24, 11:20am ET); Southwest; United:
+  no change to the terms shown.
+- Air Canada was not reread.
