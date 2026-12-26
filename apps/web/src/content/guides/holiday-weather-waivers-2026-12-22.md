@@ -1,21 +1,22 @@
 ---
-title: 'Holiday weather waivers: five airlines, December 24, 2026'
-description: 'American, Delta, JetBlue, Southwest and United weather waivers for December 22–25, 2026: airports, travel dates, ticket cutoffs and rebooking deadlines.'
+title: 'Holiday weather waivers: five airlines, December 26, 2026'
+description: 'American, Delta, JetBlue, Southwest and United weather waivers for December 22–26, 2026: airports, travel dates, ticket cutoffs and rebooking deadlines.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'American, Delta, JetBlue, Southwest and United list weather waivers for trips between December 22 and 25, 2026. Each carrier names its own airports, travel dates and rebooking conditions. American’s East Coast changes must be booked by December 24, and United’s replacement flight must depart by December 25. Air Canada has a separate offer, not tied to weather, for some Toronto and Montréal connections. Match your original ticket to the carrier’s terms before changing anything.'
+answerFirst: 'Southwest extended its Northeast waiver through December 26 for BWI, BUF, ISP, LGA, ROC and DCA. JetBlue’s Buffalo waiver covered December 25 flights only. Its December 27 date is for replacement travel. Check the airport, original flight date and change deadline separately before rebooking. Earlier American, Delta and United notices and the separate Air Canada offer are recorded below.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
   - delta-southeast-midwest-weather-2026-12-22
   - jetblue-weather-2026-12-22
+  - jetblue-buffalo-agent-2026-12-24
   - southwest-weather-2026-12-22
   - united-weather-2026-12-24
   - air-canada-nonstop-2026-12-22
-reviewedAt: '2026-12-24'
+reviewedAt: '2026-12-26'
 nextReviewDue: '2027-01-20'
-travelDatesEnd: '2026-12-25'
+travelDatesEnd: '2026-12-26'
 indexable: false
 author: content-editorial-lead
 topics:
@@ -26,7 +27,7 @@ topics:
 
 Find the airline that issued your ticket, then check your airport and original travel date against that carrier’s entry below. A waiver from one airline does not apply to another airline’s ticket.
 
-**Dated advisory — December 24, 2026.** This page records the airline weather notices reviewed on that date. Some deadlines fall on December 24 itself. If you are reading later, check the carrier’s current notice. It covers only the five airlines’ weather waivers and the separate Air Canada offer named here. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+**Dated advisory — December 26, 2026.** We rechecked Southwest and JetBlue’s Buffalo notice on December 26. Other weather terms below reflect the December 24 review. Earlier travel dates have passed. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
 
 A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
 
@@ -67,7 +68,11 @@ Delta has extended this notice since our first reading.
 
 ## JetBlue
 
-JetBlue lists two waivers, with different travel dates and booking cutoffs. Both cover JetBlue-operated flights to or from the listed cities.
+### Buffalo (BUF) · December 25 only
+
+The waiver covered JetBlue-operated travel to or from Buffalo booked before December 24. JetBlue waived change and cancellation fees and fare differences. Its agency terms specify tickets issued on JetBlue stock (279). Changes had to be made before the original scheduled departure. **December 27 is the last replacement travel date.** It does not extend the change deadline. Customers whose flights were cancelled could choose a refund to the original form of payment.
+
+The following two earlier waivers also applied to JetBlue-operated flights to or from the cities listed.
 
 ### East Coast
 
@@ -89,10 +94,11 @@ For both waivers, JetBlue says it will waive change and cancellation fees and fa
 
 ## Southwest Airlines
 
-Southwest lists travel to, from or through the airports below. Eligible customers may rebook or travel standby between the original city pair, within 14 days of the original travel date, without paying a change in airfare. The notice reviewed states no ticket purchase cutoff.
+Southwest’s Northeast extension covers travel to, from or through the airports below. Eligible customers may rebook or travel standby between the original city pair, within 14 days of the original travel date, without paying a change in airfare. The notice reviewed states no ticket purchase cutoff.
 
-- **Midwest — DSM, ICT, MCI, MSP, OMA:** December 22–24, 2026.
-- **Northeast — ALB, BDL, BOS, BUF, BWI, DCA, ISP, LGA, MHT, ORF, PHL, PVD, PWM, RIC, ROC:** December 22–24, 2026.
+- **Northeast extension — BWI, BUF, ISP, LGA, ROC, DCA:** December 22–26, 2026.
+- **Earlier Northeast dates — ALB, BDL, BOS, MHT, ORF, PHL, PVD, PWM, RIC:** December 22–24, 2026.
+- **Earlier Midwest dates — DSM, ICT, MCI, MSP, OMA:** December 22–24, 2026.
 
 Earlier sections for Seattle (December 21–22) and Houston Hobby (December 22) are no longer listed.
 

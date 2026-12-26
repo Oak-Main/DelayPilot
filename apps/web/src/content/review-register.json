@@ -948,13 +948,14 @@
       "indexable": false,
       "servedThisBuild": true,
       "inSitemap": false,
-      "reviewedAt": "2026-12-24",
+      "reviewedAt": "2026-12-26",
       "nextReviewDue": "2027-01-20",
       "sources": [
         "american-weather-2026-12-22",
         "delta-northeast-weather-2026-12-22",
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
+        "jetblue-buffalo-agent-2026-12-24",
         "southwest-weather-2026-12-22",
         "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22"
@@ -963,7 +964,7 @@
       "internalRefs": [],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 15,
+      "claimCount": 17,
       "unsourcedClaimCount": 0
     }
   ]

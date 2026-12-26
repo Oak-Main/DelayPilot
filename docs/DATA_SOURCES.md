@@ -364,3 +364,9 @@ activates no rights rule set.
 
 The United record in registry version 2026-12-24.1 supports the dated advisory at
 `/guides/holiday-weather-waivers-2026-12-22/` only, on the same terms as the carrier records above.
+
+## December 26, 2026 – Buffalo and Northeast weather waivers
+
+Registry 2026-12-26.1 records the JetBlue Buffalo notice and agency terms (WXB6LUEP26, stock
+279), plus the six Southwest airports extended through December 26. The December 24 snapshot
+supports earlier dates. These voluntary waivers affect only the dated holiday guide.
