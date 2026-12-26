@@ -1633,6 +1633,7 @@
         "delta-northeast-weather-2026-12-22",
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
+        "jetblue-buffalo-agent-2026-12-24",
         "southwest-weather-2026-12-22",
         "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22"
@@ -1711,14 +1712,14 @@
           "provision": "East Coast storm fee waiver."
         },
         {
-          "claim": "Southwest: listed airports and dates, rebooking or standby within 14 days between the original city pair without a change in airfare.",
+          "claim": "Southwest extended BWI, BUF, ISP, LGA, ROC and DCA to December 22–26. Other listed airports retained their earlier dates. Same city pair, rebook or standby within 14 days with no fare increase.",
           "sourceId": "southwest-weather-2026-12-22",
           "evidenceClass": "primary",
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-24T18:54:04Z",
-          "provision": "Rebooking eligibility in each section."
+          "lastVerifiedAt": "2026-12-26T13:29:24Z",
+          "provision": "Northeast notice and earlier December 24 record."
         },
         {
           "claim": "Southwest says a refund may be available if it cancels or significantly delays the flight and the customer cancels as a result.",
@@ -1789,6 +1790,26 @@
           "needs": null,
           "lastVerifiedAt": "2026-12-23T06:41:00Z",
           "provision": "Notice dated December 17, 2026; opening and closing paragraphs."
+        },
+        {
+          "claim": "Buffalo only, JetBlue-operated flights Dec. 25 booked before Dec. 24. Change before original departure, replacement travel through Dec. 27, change and cancellation fees and fare differences waived, refund option for cancelled flights.",
+          "sourceId": "jetblue-weather-2026-12-22",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-26T13:29:24Z",
+          "provision": "Buffalo winter weather waiver dated December 24."
+        },
+        {
+          "claim": "JetBlue agency terms require ticket stock 279.",
+          "sourceId": "jetblue-buffalo-agent-2026-12-24",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-26T13:29:24Z",
+          "provision": "Buffalo waiver WXB6LUEP26, eligible flights."
         }
       ],
       "ruleSlots": [],
@@ -1796,3 +1817,4 @@
     }
   ]
 }
+

@@ -596,3 +596,10 @@ Status name: `adopted_not_effective` is now `in_force_not_yet_applicable`. Older
 
 Left to counsel: California unauthorized-practice review of the assessment engine before it is offered,
 terms and liability wording, the UK wording on the Montreal Convention, and the denied-boarding boundary.
+
+
+## December 26, 2026 – Buffalo and Northeast weather waivers
+
+Registry 2026-12-26.1 records the JetBlue Buffalo notice and agency terms (WXB6LUEP26, stock
+279), plus the six Southwest airports extended through December 26. The December 24 snapshot
+supports earlier dates. These voluntary waivers affect only the dated holiday guide.
