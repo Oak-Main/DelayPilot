@@ -63,7 +63,6 @@ test('dated advisories say they expired and leave the homepage after their trave
   await expect(page.getByText('Expired: these travel dates have passed')).toHaveCount(2)
 })
 
-
 test('homepage follows original travel dates, not replacement deadlines', async ({ page }) => {
   const link = page.locator(`#guides a[href="${advisory}"]`)
   await page.clock.setFixedTime(new Date('2026-12-26T16:00:00Z'))

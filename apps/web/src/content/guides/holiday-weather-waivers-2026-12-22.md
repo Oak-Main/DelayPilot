@@ -131,4 +131,3 @@ Save the notice and your original itinerary. Check the ticket issue date, the ai
 Compare the offered flight’s route, cabin, dates and total price with the original before accepting. If you would rather cancel, ask whether the result is a refund or a credit, and read the conditions on any credit first. Airline notices can change during a weather event, so use each official link below to confirm the current terms. A listed waiver does not show that your flight will be delayed or cancelled.
 
 Flight information can change quickly. Confirm critical details with the operating airline and airport.
-
