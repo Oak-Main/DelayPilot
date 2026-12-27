@@ -72,7 +72,7 @@ Delta has extended this notice since our first reading.
 
 ### Northeast Coastal Storm · December 28–29
 
-JetBlue posted this separate waiver on December 26 at 1 p.m. ET (10 a.m. PT).
+JetBlue’s separate travel alert was last updated on December 26 at 1 p.m. ET (10 a.m. PT).
 
 - **Customer notice airports:** ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH.
 - **Original travel:** December 28–29, 2026, on JetBlue-operated flights to or from these airports.

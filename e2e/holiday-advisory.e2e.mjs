@@ -99,7 +99,7 @@ test('homepage follows original travel dates, not replacement deadlines', async 
   await page.clock.setFixedTime(new Date('2026-12-30T09:59:59Z'))
   await page.reload()
   await expect(link).toBeVisible()
-  await page.clock.setFixedTime(new Date('2026-12-30T10:00:01Z'))
+  await page.clock.setFixedTime(new Date('2026-12-30T10:00:00Z'))
   await page.reload()
   await expect(link).toBeHidden()
 })

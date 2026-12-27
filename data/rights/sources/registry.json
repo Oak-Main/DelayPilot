@@ -812,7 +812,7 @@
       "type": "voluntary_commitment",
       "evidenceClass": "primary",
       "citableForRuleValues": true,
-      "publishedDate": "2026-12-26",
+      "publishedDate": null,
       "effectiveDate": null,
       "lastVerifiedAt": "2026-12-27T04:09:08Z",
       "nextReviewDue": "2027-01-26",
@@ -821,8 +821,8 @@
       "etag": null,
       "status": "active",
       "lastFetchAttemptAt": "2026-12-27T04:09:08Z",
-      "lastFetchOutcome": "Official page opened and relied-on text read via web retrieval; updated December 26, 2026 at 1 p.m. ET.",
-      "notes": "The Dec. 26 Northeast Coastal Storm customer notice lists ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH for JetBlue-operated flights to or from those airports, original travel Dec. 28–29, booked before Dec. 26; change before original scheduled departure for replacement travel through Dec. 31. Change and cancellation fees and fare differences waived. For cancelled flights, the customer may choose a refund to the original payment method; group bookings of ten or more must call JetBlue to make changes."
+      "lastFetchOutcome": "Travel Alerts | JetBlue (https://www.jetblue.com/travel-alerts)\nCrawled: today; Content type: text/html;",
+      "notes": "The Dec. 26 Northeast Coastal Storm customer notice lists ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH for JetBlue-operated flights to or from those airports, original travel Dec. 28–29, booked before Dec. 26; change before original scheduled departure for replacement travel through Dec. 31. Change and cancellation fees and fare differences waived. For cancelled flights, the customer may choose a refund to the original payment method; group bookings of ten or more must call JetBlue to make changes. Dec. 26 PT retrieval proof (verbatim provision): “prior to the departure time of their originally scheduled flight”. The returned URL matches the registered URL; the retrieval tool did not expose an HTTP status or ETag."
     },
     {
       "id": "jetblue-northeast-coastal-agent-2026-12-26",
@@ -841,8 +841,8 @@
       "etag": null,
       "status": "active",
       "lastFetchAttemptAt": "2026-12-27T04:09:08Z",
-      "lastFetchOutcome": "Official page opened and relied-on text read via web retrieval; updated December 26, 2026 at 1 p.m. ET.",
-      "notes": "Agency notice WXB6VFTK26 includes PWM in addition to the 11 customer-listed airports; JetBlue-operated flights on JetBlue ticket stock (279) only. Same original dates, booking cutoff, replacement deadline and fee relief. PWM does not appear in the customer notice."
+      "lastFetchOutcome": "Travel Agent Waiver Codes | JetBlue (https://www.jetblue.com/travel-agents/travel-agent-waiver-codes)\nCrawled: today; Content type: text/html;",
+      "notes": "Agency notice WXB6VFTK26 includes PWM in addition to the 11 customer-listed airports; JetBlue-operated flights on JetBlue ticket stock (279) only. Same original dates, booking cutoff, replacement deadline and fee relief. PWM does not appear in the customer notice. Dec. 26 PT retrieval proof (verbatim provision): “Eligible flights: JetBlue operated flights, issued on JetBlue (279) ticket stock only”. The returned URL matches the registered URL; the retrieval tool did not expose an HTTP status or ETag."
     },
     {
       "id": "southwest-weather-2026-12-22",

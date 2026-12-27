@@ -6,5 +6,5 @@
  * Kept this small because it ships on every page.
  */
 for (const element of document.querySelectorAll<HTMLElement>('[data-dp-ends]')) {
-  if (Date.now() > Number(element.dataset['dpEnds'])) element.toggleAttribute('hidden')
+  if (Date.now() >= Number(element.dataset['dpEnds'])) element.toggleAttribute('hidden')
 }
