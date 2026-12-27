@@ -92,10 +92,14 @@ test('homepage follows original travel dates, not replacement deadlines', async 
   await page.goto('/')
   await expect(link).toBeVisible()
   await expect(page.locator('#guides')).toContainText('December 28–29, 2026')
+  await expect(link.locator('xpath=ancestor::li[1]')).toHaveAttribute(
+    'data-dp-ends',
+    String(Date.parse('2026-12-30T10:00:00Z')),
+  )
   await page.clock.setFixedTime(new Date('2026-12-30T09:59:59Z'))
   await page.reload()
   await expect(link).toBeVisible()
-  await page.clock.setFixedTime(new Date('2026-12-30T10:00:00Z'))
+  await page.clock.setFixedTime(new Date('2026-12-30T10:00:01Z'))
   await page.reload()
   await expect(link).toBeHidden()
 })
