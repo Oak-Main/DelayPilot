@@ -956,6 +956,8 @@
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
         "jetblue-buffalo-agent-2026-12-24",
+        "jetblue-northeast-coastal-customer-2026-12-26",
+        "jetblue-northeast-coastal-agent-2026-12-26",
         "southwest-weather-2026-12-22",
         "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22"
@@ -964,7 +966,7 @@
       "internalRefs": [],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 17,
+      "claimCount": 20,
       "unsourcedClaimCount": 0
     }
   ]
