@@ -13,6 +13,24 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
 
   const main = page.locator('main')
   await expect(main).toContainText('stock (279)')
+  await expect(
+    main.getByRole('heading', { name: 'Northeast Coastal Storm · December 28–29' }),
+  ).toBeVisible()
+  await expect(main).toContainText(
+    'Customer notice airports: ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH.',
+  )
+  await expect(main).toContainText('Booked: before December 26, 2026.')
+  await expect(main).toContainText(
+    'Book the change: before the original flight’s scheduled departure.',
+  )
+  await expect(main).toContainText('Replacement travel: through December 31, 2026.')
+  await expect(main).toContainText(
+    'Portland (PWM) is listed in the agency terms but not in the customer notice.',
+  )
+  await expect(main).toContainText('WXB6VFTK26')
+  await expect(
+    main.getByRole('heading', { name: 'Buffalo (BUF) · December 25 only' }),
+  ).toBeVisible()
   await expect(main).toContainText('December 27 is the last replacement travel date')
   await expect(main).toContainText('BWI, BUF, ISP, LGA, ROC, DCA: December 22–26')
   await expect(main).toContainText('PHL, PVD, PWM, RIC: December 22–24')
@@ -38,7 +56,12 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
     'https://www.united.com/en/us/fly/travel/trip-planning/travel-alerts.html',
     'https://www.aircanada.com/ca/en/aco/home/fly/flight-information/flight-disruption-guide.html?advisory=holiday-rebooking',
   ]) {
-    await expect(page.locator(`a[href="${url}"]`)).toBeVisible()
+    const links = page.locator(`#article-sources-list a[href="${url}"]`)
+    const isJetBlue = url.startsWith('https://www.jetblue.com/')
+    await expect(links).toHaveCount(isJetBlue ? 2 : 1)
+    for (const link of await links.all()) {
+      await expect(link).toBeVisible()
+    }
   }
 })
 
@@ -65,10 +88,14 @@ test('dated advisories say they expired and leave the homepage after their trave
 
 test('homepage follows original travel dates, not replacement deadlines', async ({ page }) => {
   const link = page.locator(`#guides a[href="${advisory}"]`)
-  await page.clock.setFixedTime(new Date('2026-12-26T16:00:00Z'))
+  await page.clock.setFixedTime(new Date('2026-12-29T16:00:00Z'))
   await page.goto('/')
   await expect(link).toBeVisible()
-  await page.clock.setFixedTime(new Date('2026-12-27T16:00:00Z'))
+  await expect(page.locator('#guides')).toContainText('December 28–29, 2026')
+  await page.clock.setFixedTime(new Date('2026-12-30T09:59:59Z'))
+  await page.reload()
+  await expect(link).toBeVisible()
+  await page.clock.setFixedTime(new Date('2026-12-30T10:00:00Z'))
   await page.reload()
   await expect(link).toBeHidden()
 })

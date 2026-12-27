@@ -1,22 +1,24 @@
 ---
 title: 'Holiday weather waivers: five airlines, December 26, 2026'
-description: 'American, Delta, JetBlue, Southwest and United weather waivers for December 22–26, 2026: airports, travel dates, ticket cutoffs and rebooking deadlines.'
+description: 'JetBlue’s Northeast Coastal Storm waiver covers December 28–29, 2026, with earlier American, Delta, Southwest, United and JetBlue waiver terms recorded separately.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'Southwest extended its Northeast waiver through December 26 for BWI, BUF, ISP, LGA, ROC and DCA. JetBlue’s Buffalo waiver covered December 25 flights only. Its December 27 date is for replacement travel. Check the airport, original flight date and change deadline separately before rebooking. Earlier American, Delta and United notices and the separate Air Canada offer are recorded below.'
+answerFirst: 'JetBlue’s new Northeast Coastal Storm waiver covers eligible December 28–29 flights booked before December 26, with replacement travel through December 31. Make changes before the original departure and check the airport list below; PWM is listed only in the agency notice, so confirm with your seller. The earlier Buffalo and other carrier notices remain separate.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
   - delta-southeast-midwest-weather-2026-12-22
   - jetblue-weather-2026-12-22
   - jetblue-buffalo-agent-2026-12-24
+  - jetblue-northeast-coastal-customer-2026-12-26
+  - jetblue-northeast-coastal-agent-2026-12-26
   - southwest-weather-2026-12-22
   - united-weather-2026-12-24
   - air-canada-nonstop-2026-12-22
 reviewedAt: '2026-12-26'
 nextReviewDue: '2027-01-20'
-travelDatesEnd: '2026-12-26'
+travelDatesEnd: '2026-12-29'
 indexable: false
 author: content-editorial-lead
 topics:
@@ -27,7 +29,7 @@ topics:
 
 Find the airline that issued your ticket, then check your airport and original travel date against that carrier’s entry below. A waiver from one airline does not apply to another airline’s ticket.
 
-**Dated advisory — December 26, 2026.** We rechecked Southwest and JetBlue’s Buffalo notice on December 26. Other weather terms below reflect the December 24 review. Earlier travel dates have passed. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+**Dated advisory — December 26, 2026.** We rechecked Southwest and JetBlue’s Buffalo notice earlier on December 26, then verified both notices for JetBlue’s new Northeast Coastal Storm waiver. Other weather terms below reflect the December 24 review. Check each entry’s original travel dates separately. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
 
 A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
 
@@ -67,6 +69,22 @@ Delta has extended this notice since our first reading.
 **Airports:** AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, HSV, IAH, ICT, INL, JAN, JAX, LFT, LIT, MCI, MEM, MLU, MSP, MSY, MYR, OKC, OMA, RST, SAV, SHV, TLH, TUL.
 
 ## JetBlue
+
+### Northeast Coastal Storm · December 28–29
+
+JetBlue posted this separate waiver on December 26 at 1 p.m. ET (10 a.m. PT).
+
+- **Customer notice airports:** ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH.
+- **Original travel:** December 28–29, 2026, on JetBlue-operated flights to or from these airports.
+- **Booked:** before December 26, 2026.
+- **Book the change:** before the original flight’s scheduled departure.
+- **Replacement travel:** through December 31, 2026.
+
+JetBlue waives change and cancellation fees and fare differences for eligible travel. If JetBlue cancels your flight, the customer notice offers a refund to the original payment method. Groups of ten or more must call JetBlue to make changes.
+
+**Agency notice only:** Portland (PWM) is listed in the agency terms but not in the customer notice. The agency waiver code is WXB6VFTK26, for JetBlue-operated flights on JetBlue ticket stock (279). If you are traveling to or from PWM, confirm coverage with the seller of your ticket before changing anything. Do not assume PWM is covered by the customer notice.
+
+December 31 is the replacement travel deadline, not an extension of the eligible original travel dates or the time to make a change.
 
 ### Buffalo (BUF) · December 25 only
 

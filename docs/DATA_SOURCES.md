@@ -370,3 +370,17 @@ The United record in registry version 2026-12-24.1 supports the dated advisory a
 Registry 2026-12-26.1 records the JetBlue Buffalo notice and agency terms (WXB6LUEP26, stock
 279), plus the six Southwest airports extended through December 26. The December 24 snapshot
 supports earlier dates. These voluntary waivers affect only the dated holiday guide.
+
+## December 26, 2026 – JetBlue Northeast Coastal Storm waiver
+
+Registry 2026-12-26.2 adds separate customer and agency records for the notice posted
+December 26 at 1 p.m. ET (10 a.m. PT), both read via web retrieval at 2026-12-27T04:09:08Z.
+The customer notice lists 11 airports and covers JetBlue-operated original travel December 28–29
+for trips booked before December 26. Changes precede original departure; replacement travel may
+run through December 31. The agency notice WXB6VFTK26 adds PWM and limits eligibility to
+JetBlue ticket stock 279. PWM is not in the customer list; confirm with the ticket seller.
+Sources: https://www.jetblue.com/travel-alerts and
+https://www.jetblue.com/travel-agents/travel-agent-waiver-codes.
+The original travel window, not the replacement window, controls homepage visibility.
+Only the existing dated noindex holiday guide is affected; the earlier Buffalo record, other
+carrier records and rights rule sets remain unchanged.
