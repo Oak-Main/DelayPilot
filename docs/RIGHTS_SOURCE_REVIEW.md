@@ -620,3 +620,17 @@ https://www.jetblue.com/travel-agents/travel-agent-waiver-codes.
 The original travel window, not the replacement window, controls homepage visibility.
 Only the existing dated noindex holiday guide is affected; the earlier Buffalo record, other
 carrier records and rights rule sets remain unchanged.
+
+## December 27, 2026 – SAN airport/downtown bus detour
+
+Reviewer: GPT/Codex, under the owner's scoped December 27 authorization. The following official
+source pages were opened and relied-on provisions read in web retrieval; the clock at completion
+was 2026-12-27T22:20:07Z. HTTP response status, ETag and normalized text hash were not exposed.
+
+- MTS: https://www.sdmts.com/getting-around/alerts-detours. The route 992/923 notice states “On Dec 28, from 4:00 AM to 2:00 PM”; it was marked updated December 23. It lists route 992's skipped North Harbor Drive stops and replacement stops at Pacific Highway & Grape and Broadway & Kettner.
+- SAN: https://www.san.org/before-you-go-travel-tips/public-transportation/. The Flyer section describes service between Old Town Transit Center and Terminals 1 and 2, free of charge.
+- Organizer: https://holidaybowl.com/news/miscellaneous/port-of-san-port-of-san-diego-holiday-bowl-parade-presented-by-kaiser-permanente-set-for-monday-december-28-at-800-a-m/. The December 21 posting (December 16 dateline) confirms the December 28 parade and 5K. It is corroborating event context, not the detour authority.
+
+Only local ground-access context was rechecked December 27. Carrier notices and their prior review
+dates are unchanged. No rule sets, flight-status claims, commercial surfaces, routes or indexing
+settings changed. The note states its own cutoff rather than extending the carrier advisory.

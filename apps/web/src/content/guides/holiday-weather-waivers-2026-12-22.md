@@ -1,6 +1,6 @@
 ---
 title: 'Holiday weather waivers: five airlines, December 26, 2026'
-description: 'JetBlue’s Northeast Coastal Storm waiver covers December 28–29, 2026, with earlier American, Delta, Southwest, United and JetBlue waiver terms recorded separately.'
+description: 'JetBlue Northeast Coastal Storm waiver: December 28–29, 2026. SAN airport bus detours: December 28, 4 a.m.–2 p.m. PT.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
@@ -16,7 +16,11 @@ sources:
   - southwest-weather-2026-12-22
   - united-weather-2026-12-24
   - air-canada-nonstop-2026-12-22
-reviewedAt: '2026-12-26'
+  - sdmts-holiday-bowl-detour-2026-12-28
+  - san-airport-public-transportation-2026-12-27
+contextSources:
+  - holiday-bowl-parade-2026-12-28
+reviewedAt: '2026-12-27'
 nextReviewDue: '2027-01-20'
 travelDatesEnd: '2026-12-29'
 indexable: false
@@ -32,6 +36,14 @@ Find the airline that issued your ticket, then check your airport and original t
 **Dated advisory — December 26, 2026.** We rechecked Southwest and JetBlue’s Buffalo notice earlier on December 26, then verified both notices for JetBlue’s new Northeast Coastal Storm waiver. Other weather terms below reflect the December 24 review. Check each entry’s original travel dates separately. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
 
 A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
+
+## San Diego (SAN) airport access · December 28 only
+
+**Monday, December 28, 2026 · 4 a.m.–2 p.m. PT.** For the Holiday Bowl parade and 5K, MTS routes 992 and 923 detour from North Harbor Drive. Airport route 992 skips North Harbor Drive stops from Broadway through Hawthorn. Use Pacific Highway & Grape Street or Broadway & Kettner Boulevard.
+
+The free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-transportation/) links Old Town Transit Center with Terminals 1 and 2, not a downtown shuttle.
+
+Allow extra time; check [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) during and after this window. Ground access only, not a flight delay, cancellation or airline waiver.
 
 ## American Airlines
 

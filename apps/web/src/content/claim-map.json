@@ -1638,9 +1638,11 @@
         "jetblue-northeast-coastal-agent-2026-12-26",
         "southwest-weather-2026-12-22",
         "united-weather-2026-12-24",
-        "air-canada-nonstop-2026-12-22"
+        "air-canada-nonstop-2026-12-22",
+        "sdmts-holiday-bowl-detour-2026-12-28",
+        "san-airport-public-transportation-2026-12-27"
       ],
-      "contextSources": [],
+      "contextSources": ["holiday-bowl-parade-2026-12-28"],
       "internalRefs": [],
       "externalClaims": [
         {
@@ -1842,6 +1844,46 @@
           "needs": null,
           "lastVerifiedAt": "2026-12-27T04:09:08Z",
           "provision": "Northeast Coastal Storm agency notice, impacted cities and eligible flights; compared with customer notice."
+        },
+        {
+          "claim": "MTS schedules detours of routes 992 and 923 from North Harbor Drive on December 28, 2026, 4 a.m.–2 p.m. PT for the Holiday Bowl parade and 5K; route 992 skips North Harbor Drive stops from Broadway through Hawthorn.",
+          "sourceId": "sdmts-holiday-bowl-detour-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-27T22:20:07Z",
+          "provision": "Route 992 and 923 notice, active period and affected stops."
+        },
+        {
+          "claim": "MTS directs passengers to Pacific Highway & Grape Street or Broadway & Kettner Boulevard.",
+          "sourceId": "sdmts-holiday-bowl-detour-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-27T22:20:07Z",
+          "provision": "Alternate stops in the route detour notice."
+        },
+        {
+          "claim": "The San Diego Flyer is a free airport shuttle serving Old Town Transit Center and Terminals 1 and 2, not a downtown shuttle.",
+          "sourceId": "san-airport-public-transportation-2026-12-27",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-27T22:20:07Z",
+          "provision": "The Flyer: Free Shuttle to Old Town Transit Center; listed stops."
+        },
+        {
+          "claim": "The Holiday Bowl organizer announced the downtown parade and 5K on December 28, 2026.",
+          "sourceId": "holiday-bowl-parade-2026-12-28",
+          "evidenceClass": "secondary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-27T22:20:07Z",
+          "provision": "December 21 site announcement, dated December 16 in body; event and 5K date."
         }
       ],
       "ruleSlots": [],
