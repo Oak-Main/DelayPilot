@@ -1,6 +1,6 @@
 ---
 title: 'Holiday weather waivers: five airlines, December 26, 2026'
-description: 'JetBlue’s Northeast Coastal Storm waiver covers December 28–29, 2026. Separately, SAN airport bus detours are scheduled December 28, 4 a.m.–2 p.m. PT.'
+description: 'JetBlue Northeast Coastal Storm waiver: December 28–29, 2026. SAN airport bus detours: December 28, 4 a.m.–2 p.m. PT.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
@@ -39,13 +39,11 @@ A change waiver is a way to rebook. It does not by itself make a ticket refundab
 
 ## San Diego (SAN) airport access · December 28 only
 
-**Local transit notice — verified December 27, 2026.** On Monday, December 28, from 4 a.m. to 2 p.m. Pacific time (PT), San Diego MTS plans to divert routes 992 and 923 from North Harbor Drive for the Holiday Bowl parade and 5K. Route 992, the airport/downtown bus, will skip the North Harbor Drive stops from Broadway through Hawthorn.
+**Monday, December 28, 2026 · 4 a.m.–2 p.m. PT.** For the Holiday Bowl parade and 5K, MTS routes 992 and 923 detour from North Harbor Drive. Airport route 992 skips North Harbor Drive stops from Broadway through Hawthorn. Use Pacific Highway & Grape Street or Broadway & Kettner Boulevard.
 
-Use the MTS-listed alternatives at Pacific Highway & Grape Street or Broadway & Kettner Boulevard. Check [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) before heading to your stop; allow extra time for the trip to the airport.
+The free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-transportation/) links Old Town Transit Center with Terminals 1 and 2, not a downtown shuttle.
 
-The airport's free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-transportation/) connects Old Town Transit Center with Terminals 1 and 2. It is an alternative via Old Town, not a downtown shuttle.
-
-This scheduled detour ends at 2 p.m. PT on December 28 unless MTS updates its notice. After that time, consult the current MTS alert rather than treating this dated note as active. This is ground-access guidance only, not a flight cancellation, delay or airline change waiver.
+Consult [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) for updates during and after the scheduled window. Ground access only, not a flight delay, cancellation or airline waiver.
 
 ## American Airlines
 

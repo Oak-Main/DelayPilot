@@ -15,14 +15,16 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
   await expect(
     main.getByRole('heading', { name: 'San Diego (SAN) airport access · December 28 only' }),
   ).toBeVisible()
-  await expect(main).toContainText('from 4 a.m. to 2 p.m. Pacific time (PT)')
+  await expect(main).toContainText('4 a.m.–2 p.m. PT')
   await expect(main).toContainText('routes 992 and 923')
   await expect(main).toContainText('from Broadway through Hawthorn')
   await expect(main).toContainText('Pacific Highway & Grape Street or Broadway & Kettner Boulevard')
   await expect(main).toContainText('Old Town Transit Center with Terminals 1 and 2')
   await expect(main).toContainText('not a downtown shuttle')
-  await expect(main).toContainText('This is ground-access guidance only')
-  await expect(main).toContainText('After that time, consult the current MTS alert')
+  await expect(main).toContainText(
+    'Ground access only, not a flight delay, cancellation or airline waiver',
+  )
+  await expect(main).toContainText('for updates during and after the scheduled window')
   await expect(main).toContainText('stock (279)')
   await expect(
     main.getByRole('heading', { name: 'Northeast Coastal Storm · December 28–29' }),
