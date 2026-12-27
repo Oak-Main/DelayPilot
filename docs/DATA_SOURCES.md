@@ -388,3 +388,12 @@ https://www.jetblue.com/travel-agents/travel-agent-waiver-codes.
 The original travel window, not the replacement window, controls homepage visibility.
 Only the existing dated noindex holiday guide is affected; the earlier Buffalo record, other
 carrier records and rights rule sets remain unchanged.
+
+## December 27, 2026 – SAN local ground-access note
+
+Registry 2026-12-27.1 adds the MTS detour notice, SAN public-transportation page and the Holiday
+Bowl organizer's parade announcement. All three are ground-access context only, not sources for
+passenger-rights rule values or airline waiver terms. Reviewed at 2026-12-27T22:20:07Z via web retrieval.
+The existing noindex holiday advisory contains the separate December 28, 4 a.m.–2 p.m. PT window,
+route 992's skipped stops, alternate stops, and the Flyer via Old Town. The existing weather-waiver
+original travel dates, source verification times and expiry are unchanged. No provider or paid call.

@@ -12,6 +12,17 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
 
   const main = page.locator('main')
+  await expect(
+    main.getByRole('heading', { name: 'San Diego (SAN) airport access · December 28 only' }),
+  ).toBeVisible()
+  await expect(main).toContainText('from 4 a.m. to 2 p.m. Pacific time (PT)')
+  await expect(main).toContainText('routes 992 and 923')
+  await expect(main).toContainText('from Broadway through Hawthorn')
+  await expect(main).toContainText('Pacific Highway & Grape Street or Broadway & Kettner Boulevard')
+  await expect(main).toContainText('Old Town Transit Center with Terminals 1 and 2')
+  await expect(main).toContainText('not a downtown shuttle')
+  await expect(main).toContainText('This is ground-access guidance only')
+  await expect(main).toContainText('After that time, consult the current MTS alert')
   await expect(main).toContainText('stock (279)')
   await expect(
     main.getByRole('heading', { name: 'Northeast Coastal Storm · December 28–29' }),
@@ -55,6 +66,8 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
     'https://www.southwest.com/travel-advisory/',
     'https://www.united.com/en/us/fly/travel/trip-planning/travel-alerts.html',
     'https://www.aircanada.com/ca/en/aco/home/fly/flight-information/flight-disruption-guide.html?advisory=holiday-rebooking',
+    'https://www.sdmts.com/getting-around/alerts-detours',
+    'https://www.san.org/before-you-go-travel-tips/public-transportation/',
   ]) {
     const links = page.locator(`#article-sources-list a[href="${url}"]`)
     const isJetBlue = url.startsWith('https://www.jetblue.com/')

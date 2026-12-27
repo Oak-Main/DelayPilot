@@ -1,6 +1,6 @@
 ---
 title: 'Holiday weather waivers: five airlines, December 26, 2026'
-description: 'JetBlue’s Northeast Coastal Storm waiver covers December 28–29, 2026, with earlier American, Delta, Southwest, United and JetBlue waiver terms recorded separately.'
+description: 'JetBlue’s Northeast Coastal Storm waiver covers December 28–29, 2026. Separately, SAN airport bus detours are scheduled December 28, 4 a.m.–2 p.m. PT.'
 pageType: guide
 status: published
 intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
@@ -16,7 +16,11 @@ sources:
   - southwest-weather-2026-12-22
   - united-weather-2026-12-24
   - air-canada-nonstop-2026-12-22
-reviewedAt: '2026-12-26'
+  - sdmts-holiday-bowl-detour-2026-12-28
+  - san-airport-public-transportation-2026-12-27
+contextSources:
+  - holiday-bowl-parade-2026-12-28
+reviewedAt: '2026-12-27'
 nextReviewDue: '2027-01-20'
 travelDatesEnd: '2026-12-29'
 indexable: false
@@ -32,6 +36,16 @@ Find the airline that issued your ticket, then check your airport and original t
 **Dated advisory — December 26, 2026.** We rechecked Southwest and JetBlue’s Buffalo notice earlier on December 26, then verified both notices for JetBlue’s new Northeast Coastal Storm waiver. Other weather terms below reflect the December 24 review. Check each entry’s original travel dates separately. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
 
 A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
+
+## San Diego (SAN) airport access · December 28 only
+
+**Local transit notice — verified December 27, 2026.** On Monday, December 28, from 4 a.m. to 2 p.m. Pacific time (PT), San Diego MTS plans to divert routes 992 and 923 from North Harbor Drive for the Holiday Bowl parade and 5K. Route 992, the airport/downtown bus, will skip the North Harbor Drive stops from Broadway through Hawthorn.
+
+Use the MTS-listed alternatives at Pacific Highway & Grape Street or Broadway & Kettner Boulevard. Check [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) before heading to your stop; allow extra time for the trip to the airport.
+
+The airport's free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-transportation/) connects Old Town Transit Center with Terminals 1 and 2. It is an alternative via Old Town, not a downtown shuttle.
+
+This scheduled detour ends at 2 p.m. PT on December 28 unless MTS updates its notice. After that time, consult the current MTS alert rather than treating this dated note as active. This is ground-access guidance only, not a flight cancellation, delay or airline change waiver.
 
 ## American Airlines
 
