@@ -43,7 +43,7 @@ A change waiver is a way to rebook. It does not by itself make a ticket refundab
 
 The free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-transportation/) links Old Town Transit Center with Terminals 1 and 2, not a downtown shuttle.
 
-Consult [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) for updates during and after the scheduled window. Ground access only, not a flight delay, cancellation or airline waiver.
+Allow extra time; check [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) during and after this window. Ground access only, not a flight delay, cancellation or airline waiver.
 
 ## American Airlines
 

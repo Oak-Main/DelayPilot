@@ -24,7 +24,8 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
   await expect(main).toContainText(
     'Ground access only, not a flight delay, cancellation or airline waiver',
   )
-  await expect(main).toContainText('for updates during and after the scheduled window')
+  await expect(main).toContainText('Allow extra time')
+  await expect(main).toContainText('during and after this window')
   await expect(main).toContainText('stock (279)')
   await expect(
     main.getByRole('heading', { name: 'Northeast Coastal Storm · December 28–29' }),
