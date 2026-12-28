@@ -724,3 +724,15 @@ either total.
 Later on 2026-12-24 the owner asked for a passenger-rights wording revision: a notice at the top of every
 article, a fuller disclaimer, separate EU and UK rows and dated corrections. Documents rose to 328,500 B
 (327,054 B measured) and the whole build to 447,500 B (445,622 B measured). Per-page budgets did not move.
+
+## 2026-12-28: Cuba airspace advisory and carrier waiver update
+
+The owner explicitly authorized a measured-only aggregate ceiling increase, preserving all other
+limits. The hosted [PR #54 budget job](https://github.com/Oak-Main/DelayPilot/actions/runs/52370350387/job/161984628592)
+for head `3728acab22345dbb173efc88e71a869b5fb7e329` measured documents at 328,718 B gz
+against the previous 328,500 B ceiling: 218 B over, the sole failure of 262 budget checks. The
+whole-build total passed its 447,500 B ceiling. Raise only `global.documentWireBytesTotal` to
+328,718 B (exactly the measured overage, zero added headroom); leave the whole-build ceiling,
+per-route budgets, JavaScript and CSS ceilings, and every other limit unchanged. This is an
+aggregate of documents, not a transfer a visitor incurs. The revised ceiling still requires a
+fresh budget run on the resulting revision; this record does not claim that run has passed.

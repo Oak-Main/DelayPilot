@@ -948,7 +948,7 @@
       "indexable": false,
       "servedThisBuild": true,
       "inSitemap": false,
-      "reviewedAt": "2026-12-27",
+      "reviewedAt": "2026-12-28",
       "nextReviewDue": "2027-01-20",
       "sources": [
         "american-weather-2026-12-22",
@@ -956,19 +956,27 @@
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
         "jetblue-buffalo-agent-2026-12-24",
-        "jetblue-northeast-coastal-customer-2026-12-26",
-        "jetblue-northeast-coastal-agent-2026-12-26",
         "southwest-weather-2026-12-22",
         "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22",
         "sdmts-holiday-bowl-detour-2026-12-28",
-        "san-airport-public-transportation-2026-12-27"
+        "san-airport-public-transportation-2026-12-27",
+        "faa-havana-fir-2026-12-28",
+        "faa-operations-plan-2026-12-28",
+        "american-cuba-2026-12-28",
+        "delta-cuba-consumer-2026-12-28",
+        "delta-cuba-agency-2026-12-28",
+        "southwest-cuba-2026-12-28",
+        "jetblue-northeast-coastal-consumer-2026-12-28",
+        "jetblue-northeast-coastal-agent-2026-12-28",
+        "delta-noreaster-consumer-2026-12-28",
+        "delta-noreaster-agency-2026-12-28"
       ],
       "contextSources": ["holiday-bowl-parade-2026-12-28"],
       "internalRefs": [],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 24,
+      "claimCount": 37,
       "unsourcedClaimCount": 0
     }
   ]
