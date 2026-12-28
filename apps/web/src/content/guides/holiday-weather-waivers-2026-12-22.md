@@ -1,28 +1,36 @@
 ---
-title: 'Holiday weather waivers: five airlines, December 26, 2026'
-description: 'JetBlue Northeast Coastal Storm waiver: December 28–29, 2026. SAN airport bus detours: December 28, 4 a.m.–2 p.m. PT.'
+title: 'Cuba airspace disruption and holiday waivers: December 28, 2026'
+description: 'FAA Havana FIR restriction through December 29, Cuba airspace waivers from American, Delta and Southwest, and Northeast updates from Delta and JetBlue.'
 pageType: guide
 status: published
-intent: 'Help travelers check the December 2026 holiday weather waivers for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'JetBlue’s new Northeast Coastal Storm waiver covers eligible December 28–29 flights booked before December 26, with replacement travel through December 31. Make changes before the original departure and check the airport list below; PWM is listed only in the agency notice, so confirm with your seller. The earlier Buffalo and other carrier notices remain separate.'
+intent: 'Help travelers check Cuba airspace and holiday disruption notices for their carrier, airport and travel date before changing an itinerary.'
+answerFirst: 'FAA restrictions on covered U.S. civil flights in the Havana FIR run until December 29 at 6 a.m. PT, subject to exceptions and newer notices. Compare the separate carrier waivers for Cuba and the Northeast before changing your trip.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
   - delta-southeast-midwest-weather-2026-12-22
   - jetblue-weather-2026-12-22
   - jetblue-buffalo-agent-2026-12-24
-  - jetblue-northeast-coastal-customer-2026-12-26
-  - jetblue-northeast-coastal-agent-2026-12-26
   - southwest-weather-2026-12-22
   - united-weather-2026-12-24
   - air-canada-nonstop-2026-12-22
   - sdmts-holiday-bowl-detour-2026-12-28
   - san-airport-public-transportation-2026-12-27
+  - faa-havana-fir-2026-12-28
+  - faa-operations-plan-2026-12-28
+  - american-cuba-2026-12-28
+  - delta-cuba-consumer-2026-12-28
+  - delta-cuba-agency-2026-12-28
+  - southwest-cuba-2026-12-28
+  - jetblue-northeast-coastal-consumer-2026-12-28
+  - jetblue-northeast-coastal-agent-2026-12-28
+  - delta-noreaster-consumer-2026-12-28
+  - delta-noreaster-agency-2026-12-28
 contextSources:
   - holiday-bowl-parade-2026-12-28
-reviewedAt: '2026-12-27'
+reviewedAt: '2026-12-28'
 nextReviewDue: '2027-01-20'
-travelDatesEnd: '2026-12-29'
+travelDatesEnd: '2026-12-30'
 indexable: false
 author: content-editorial-lead
 topics:
@@ -31,11 +39,53 @@ topics:
   - united-states
 ---
 
-Find the airline that issued your ticket, then check your airport and original travel date against that carrier’s entry below. A waiver from one airline does not apply to another airline’s ticket.
+**Dated advisory — December 28, 2026.** Checked at 11:30 a.m. PT. Check your carrier, airport and ticket dates; one airline’s waiver does not cover another airline’s ticket.
 
-**Dated advisory — December 26, 2026.** We rechecked Southwest and JetBlue’s Buffalo notice earlier on December 26, then verified both notices for JetBlue’s new Northeast Coastal Storm waiver. Other weather terms below reflect the December 24 review. Check each entry’s original travel dates separately. We last read the Air Canada notice on December 22. For the earlier Seattle notices from Alaska and Delta, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+## Cuba airspace disruption · December 28–29
 
-A change waiver is a way to rebook. It does not by itself make a ticket refundable or guarantee a refund.
+FAA emergency NOTAM A0060/26 restricts covered U.S. civil flight operations at all altitudes in the Havana FIR (MUFH), **December 28, 14:35 UTC (6:35 a.m. PT), until December 29, 14:00 UTC (6 a.m. PT)**, subject to FAA-approved exceptions, emergency deviations and later notices. It is not a universal entry ban or an individual flight status. The FAA operations plan confirms related air-traffic flow restrictions.
+
+### American Airlines · Cuban airspace
+
+- **Airports (to/from/through):** CMW, CCS, HAV, HOG, MAR, OCJ, SNU, SCU, TQO, VRA.
+- **Original travel:** December 28–29; ticket bought by December 27, 2026.
+- **Change by:** December 29, 2026; replacement travel through January 1, 2027.
+
+The change fee is waived for eligible American flights in any fare class. Keep the same origin and destination cities; rebook in the same cabin or pay the difference.
+
+### Delta Air Lines · Cuban airspace
+
+- **Airports (to/from/through):** GCM, HAV, KIN, MBJ.
+- **Original travel:** December 29–30; ticket issued by December 28, 2026.
+- **Change and new departure by:** January 2, 2027.
+
+Same-cabin fare differences are waived in-window, subject to inventory; changing cities may cost more. The December 28 agency bulletin (12:24 p.m. ET) agrees for DL006 stock and eligible Delta/AFKL flights. Voluntary cancellation gives an eCredit; separate refund rules may apply.
+
+### Southwest Airlines · Cuban airspace
+
+December 28 only, to/from/through AUA, CUN, GCM, HAV, MBJ, SJO. Only significantly delayed or canceled reservations qualify for same-city-pair rebooking or standby within 14 days of original travel without an airfare increase. The broader Nor’easter waiver does not apply here. A refund may be available if Southwest cancels or significantly delays the flight and you cancel as a result.
+
+## Northeast storm waiver updates
+
+### Delta Air Lines · Nor’easter
+
+The December 27, 10:34 p.m. ET agency bulletin now agrees with the consumer notice: to/from/through ABE, BWI, BGR, BOS, BTV, MDT, BDL, YUL, JFK, LGA, EWR, ORF, PHL, PWM, PVD, RIC, ROC, SYR, IAD, DCA, HPN. Travel December 28–29, tickets issued by December 27; change and new departure by December 31. Agency: DL006 stock and eligible Delta/AFKL flights. Same-cabin fare relief in-window is subject to inventory; voluntary cancellation gives an eCredit. Separate refund rules may apply.
+
+### JetBlue · Northeast Coastal Storm
+
+- **Customer notice airports:** ALB, BWI, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, DCA, HPN, ORH.
+- **Original travel:** December 28–29, 2026, on JetBlue-operated flights to or from these airports.
+- **Booked:** before December 26, 2026.
+- **Book the change:** before the original flight’s scheduled departure.
+- **Replacement travel:** through December 31, 2026.
+
+Change/cancellation fees and fare differences are waived; passengers with canceled flights can choose a refund to the original payment method. Groups of ten or more must call JetBlue.
+
+**Agency notice only:** Portland (PWM) is not in the customer notice. Agency waiver WXB6VFTK26 covers JetBlue-operated flights on JetBlue ticket stock (279); confirm PWM coverage with your seller.
+
+December 31 is the replacement travel deadline, not an extension of eligible original travel dates or the time to make a change.
+
+A change waiver does not by itself make a ticket refundable. Check the latest FAA and carrier notices before changing or canceling.
 
 ## San Diego (SAN) airport access · December 28 only
 
@@ -45,119 +95,68 @@ The free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-
 
 Allow extra time; check [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) during and after this window. Ground access only, not a flight delay, cancellation or airline waiver.
 
-## American Airlines
+## Earlier holiday waivers (historical record)
 
-The notice below applies to American flights to, through or from the listed airports, in any fare class including Basic Economy. The ticket must have been bought by **December 20, 2026**. Keep the same origin and destination, and rebook in the same cabin or pay the difference. Travel outside the notice can involve a fare difference.
+**December 26 record.** The new notices are above. Earlier Southwest and JetBlue Buffalo terms were checked December 26; other weather terms December 24; Air Canada December 22. For earlier Alaska and Delta notices, see our [December 21 Seattle record](/guides/seattle-weather-waivers-2026-12-21/).
+
+## American Airlines
 
 ### East Coast
 
-- **Airports:** BOS, BWI, CLT, DCA, EWR, FLL, HPN, IAD, JFK, LGA, MIA, PHL.
-- **Original travel:** December 23–24, 2026.
-- **Book the change by:** December 24, 2026.
-- **Replacement travel:** December 22–27, 2026.
-
-An earlier Dallas-Fort Worth notice covered travel on December 22, with changes booked that same day. American no longer lists it.
+BOS, BWI, CLT, DCA, EWR, FLL, HPN, IAD, JFK, LGA, MIA, PHL. Original travel December 23–24; buy by December 20, change by December 24, replacement December 22–27. American flights to/from/through, any fare including Basic Economy; keep both cities and cabin or pay the difference. Earlier DFW notice: December 22 travel and changes that day; no longer listed as of December 24.
 
 ## Delta Air Lines
 
-Delta publishes two separate airport lists, with different dates. Both cover travel to, from or through the listed airport. Delta waives the fare difference for the same cabin within that window, but a difference may apply if the original booking class is not available, or if you change the origin or destination. Canceling by choice gives a credit toward a later Delta ticket, not a refund. The notices give dates without a cutoff hour or time zone.
+Earlier travel to/from/through airports below; fare relief in same cabin, subject to inventory and unchanged cities. Voluntary cancellation offers eCredit under the notice, distinct from other refund rules. Notices gave dates but no cutoff hour.
 
 ### Northeast and Mid-Atlantic
 
-Delta has extended this notice since our first reading.
-
-- **Original travel:** December 23–25, 2026.
-- **Ticket issued by:** December 24, 2026.
-- **Change the flight and begin the new trip by:** December 29, 2026.
-
-**Airports:** ALB, BDL, BOS, BUF, BWI, CLT, DCA, EWR, FAY, GSO, HPN, IAD, JFK, LGA, MDT, ORF, PHL, PVD, PWM, RDU, RIC, ROA, ROC, YYZ.
+Original travel December 23–25; ticket issued by December 24; change and new departure by December 29. Extended notice: ALB, BDL, BOS, BUF, BWI, CLT, DCA, EWR, FAY, GSO, HPN, IAD, JFK, LGA, MDT, ORF, PHL, PVD, PWM, RDU, RIC, ROA, ROC, YYZ.
 
 ### Southeast and Midwest
 
-- **Original travel:** December 23–24, 2026.
-- **Ticket issued by:** December 21, 2026.
-- **Change the flight and begin the new trip by:** December 27, 2026.
-
-**Airports:** AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, HSV, IAH, ICT, INL, JAN, JAX, LFT, LIT, MCI, MEM, MLU, MSP, MSY, MYR, OKC, OMA, RST, SAV, SHV, TLH, TUL.
+Original travel December 23–24; issued by December 21; change and new departure by December 27. AGS, ATL, BHM, BJI, BNA, BTR, CAE, CHA, CHS, CID, DHN, DLH, DSM, ECP, HIB, HOU, HSV, IAH, ICT, INL, JAN, JAX, LFT, LIT, MCI, MEM, MLU, MSP, MSY, MYR, OKC, OMA, RST, SAV, SHV, TLH, TUL.
 
 ## JetBlue
 
-### Northeast Coastal Storm · December 28–29
-
-JetBlue’s separate travel alert was last updated on December 26 at 1 p.m. ET (10 a.m. PT).
-
-- **Customer notice airports:** ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH.
-- **Original travel:** December 28–29, 2026, on JetBlue-operated flights to or from these airports.
-- **Booked:** before December 26, 2026.
-- **Book the change:** before the original flight’s scheduled departure.
-- **Replacement travel:** through December 31, 2026.
-
-JetBlue waives change and cancellation fees and fare differences for eligible travel. If JetBlue cancels your flight, the customer notice offers a refund to the original payment method. Groups of ten or more must call JetBlue to make changes.
-
-**Agency notice only:** Portland (PWM) is listed in the agency terms but not in the customer notice. The agency waiver code is WXB6VFTK26, for JetBlue-operated flights on JetBlue ticket stock (279). If you are traveling to or from PWM, confirm coverage with the seller of your ticket before changing anything. Do not assume PWM is covered by the customer notice.
-
-December 31 is the replacement travel deadline, not an extension of the eligible original travel dates or the time to make a change.
+Earlier waivers covered JetBlue-operated flights to/from the cities listed. Change/cancel fees and fare differences waived; changes before original departure; passengers with canceled flights could choose original-payment-method refunds. Groups of ten or more must call JetBlue.
 
 ### Buffalo (BUF) · December 25 only
 
-The waiver covered JetBlue-operated travel to or from Buffalo booked before December 24. JetBlue waived change and cancellation fees and fare differences. Its agency terms specify tickets issued on JetBlue stock (279). Changes had to be made before the original scheduled departure. **December 27 is the last replacement travel date.** It does not extend the change deadline. Customers whose flights were cancelled could choose a refund to the original form of payment.
-
-The following two earlier waivers also applied to JetBlue-operated flights to or from the cities listed.
+Booked before December 24; agency terms on stock 279. **December 27 is the last replacement travel date.** It does not extend the change deadline.
 
 ### East Coast
 
-- **Airports:** ALB, ATL, BDL, BOS, BWI, CHS, CLT, DCA, EWR, HPN, ISP, JFK, LGA, ORH, PHL, PQI, PVD, PWM.
-- **Original travel:** Thursday, December 24, 2026.
-- **Booked:** before Monday, December 21, 2026.
-- **Book the change:** before the originally scheduled flight departs.
-- **Replacement travel:** through Wednesday, December 30, 2026.
+ALB, ATL, BDL, BOS, BWI, CHS, CLT, DCA, EWR, HPN, ISP, JFK, LGA, ORH, PHL, PQI, PVD, PWM. Travel December 24, booked before December 21; replacement through December 30.
 
 ### Florida
 
-- **Airports:** EYW, FLL, JAX, MCO, RSW, SRQ, TPA, VRB and West Palm Beach (listed as DJT).
-- **Original travel:** Wednesday, December 23, through Thursday, December 24, 2026.
-- **Booked:** before Tuesday, December 22, 2026.
-- **Book the change:** before the originally scheduled flight departs.
-- **Replacement travel:** through Wednesday, December 30, 2026.
-
-For both waivers, JetBlue says it will waive change and cancellation fees and fare differences. Its notices separately say customers whose flights are cancelled may opt for a refund to the original form of payment. Groups of ten or more must call JetBlue to make changes.
+EYW, FLL, JAX, MCO, RSW, SRQ, TPA, VRB and West Palm Beach (listed as DJT). Travel December 23–24, booked before December 22; replacement through December 30.
 
 ## Southwest Airlines
 
-Southwest’s Northeast extension covers travel to, from or through the airports below. Eligible customers may rebook or travel standby between the original city pair, within 14 days of the original travel date, without paying a change in airfare. The notice reviewed states no ticket purchase cutoff.
+Earlier travel to/from/through: same city pair, rebook or standby within 14 days without an airfare increase. No purchase cutoff stated.
 
 - **Northeast extension — BWI, BUF, ISP, LGA, ROC, DCA:** December 22–26, 2026.
-- **Earlier Northeast dates — ALB, BDL, BOS, MHT, ORF, PHL, PVD, PWM, RIC:** December 22–24, 2026.
-- **Earlier Midwest dates — DSM, ICT, MCI, MSP, OMA:** December 22–24, 2026.
+- Earlier Northeast — ALB, BDL, BOS, MHT, ORF, PHL, PVD, PWM, RIC and Midwest — DSM, ICT, MCI, MSP, OMA: December 22–24.
+- Seattle (December 21–22) and Houston Hobby (December 22) were no longer listed.
 
-Earlier sections for Seattle (December 21–22) and Houston Hobby (December 22) are no longer listed.
-
-The notice also says a refund may be available if Southwest cancels or significantly delays your flight and you cancel for that reason.
+Refund may be available if Southwest cancels or significantly delays your flight and you cancel for that reason.
 
 ## United Airlines
 
-United lists three waivers for travel to or from the airports below. All three cover tickets bought on or before **December 21, 2026**. United says it will waive change fees and fare differences when the new flight is a United flight departing **December 22–25, 2026**, in the same cabin and between the same cities as originally booked. The notice gives no separate deadline for making the change.
+Earlier tickets bought by December 21: change fees/fare differences waived for United flights departing December 22–25 in original cabin and cities; no separate change deadline stated.
 
-- **East Coast — BDL, BOS, EWR, JFK, LGA, PHL, PVD:** original travel December 24, 2026.
-- **Southeast — ATL, CAE, CHS, CLT, FLL, GSO, ILM, JAX, MCO, MIA, MYR, RDU, RSW, SAV, SRQ, TPA and West Palm Beach (listed as DJT):** original travel December 23, 2026.
-- **Iowa and Wisconsin — CID, DSM, EAU, FOD, MCW:** original travel December 23, 2026.
+- East Coast — BDL, BOS, EWR, JFK, LGA, PHL, PVD: December 24.
+- Southeast — ATL, CAE, CHS, CLT, FLL, GSO, ILM, JAX, MCO, MIA, MYR, RDU, RSW, SAV, SRQ, TPA and West Palm Beach (listed as DJT): December 23.
+- Iowa and Wisconsin — CID, DSM, EAU, FOD, MCW: December 23.
 
 ## Air Canada: nonstop switch, not a weather waiver
 
-Air Canada’s notice, dated December 17, 2026, covers a holiday rebooking option. It does not depend on weather or a disrupted flight.
-
-- **Who it covers:** travelers booked on an Air Canada flight with a connection at Toronto Pearson (YYZ) or Montréal-Trudeau (YUL).
-- **Bought by:** December 17, 2026.
-- **Original travel:** December 18–24, 2026.
-- **What you can change:** the connecting trip to a nonstop flight, free of charge, if seats are available.
-- **Conditions:** the same origin and destination, a flight operated by Air Canada, and the same cabin as originally ticketed.
-
-The notice describes a voluntary change. It does not mention a refund. If you booked with Air Canada Vacations, the airline asks you to contact them directly.
+December 17 notice: Air Canada flights connecting at YYZ/YUL, tickets bought by December 17 for December 18–24 travel, may switch free to available nonstop Air Canada seats, same origin/destination and cabin. No weather or disruption required. The voluntary notice did not mention a refund; Air Canada Vacations customers should contact Air Canada Vacations.
 
 ## Before you change or cancel
 
-Save the notice and your original itinerary. Check the ticket issue date, the airport, the travel date and who sold the ticket. If you booked through an agency, ask the seller how the waiver is applied.
-
-Compare the offered flight’s route, cabin, dates and total price with the original before accepting. If you would rather cancel, ask whether the result is a refund or a credit, and read the conditions on any credit first. Airline notices can change during a weather event, so use each official link below to confirm the current terms. A listed waiver does not show that your flight will be delayed or cancelled.
+Save the notice and itinerary. Verify issue date, airport, travel dates and seller; compare the new route, cabin and total price before accepting. Ask whether cancellation means a refund or credit and read the credit conditions. An advisory does not predict an individual flight’s status. Use the official links below for current terms.
 
 Flight information can change quickly. Confirm critical details with the operating airline and airport.

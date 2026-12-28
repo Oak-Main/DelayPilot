@@ -397,3 +397,22 @@ passenger-rights rule values or airline waiver terms. Reviewed at 2026-12-27T22:
 The existing noindex holiday advisory contains the separate December 28, 4 a.m.–2 p.m. PT window,
 route 992's skipped stops, alternate stops, and the Flyer via Old Town. The existing weather-waiver
 original travel dates, source verification times and expiry are unchanged. No provider or paid call.
+
+## December 28, 2026 – Cuban airspace restriction and airline waiver updates
+
+Registry 2026-12-28.1 adds 10 separate dated source records. The official provisions were
+read via web retrieval with clock completion at 2026-12-28T19:30:22Z (December 28 PT).
+FAA NOTAM A0060/26 is a time-limited operational restriction, not a passenger entry ban,
+a flight-status assertion, or a passenger-rights rule value. FAA operations plan advisory
+079 supplies corroborating airspace-flow context only. American, Delta and Southwest
+Cuba relief are voluntary carrier-specific notices. Delta's Cuba and Nor'easter passenger
+waivers and their agency bulletins remain distinct and JetBlue's Northeast consumer and
+279-ticket-stock agency notices are separate.
+
+These sources feed only the existing dated noindex holiday advisory (`public_page`).
+No provider is connected and no runtime cache or live polling is introduced. Attribution
+uses each record's named issuing authority and canonical URL. All new records are
+non-citable for statutory rule values. The specific notice cutoff, original travel dates,
+booking requirements and replacement dates govern applicability, not the registry's
+30-day archival review interval. Earlier source records and review timestamps remain
+unchanged; no rights-rule publication or commercial surface is authorized by this review.

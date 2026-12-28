@@ -1634,13 +1634,21 @@
         "delta-southeast-midwest-weather-2026-12-22",
         "jetblue-weather-2026-12-22",
         "jetblue-buffalo-agent-2026-12-24",
-        "jetblue-northeast-coastal-customer-2026-12-26",
-        "jetblue-northeast-coastal-agent-2026-12-26",
         "southwest-weather-2026-12-22",
         "united-weather-2026-12-24",
         "air-canada-nonstop-2026-12-22",
         "sdmts-holiday-bowl-detour-2026-12-28",
-        "san-airport-public-transportation-2026-12-27"
+        "san-airport-public-transportation-2026-12-27",
+        "faa-havana-fir-2026-12-28",
+        "faa-operations-plan-2026-12-28",
+        "american-cuba-2026-12-28",
+        "delta-cuba-consumer-2026-12-28",
+        "delta-cuba-agency-2026-12-28",
+        "southwest-cuba-2026-12-28",
+        "jetblue-northeast-coastal-consumer-2026-12-28",
+        "jetblue-northeast-coastal-agent-2026-12-28",
+        "delta-noreaster-consumer-2026-12-28",
+        "delta-noreaster-agency-2026-12-28"
       ],
       "contextSources": ["holiday-bowl-parade-2026-12-28"],
       "internalRefs": [],
@@ -1816,36 +1824,6 @@
           "provision": "Buffalo waiver WXB6LUEP26, eligible flights."
         },
         {
-          "claim": "The Dec. 26 Northeast Coastal Storm customer notice lists ALB, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, HPN, ORH for JetBlue-operated flights to or from those airports, original travel Dec. 28–29, booked before Dec. 26; change before original scheduled departure for replacement travel through Dec. 31. Change and cancellation fees and fare differences waived.",
-          "sourceId": "jetblue-northeast-coastal-customer-2026-12-26",
-          "evidenceClass": "primary",
-          "verification": "verified",
-          "blocker": null,
-          "needs": null,
-          "lastVerifiedAt": "2026-12-27T04:09:08Z",
-          "provision": "Northeast Coastal Storm notice, eligibility and change terms."
-        },
-        {
-          "claim": "For cancelled flights, the customer may choose a refund to the original payment method; group bookings of ten or more must call JetBlue to make changes.",
-          "sourceId": "jetblue-northeast-coastal-customer-2026-12-26",
-          "evidenceClass": "primary",
-          "verification": "verified",
-          "blocker": null,
-          "needs": null,
-          "lastVerifiedAt": "2026-12-27T04:09:08Z",
-          "provision": "Northeast Coastal Storm notice, cancellation and group-booking paragraphs."
-        },
-        {
-          "claim": "Agency notice WXB6VFTK26 includes PWM in addition to the 11 customer-listed airports; JetBlue-operated flights on JetBlue ticket stock (279) only. Same original dates, booking cutoff, replacement deadline and fee relief. PWM does not appear in the customer notice.",
-          "sourceId": "jetblue-northeast-coastal-agent-2026-12-26",
-          "evidenceClass": "primary",
-          "verification": "verified",
-          "blocker": null,
-          "needs": null,
-          "lastVerifiedAt": "2026-12-27T04:09:08Z",
-          "provision": "Northeast Coastal Storm agency notice, impacted cities and eligible flights; compared with customer notice."
-        },
-        {
           "claim": "MTS schedules detours of routes 992 and 923 from North Harbor Drive on December 28, 2026, 4 a.m.–2 p.m. PT for the Holiday Bowl parade and 5K; route 992 skips North Harbor Drive stops from Broadway through Hawthorn.",
           "sourceId": "sdmts-holiday-bowl-detour-2026-12-28",
           "evidenceClass": "primary",
@@ -1884,6 +1862,166 @@
           "needs": null,
           "lastVerifiedAt": "2026-12-27T22:20:07Z",
           "provision": "December 21 site announcement, dated December 16 in body; event and 5K date."
+        },
+        {
+          "claim": "FAA NOTAM A0060/26 restricts covered US civil operations at all altitudes in the Havana FIR (MUFH) from December 28 14:35 UTC (6:35 a.m. PT) until December 29 14:00 UTC (6 a.m. PT), subject to later notices.",
+          "sourceId": "faa-havana-fir-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "NOTAM applicability and SFC–UNL effective period."
+        },
+        {
+          "claim": "FAA-approved operations and necessary emergency deviations are excepted as specified; this operating restriction is not a universal passenger entry ban or an individual flight status.",
+          "sourceId": "faa-havana-fir-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "NOTAM paragraphs A, B and C."
+        },
+        {
+          "claim": "FAA's December 28 operations plan reports an airspace flow program revised and extended for volume associated with restrictions from the Havana FIR NOTAM.",
+          "sourceId": "faa-operations-plan-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "ATCSCC ADVZY 079, operations plan."
+        },
+        {
+          "claim": "American Cuban-airspace waiver covers CMW, CCS, HAV, HOG, MAR, OCJ, SNU, SCU, TQO, VRA to/from/through, original travel December 28–29, ticket bought by December 27, changes by December 29 and replacement travel through January 1, 2027.",
+          "sourceId": "american-cuba-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Cuban airspace closure notice, affected airports and dates."
+        },
+        {
+          "claim": "American waives the change fee for eligible flights in any fare class; origin and destination cities stay the same, and rebooking is in the same cabin or subject to the applicable difference.",
+          "sourceId": "american-cuba-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Cuban airspace closure, change conditions."
+        },
+        {
+          "claim": "Delta's Cuban-airspace customer notice lists GCM, HAV, KIN, MBJ to/from/through, December 29–30 travel, tickets issued by December 28, change and new departure by January 2, 2027.",
+          "sourceId": "delta-cuba-consumer-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Affected cities; impacted travel and change dates; terms and conditions."
+        },
+        {
+          "claim": "Delta offers same-cabin fare difference relief subject to booking-class availability; changed origin or destination may produce fare differences, and voluntary cancellation under the notice offers an eCredit.",
+          "sourceId": "delta-cuba-consumer-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Manage Your Trip; terms and conditions."
+        },
+        {
+          "claim": "Delta's Cuban Airspace Closure agency bulletin dated December 28, 12:24 p.m. ET agrees on GCM/HAV/KIN/MBJ, December 29–30 travel, ticket issue cutoff December 28 and January 2 rebooking and departure dates; DL006 stock and specified Delta/AFKL flights qualify.",
+          "sourceId": "delta-cuba-agency-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Cuban Airspace Closure – Bulletin 1; applicability, dates, airports."
+        },
+        {
+          "claim": "Southwest's Cuban airspace closure notice covers December 28 only, AUA/CUN/GCM/HAV/MBJ/SJO to/from/through. A significant delay or cancellation is necessary for same-city-pair rebooking or standby within 14 days without an airfare increase.",
+          "sourceId": "southwest-cuba-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Cuban Airspace Closure, affected cities and option 2; separate from Nor'easter section."
+        },
+        {
+          "claim": "Southwest's Cuba notice describes possible refund eligibility when Southwest cancels or significantly delays a flight and the traveler cancels as a result.",
+          "sourceId": "southwest-cuba-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Cuban Airspace Closure, option 3."
+        },
+        {
+          "claim": "Delta's Nor'easter customer notice lists ABE, BWI, BGR, BOS, BTV, MDT, BDL, YUL, JFK, LGA, EWR, ORF, PHL, PWM, PVD, RIC, ROC, SYR, IAD, DCA, HPN; travel December 28–29, issued by December 27, change and new departure by December 31.",
+          "sourceId": "delta-noreaster-consumer-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Affected cities, travel dates, terms and conditions."
+        },
+        {
+          "claim": "Delta's Nor'easter consumer notice has same-cabin fare difference relief with inventory limitations and offers an eCredit for voluntary cancellation.",
+          "sourceId": "delta-noreaster-consumer-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Manage Your Trip; terms and conditions."
+        },
+        {
+          "claim": "The December 27 10:34 p.m. ET Delta agency Nor'easter bulletin now matches the consumer December 28–29 original travel, December 27 ticket issue cutoff and December 31 rebooking and new departure dates; agency scope is DL006 stock and specified Delta/AFKL flights.",
+          "sourceId": "delta-noreaster-agency-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Nor' Easter Storm – Bulletin 1; applicability, dates and areas."
+        },
+        {
+          "claim": "JetBlue's currently retrieved Northeast Coastal Storm customer notice includes ALB, BWI, BOS, BDL, ISP, JFK, LGA, EWR, PHL, PVD, DCA, HPN, ORH; BWI and DCA are included. JetBlue-operated flights December 28–29, booked before December 26, change before original departure and travel through December 31; change and cancel fees and fare differences waived.",
+          "sourceId": "jetblue-northeast-coastal-consumer-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Northeast Coastal Storm fee waiver, eligibility and dates."
+        },
+        {
+          "claim": "Customers with cancelled flights may opt for an original-payment-method refund; group bookings of ten or more must call JetBlue to make changes.",
+          "sourceId": "jetblue-northeast-coastal-consumer-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Northeast Coastal Storm customer notice, cancellation and group booking."
+        },
+        {
+          "claim": "JetBlue agency notice WXB6VFTK26 includes PWM in addition to the 13 customer-listed airports, for JetBlue-operated flights issued on ticket stock 279; original dates, booking cutoff, rebooking travel window and fee relief align with customer terms.",
+          "sourceId": "jetblue-northeast-coastal-agent-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "provision": "Northeast Coastal Storm agency notice compared with consumer notice."
         }
       ],
       "ruleSlots": [],
