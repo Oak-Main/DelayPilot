@@ -1640,10 +1640,12 @@
         "sdmts-holiday-bowl-detour-2026-12-28",
         "san-airport-public-transportation-2026-12-27",
         "faa-havana-fir-2026-12-28",
+        "faa-havana-fir-2026-12-29",
         "faa-operations-plan-2026-12-28",
         "american-cuba-2026-12-28",
-        "delta-cuba-consumer-2026-12-28",
-        "delta-cuba-agency-2026-12-28",
+        "delta-havana-consumer-2026-12-29",
+        "delta-cuba-consumer-2026-12-29",
+        "delta-cuba-agency-2026-12-29",
         "southwest-cuba-2026-12-28",
         "jetblue-northeast-coastal-consumer-2026-12-28",
         "jetblue-northeast-coastal-agent-2026-12-28",
@@ -1864,7 +1866,7 @@
           "provision": "December 21 site announcement, dated December 16 in body; event and 5K date."
         },
         {
-          "claim": "FAA NOTAM A0060/26 restricts covered US civil operations at all altitudes in the Havana FIR (MUFH) from December 28 14:35 UTC (6:35 a.m. PT) until December 29 14:00 UTC (6 a.m. PT), subject to later notices.",
+          "claim": "FAA NOTAM A0060/26 stated an original operating restriction window from December 28 14:35 UTC (6:35 a.m. PT) to December 29 14:00 UTC (6 a.m. PT); it is historical context, not the latest notice.",
           "sourceId": "faa-havana-fir-2026-12-28",
           "evidenceClass": "primary",
           "verification": "verified",
@@ -1882,6 +1884,26 @@
           "needs": null,
           "lastVerifiedAt": "2026-12-28T19:30:22Z",
           "provision": "NOTAM paragraphs A, B and C."
+        },
+        {
+          "claim": "FAA A0061/26 lists December 29 13:22 UTC (5:22 a.m. PT) to 19:00 UTC (11 a.m. PT) as its effective window; it was linked from the FAA Cuba index.",
+          "sourceId": "faa-havana-fir-2026-12-29",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
+          "provision": "NOTAM validity line and FAA Cuba index."
+        },
+        {
+          "claim": "A0061/26 restricts covered U.S. civil operations at all altitudes in Havana FIR (MUFH), with specified FAA-approved and emergency exceptions; it is not a passenger entry ban or an individual flight result. Waiver dates do not extend this notice.",
+          "sourceId": "faa-havana-fir-2026-12-29",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
+          "provision": "NOTAM paragraphs A, B and C; validity line."
         },
         {
           "claim": "FAA's December 28 operations plan reports an airspace flow program revised and extended for volume associated with restrictions from the Havana FIR NOTAM.",
@@ -1914,34 +1936,54 @@
           "provision": "Cuban airspace closure, change conditions."
         },
         {
-          "claim": "Delta's Cuban-airspace customer notice lists GCM, HAV, KIN, MBJ to/from/through, December 29–30 travel, tickets issued by December 28, change and new departure by January 2, 2027.",
-          "sourceId": "delta-cuba-consumer-2026-12-28",
+          "claim": "Delta's Havana passenger notice lists HAV only, original travel December 29, 2026–January 8, 2027, ticket issued by December 29 and change/new departure by January 15, 2027.",
+          "sourceId": "delta-havana-consumer-2026-12-29",
           "evidenceClass": "primary",
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-28T19:30:22Z",
-          "provision": "Affected cities; impacted travel and change dates; terms and conditions."
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
+          "provision": "Affected cities and impacted travel/change dates; terms and conditions."
         },
         {
-          "claim": "Delta offers same-cabin fare difference relief subject to booking-class availability; changed origin or destination may produce fare differences, and voluntary cancellation under the notice offers an eCredit.",
-          "sourceId": "delta-cuba-consumer-2026-12-28",
+          "claim": "Havana notice offers same-cabin fare relief in-window, fare changes for different endpoints or later travel, and eligible cancellation for refund or eCredit.",
+          "sourceId": "delta-havana-consumer-2026-12-29",
           "evidenceClass": "primary",
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-28T19:30:22Z",
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
+          "provision": "Manage Your Trip and terms and conditions."
+        },
+        {
+          "claim": "Delta's Cuban-airspace passenger notice now lists GCM, KIN, MBJ only, December 29–30 travel, tickets issued by December 28, and change/new departure by January 2, 2027.",
+          "sourceId": "delta-cuba-consumer-2026-12-29",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
+          "provision": "Affected cities, impacted travel/change dates, terms and conditions."
+        },
+        {
+          "claim": "Delta Cuban-airspace passenger notice offers same-cabin fare relief subject to booking-class availability, possible fare difference for changed endpoints or later travel, and eCredit for voluntary cancellation.",
+          "sourceId": "delta-cuba-consumer-2026-12-29",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
           "provision": "Manage Your Trip; terms and conditions."
         },
         {
-          "claim": "Delta's Cuban Airspace Closure agency bulletin dated December 28, 12:24 p.m. ET agrees on GCM/HAV/KIN/MBJ, December 29–30 travel, ticket issue cutoff December 28 and January 2 rebooking and departure dates; DL006 stock and specified Delta/AFKL flights qualify.",
-          "sourceId": "delta-cuba-agency-2026-12-28",
+          "claim": "Delta Cuban Airspace Closure agency bulletin 2 (December 29, 11:44 a.m. ET) lists GCM/KIN/MBJ only, December 29–30 original travel, DL006 ticket issue cutoff December 29 and both rebooking and new departure by January 2, 2027, for listed Delta/AFKL flights. The passenger notice retains December 28 cutoff.",
+          "sourceId": "delta-cuba-agency-2026-12-29",
           "evidenceClass": "primary",
           "verification": "verified",
           "blocker": null,
           "needs": null,
-          "lastVerifiedAt": "2026-12-28T19:30:22Z",
-          "provision": "Cuban Airspace Closure – Bulletin 1; applicability, dates, airports."
+          "lastVerifiedAt": "2026-12-29T18:09:23Z",
+          "provision": "Cuban Airspace Closure – Bulletin 2, compared against passenger notice."
         },
         {
           "claim": "Southwest's Cuban airspace closure notice covers December 28 only, AUA/CUN/GCM/HAV/MBJ/SJO to/from/through. A significant delay or cancellation is necessary for same-city-pair rebooking or standby within 14 days without an airfare increase.",

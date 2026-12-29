@@ -1,7 +1,7 @@
 import { test, expect } from './harness.mjs'
 
 const advisory = '/guides/holiday-weather-waivers-2026-12-22/'
-const title = 'Cuba airspace disruption and holiday waivers: December 28, 2026'
+const title = 'Havana travel waiver and Cuba airspace: December 29, 2026'
 
 /** Read just one heading's text, stopping before the next heading of equal or greater rank. */
 async function sectionText(main, name) {
@@ -80,10 +80,12 @@ test('dated holiday advisory keeps carrier terms separate and remains discoverab
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
   for (const url of [
     'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf',
+    'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0061_26_MUFH.pdf',
     'https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12282026&advn=79',
     'https://www.aa.com/web/i18n/travel-info/travel-alerts.html',
     'https://www.aa.com/i18n/travel-info/travel-alerts.html',
     'https://www.delta.com/us/en/advisories/airports/cuban-airspace-closure',
+    'https://www.delta.com/us/en/advisories/airports/havana-airport-restrictions',
     'https://www.delta.com/us/en/advisories/weather-alerts/nor-easter-storm',
     'https://pro.delta.com/content/agency/us/en/news/exception-policy-archive.html',
     'https://www.delta.com/us/en/advisories/weather-alerts/northeast-mid-atlantic-severe-weather',
@@ -121,6 +123,10 @@ test('Cuba and Northeast updates preserve the FAA scope and each carrier-specifi
   expect(cuba).toMatch(/6:35 a\.m\. PT/)
   expect(cuba).toMatch(/14:00 UTC/)
   expect(cuba).toMatch(/6 a\.m\. PT/)
+  expect(cuba).toMatch(/A0061\/26/)
+  expect(cuba).toMatch(/13:22 UTC \(5:22 a\.m\. PT\)/)
+  expect(cuba).toMatch(/19:00 UTC \(11 a\.m\. PT\)/)
+  expect(cuba).toMatch(/carrier waiver dates do not extend/i)
   expect(cuba).toMatch(/Havana FIR|Havana Flight Information Region/i)
   expect(cuba).toMatch(/U\.S\. civil flight operations/i)
   expect(cuba).toMatch(/FAA-approved exceptions/)
@@ -140,8 +146,21 @@ test('Cuba and Northeast updates preserve the FAA scope and each carrier-specifi
   expect(aa).toMatch(/same cabin/i)
   expect(aa).toMatch(/(?:fare )?difference/i)
 
+  const hav = await sectionText(main, 'Delta Air Lines · Havana airport restrictions')
+  expect(hav).toContain('HAV only')
+  expect(hav).not.toMatch(/GCM|KIN|MBJ/)
+  expect(hav).toContain('December 29, 2026–January 8, 2027')
+  expect(hav).toContain('ticket issued by December 29, 2026')
+  expect(hav).toContain('Change and new departure by: January 15, 2027')
+  expect(hav).toMatch(/refund or eCredit/i)
+  expect(hav).toMatch(/same[- ]cabin/i)
+
   const delta = await sectionText(main, 'Delta Air Lines · Cuban airspace')
-  expect(delta).toContain('GCM, HAV, KIN, MBJ')
+  expect(delta).toContain('GCM, KIN, MBJ only')
+  expect(delta).toContain('HAV is not in this bulletin')
+  expect(delta).toContain('December 28, 2026 (passenger notice)')
+  expect(delta).toContain('Agency bulletin 2 (December 29, 11:44 a.m. ET)')
+  expect(delta).toContain('December 29 ticket cutoff')
   expect(delta).toMatch(/ticket issued by December 28(?:, 2026)?/i)
   expect(delta).toMatch(/Original travel: December 29–30(?:, 2026)?/i)
   expect(delta).toMatch(/Change and new departure by: January 2(?:, 2027)?/i)
@@ -188,7 +207,7 @@ test('Cuba and Northeast updates preserve the FAA scope and each carrier-specifi
 test('dated advisories say they expired and leave the homepage after their travel dates', async ({
   page,
 }) => {
-  await page.clock.setFixedTime(new Date('2026-12-31T12:00:00Z'))
+  await page.clock.setFixedTime(new Date('2027-01-09T12:00:00Z'))
 
   for (const path of [advisory, '/guides/seattle-weather-waivers-2026-12-21/']) {
     await page.goto(path)
@@ -208,21 +227,21 @@ test('dated advisories say they expired and leave the homepage after their trave
 
 test('homepage follows original travel dates, not replacement deadlines', async ({ page }) => {
   const link = page.locator(`#guides a[href="${advisory}"]`)
-  await page.clock.setFixedTime(new Date('2026-12-30T16:00:00Z'))
+  await page.clock.setFixedTime(new Date('2027-01-08T16:00:00Z'))
   await page.goto('/')
   await expect(link).toBeVisible()
   await expect(link).toHaveText(title)
   await expect(link.locator('xpath=ancestor::li[1]')).toContainText('Cuba')
   await expect(link.locator('xpath=ancestor::li[1]')).toHaveAttribute(
     'data-dp-ends',
-    String(Date.parse('2026-12-31T10:00:00Z')),
+    String(Date.parse('2027-01-09T10:00:00Z')),
   )
-  await page.clock.setFixedTime(new Date('2026-12-31T09:59:59Z'))
+  await page.clock.setFixedTime(new Date('2027-01-09T09:59:59Z'))
   await page.reload()
   await expect(link).toBeVisible()
   await page.goto(advisory)
   await expect(page.getByText('Expired: these travel dates have passed')).toBeHidden()
-  await page.clock.setFixedTime(new Date('2026-12-31T10:00:00Z'))
+  await page.clock.setFixedTime(new Date('2027-01-09T10:00:00Z'))
   await page.reload()
   await expect(page.getByText('Expired: these travel dates have passed')).toBeVisible()
   await page.goto('/')
