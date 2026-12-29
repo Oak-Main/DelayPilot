@@ -1650,7 +1650,11 @@
         "jetblue-northeast-coastal-consumer-2026-12-28",
         "jetblue-northeast-coastal-agent-2026-12-28",
         "delta-noreaster-consumer-2026-12-28",
-        "delta-noreaster-agency-2026-12-28"
+        "delta-noreaster-agency-2026-12-28",
+        "state-cuba-advisory-2026-12-28",
+        "sdmts-nctd-new-year-2026-12-15",
+        "sdmts-new-year-trolley-2026-12-29",
+        "sdmts-new-year-holidays-2026-12-29"
       ],
       "contextSources": ["holiday-bowl-parade-2026-12-28"],
       "internalRefs": [],
@@ -2064,6 +2068,46 @@
           "needs": null,
           "lastVerifiedAt": "2026-12-28T19:30:22Z",
           "provision": "Northeast Coastal Storm agency notice compared with consumer notice."
+        },
+        {
+          "claim": "December 28 advisory and history show elevation to Level 3 for unrest, crime, unreliable electricity and U.S. tourist-travel restrictions. OFAC rules apply to persons subject to U.S. jurisdiction; an airline waiver is not travel authorization.",
+          "sourceId": "state-cuba-advisory-2026-12-28",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T22:17:51Z",
+          "provision": "Level 3 - Reconsider travel"
+        },
+        {
+          "claim": "Operators' own service announcement: free MTS bus/Trolley and NCTD COASTER, SPRINTER, BREEZE fixed-route, FLEX, LIFT after 6 p.m. December 31 until end of service; separate NCTD+ 6–9 p.m. promo NYEFREE. Final COASTER leaves Santa Fe Depot 1:20 a.m. January 1 PT.",
+          "sourceId": "sdmts-nctd-new-year-2026-12-15",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T22:17:51Z",
+          "provision": "final COASTER train will depart Santa Fe Depot at 1:20 a.m."
+        },
+        {
+          "claim": "The event covers December 31, 2026–January 1, 2027. Extra Trolley service extends past 2 a.m.; route and direction schedules differ. This does not establish late airport bus service.",
+          "sourceId": "sdmts-new-year-trolley-2026-12-29",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T22:17:51Z",
+          "provision": "with service past 2 a.m."
+        },
+        {
+          "claim": "January 1, 2027: Sunday MTS bus and Trolley schedules; Rapid Express 280/290 do not run.",
+          "sourceId": "sdmts-new-year-holidays-2026-12-29",
+          "evidenceClass": "primary",
+          "verification": "verified",
+          "blocker": null,
+          "needs": null,
+          "lastVerifiedAt": "2026-12-29T22:17:51Z",
+          "provision": "Rapid Express Route 280/290 will not run"
         }
       ],
       "ruleSlots": [],

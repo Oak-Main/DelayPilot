@@ -972,13 +972,17 @@
         "jetblue-northeast-coastal-consumer-2026-12-28",
         "jetblue-northeast-coastal-agent-2026-12-28",
         "delta-noreaster-consumer-2026-12-28",
-        "delta-noreaster-agency-2026-12-28"
+        "delta-noreaster-agency-2026-12-28",
+        "state-cuba-advisory-2026-12-28",
+        "sdmts-nctd-new-year-2026-12-15",
+        "sdmts-new-year-trolley-2026-12-29",
+        "sdmts-new-year-holidays-2026-12-29"
       ],
       "contextSources": ["holiday-bowl-parade-2026-12-28"],
       "internalRefs": [],
       "ruleSetRefs": [],
       "ruleSlots": [],
-      "claimCount": 41,
+      "claimCount": 45,
       "unsourcedClaimCount": 0
     }
   ]
