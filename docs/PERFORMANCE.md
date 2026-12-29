@@ -747,3 +747,15 @@ the budget step. The existing dated advisory has two additional source links and
 Caribbean passenger terms alongside FAA A0061/26. Only these two aggregate ceilings move, exactly
 to their respective measurements; all per-route, JavaScript, CSS, and other ceilings stay fixed.
 Neither total is the transfer a single visitor incurs. New ceilings require a fresh CI budget run.
+
+## 2026-12-29: separate Cuba travel advisory and San Diego New Year ground access
+
+The owner explicitly authorized exactly two 636 B aggregate ceiling increases after the hosted
+[PR #56 budget job](https://github.com/Oak-Main/DelayPilot/actions/runs/52627275609/job/162856483838)
+for head `87378bd06c7a97c482a3dfecbfa6cf986f52df07` measured documents at 329,625 B gz versus
+328,989 B and whole-build weight at 448,195 B gz versus 447,559 B. These were the sole two failures
+of 262 checks; formatting, lint, typecheck, unit tests, build, SEO, accessibility, and desktop/mobile
+Playwright passed before the budget step. Raise only `global.documentWireBytesTotal` to 329,625 B and
+`global.buildWireBytesTotal` to 448,195 B, exactly their measured values, with zero additional
+headroom. All per-route, JavaScript, CSS, and other ceilings remain unchanged. These aggregates are
+not the transfer a visitor incurs. The resulting revision requires a fresh successful CI budget run.
