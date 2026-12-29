@@ -160,3 +160,31 @@ describe('contextSources — the schema and the template', () => {
     expect(pages.article.internalRefsHeading).not.toBe(pages.article.sourcesHeading)
   })
 })
+
+describe('December 29 dated Cuba and San Diego context', () => {
+  const page = repoFile('apps/web/src/content/guides/holiday-weather-waivers-2026-12-22.md')
+  const headers = page.split('---')[1] ?? ''
+  it('preserves the original waiver cutoff and noindex status', () => {
+    expect(headers).toContain("travelDatesEnd: '2027-01-08'")
+    expect(headers).toContain('indexable: false')
+    expect(page).toContain('A0061/26')
+    expect(page).toContain('January 15, 2027')
+  })
+  it('separates travel advice and ground access from waiver terms', () => {
+    expect(page).toContain('Level 3')
+    expect(page).toContain('an airline waiver is not travel authorization')
+    expect(page).toContain('1:20 a.m.')
+    expect(page).toContain('Rapid Express 280/290 do not run')
+    expect(page).toContain('late-night rail is not a promise of airport bus service')
+    for (const id of [
+      'state-cuba-advisory-2026-12-28',
+      'sdmts-nctd-new-year-2026-12-15',
+      'sdmts-new-year-trolley-2026-12-29',
+      'sdmts-new-year-holidays-2026-12-29',
+    ]) {
+      expect(frontmatterList(headers, 'sources')).toContain(id)
+      expect(resolveSource(id).missing).toBe(false)
+      expect(resolveSource(id).citableForRuleValues).toBe(false)
+    }
+  })
+})

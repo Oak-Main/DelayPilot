@@ -28,6 +28,10 @@ sources:
   - jetblue-northeast-coastal-agent-2026-12-28
   - delta-noreaster-consumer-2026-12-28
   - delta-noreaster-agency-2026-12-28
+  - state-cuba-advisory-2026-12-28
+  - sdmts-nctd-new-year-2026-12-15
+  - sdmts-new-year-trolley-2026-12-29
+  - sdmts-new-year-holidays-2026-12-29
 contextSources:
   - holiday-bowl-parade-2026-12-28
 reviewedAt: '2026-12-29'
@@ -46,6 +50,8 @@ topics:
 ## Cuba airspace disruption · December 28–29
 
 FAA NOTAM A0060/26 stated a window from December 28, 14:35 UTC (6:35 a.m. PT), to December 29, 14:00 UTC (6 a.m. PT). The FAA now lists **A0061/26**, effective December 29, 13:22 UTC (5:22 a.m. PT) to 19:00 UTC (11 a.m. PT). It restricts covered U.S. civil flight operations at all altitudes in the Havana FIR (MUFH), with FAA-approved exceptions, emergency deviations and subject to later notices. This is not a universal entry ban or individual flight status. December 28’s FAA operations plan is historical flow context; carrier waiver dates do not extend the FAA restriction.
+
+**Separate travel advisory (December 28):** The U.S. State Department raised Cuba to Level 3 – Reconsider travel, citing unrest, crime and an unreliable power grid. U.S. tourist-travel restrictions apply to people subject to U.S. jurisdiction; an airline waiver is not travel authorization. Check State Department and applicable OFAC requirements before travel.
 
 ### American Airlines · Cuban airspace
 
@@ -104,6 +110,10 @@ A change waiver does not by itself make a ticket refundable. Check the latest FA
 The free [San Diego Flyer](https://www.san.org/before-you-go-travel-tips/public-transportation/) links Old Town Transit Center with Terminals 1 and 2, not a downtown shuttle.
 
 Allow extra time; check [MTS's current detour notice](https://www.sdmts.com/getting-around/alerts-detours#bus-route-992) during and after this window. Ground access only, not a flight delay, cancellation or airline waiver.
+
+## San Diego (SAN) ground access · December 31–January 1
+
+**December 29 recheck of December 15 announcement (PT).** December 31 after 6 p.m., MTS buses and Trolley and NCTD COASTER, SPRINTER, BREEZE fixed-route, FLEX and LIFT are free until service ends. NCTD+ is separate (6–9 p.m., code NYEFREE). Extra Trolley trips extend past 2 a.m.; last COASTER leaves Santa Fe Depot at 1:20 a.m. January 1. January 1 MTS bus and Trolley run Sunday schedules; Rapid Express 280/290 do not run. Check the airport bus or Flyer separately; late-night rail is not a promise of airport bus service.
 
 ## Earlier holiday waivers (historical record)
 

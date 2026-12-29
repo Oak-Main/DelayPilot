@@ -429,3 +429,7 @@ ticket cutoff and January 2 change/new departure. Agency bulletin 2 differs on t
 The dated noindex guide now expires after January 8 original travel, not January 15 replacement
 travel. Only editorial use on the existing public page; no provider, runtime polling, commercial
 change or statutory rule value. See the review log for primary evidence.
+
+## December 29, 2026 – Separate Cuba travel advisory and SAN holiday ground access
+
+Registry 2026-12-29.2 records State Department Cuba advisory and three MTS/NCTD service notices. They are dated editorial evidence for the existing noindex holiday guide only, verified 2026-12-29T22:17:51Z. They do not supply statutory passenger-rights values, individual flight status, waiver terms or an airport-bus guarantee. No runtime acquisition, paid call or indexing change. See the review log for provisions.

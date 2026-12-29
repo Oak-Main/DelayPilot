@@ -681,3 +681,14 @@ flights is made. The two Delta passenger notices and the agency bulletin are dis
 verified for the existing dated noindex guide only. No provider integration, legal rules or
 commercial changes. Next source review due 2027-01-28; original travel, not the replacement
 travel deadline, governs guide expiry.
+
+## December 29, 2026 – Separate Cuba travel advisory and SAN holiday ground access
+
+Reviewer: GPT/Codex, owner-authorized editorial scope. Official pages opened and provisions read via web retrieval; verification completed 2026-12-29T22:17:51Z. HTTP status and ETag were not exposed. Registry 2026-12-29.2 adds four active sources.
+
+- **U.S. Department of State — Cuba travel advisory** (state-cuba-advisory-2026-12-28): https://travel.state.gov/en/international-travel/travel-advisories/cuba.html. December 28 advisory and history show elevation to Level 3 for unrest, crime, unreliable electricity and U.S. tourist-travel restrictions. OFAC rules apply to persons subject to U.S. jurisdiction; an airline waiver is not travel authorization. Proof: “Level 3 - Reconsider travel”.
+- **MTS / NCTD — New Year's Eve service announcement** (sdmts-nctd-new-year-2026-12-15): https://www.sdmts.com/inside-mts/media-center/news-releases/san-diego-transit-agencies-offer-free-rides-new-years-eve. Operators' own service announcement: free MTS bus/Trolley and NCTD COASTER, SPRINTER, BREEZE fixed-route, FLEX, LIFT after 6 p.m. December 31 until end of service; separate NCTD+ 6–9 p.m. promo NYEFREE. Final COASTER leaves Santa Fe Depot 1:20 a.m. January 1 PT. Proof: “final COASTER train will depart Santa Fe Depot at 1:20 a.m.”.
+- **MTS — New Year's Eve Trolley schedules** (sdmts-new-year-trolley-2026-12-29): https://www.sdmts.com/rider-info/events/new-years-eve. The event covers December 31, 2026–January 1, 2027. Extra Trolley service extends past 2 a.m.; route and direction schedules differ. This does not establish late airport bus service. Proof: “with service past 2 a.m.”.
+- **MTS — 2026/27 holiday services** (sdmts-new-year-holidays-2026-12-29): https://www.sdmts.com/getting-around/holiday-services. January 1, 2027: Sunday MTS bus and Trolley schedules; Rapid Express 280/290 do not run. Proof: “Rapid Express Route 280/290 will not run”.
+
+Verified for the existing dated noindex advisory only. No change to carrier terms, original travel expiry, provider access, statutory rights rules or commercialization. Next registry review due 2027-01-28; the holiday dates do not extend a waiver.
