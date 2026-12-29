@@ -1,10 +1,10 @@
 ---
-title: 'Cuba airspace disruption and holiday waivers: December 28, 2026'
-description: 'FAA Havana FIR restriction through December 29, Cuba airspace waivers from American, Delta and Southwest, and Northeast updates from Delta and JetBlue.'
+title: 'Havana travel waiver and Cuba airspace: December 29, 2026'
+description: 'Delta Havana waiver through January 8, separate Caribbean waiver terms, and the FAA Havana FIR notice through December 29 at 11 a.m. PT.'
 pageType: guide
 status: published
 intent: 'Help travelers check Cuba airspace and holiday disruption notices for their carrier, airport and travel date before changing an itinerary.'
-answerFirst: 'FAA restrictions on covered U.S. civil flights in the Havana FIR run until December 29 at 6 a.m. PT, subject to exceptions and newer notices. Compare the separate carrier waivers for Cuba and the Northeast before changing your trip.'
+answerFirst: 'Delta lists HAV separately for December 29–January 8 travel; GCM, KIN and MBJ retain December 29–30 dates. FAA notice A0061/26 has its own December 29 cutoff at 11 a.m. PT.'
 sources:
   - american-weather-2026-12-22
   - delta-northeast-weather-2026-12-22
@@ -17,10 +17,12 @@ sources:
   - sdmts-holiday-bowl-detour-2026-12-28
   - san-airport-public-transportation-2026-12-27
   - faa-havana-fir-2026-12-28
+  - faa-havana-fir-2026-12-29
   - faa-operations-plan-2026-12-28
   - american-cuba-2026-12-28
-  - delta-cuba-consumer-2026-12-28
-  - delta-cuba-agency-2026-12-28
+  - delta-havana-consumer-2026-12-29
+  - delta-cuba-consumer-2026-12-29
+  - delta-cuba-agency-2026-12-29
   - southwest-cuba-2026-12-28
   - jetblue-northeast-coastal-consumer-2026-12-28
   - jetblue-northeast-coastal-agent-2026-12-28
@@ -28,9 +30,9 @@ sources:
   - delta-noreaster-agency-2026-12-28
 contextSources:
   - holiday-bowl-parade-2026-12-28
-reviewedAt: '2026-12-28'
+reviewedAt: '2026-12-29'
 nextReviewDue: '2027-01-20'
-travelDatesEnd: '2026-12-30'
+travelDatesEnd: '2027-01-08'
 indexable: false
 author: content-editorial-lead
 topics:
@@ -39,11 +41,11 @@ topics:
   - united-states
 ---
 
-**Dated advisory — December 28, 2026.** Checked at 11:30 a.m. PT. Check your carrier, airport and ticket dates; one airline’s waiver does not cover another airline’s ticket.
+**Dated advisory — December 29, 2026.** FAA and Delta Cuba notices rechecked at 10:09 a.m. PT; other entries retain their prior review dates. Check your carrier and ticket dates.
 
 ## Cuba airspace disruption · December 28–29
 
-FAA emergency NOTAM A0060/26 restricts covered U.S. civil flight operations at all altitudes in the Havana FIR (MUFH), **December 28, 14:35 UTC (6:35 a.m. PT), until December 29, 14:00 UTC (6 a.m. PT)**, subject to FAA-approved exceptions, emergency deviations and later notices. It is not a universal entry ban or an individual flight status. The FAA operations plan confirms related air-traffic flow restrictions.
+FAA NOTAM A0060/26 stated a window from December 28, 14:35 UTC (6:35 a.m. PT), to December 29, 14:00 UTC (6 a.m. PT). The FAA now lists **A0061/26**, effective December 29, 13:22 UTC (5:22 a.m. PT) to 19:00 UTC (11 a.m. PT). It restricts covered U.S. civil flight operations at all altitudes in the Havana FIR (MUFH), with FAA-approved exceptions, emergency deviations and subject to later notices. This is not a universal entry ban or individual flight status. December 28’s FAA operations plan is historical flow context; carrier waiver dates do not extend the FAA restriction.
 
 ### American Airlines · Cuban airspace
 
@@ -53,13 +55,21 @@ FAA emergency NOTAM A0060/26 restricts covered U.S. civil flight operations at a
 
 The change fee is waived for eligible American flights in any fare class. Keep the same origin and destination cities; rebook in the same cabin or pay the difference.
 
+### Delta Air Lines · Havana airport restrictions
+
+- **Airport (to/from/through):** HAV only.
+- **Original travel:** December 29, 2026–January 8, 2027; ticket issued by December 29, 2026.
+- **Change and new departure by:** January 15, 2027.
+
+Same-cabin fare relief in-window; changes to cities or later travel may cost more. Delta offers eligible cancellation for refund or eCredit under this notice.
+
 ### Delta Air Lines · Cuban airspace
 
-- **Airports (to/from/through):** GCM, HAV, KIN, MBJ.
-- **Original travel:** December 29–30; ticket issued by December 28, 2026.
+- **Airports (to/from/through):** GCM, KIN, MBJ only.
+- **Original travel:** December 29–30; ticket issued by December 28, 2026 (passenger notice).
 - **Change and new departure by:** January 2, 2027.
 
-Same-cabin fare differences are waived in-window, subject to inventory; changing cities may cost more. The December 28 agency bulletin (12:24 p.m. ET) agrees for DL006 stock and eligible Delta/AFKL flights. Voluntary cancellation gives an eCredit; separate refund rules may apply.
+Same-cabin fare relief is subject to inventory; changed cities may cost more. Voluntary cancellation offers eCredit; separate refund rules may apply. Agency bulletin 2 (December 29, 11:44 a.m. ET) instead lists a December 29 ticket cutoff for eligible DL006 Delta/AFKL flights. Confirm eligibility with your seller; HAV is not in this bulletin.
 
 ### Southwest Airlines · Cuban airspace
 

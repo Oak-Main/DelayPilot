@@ -661,3 +661,23 @@ or that every traveler is eligible for a cash refund. The next registry review
 date is 2027-01-27 (30-day interval); do not treat archival freshness as ongoing
 operational applicability after a notice's stated window. Earlier records and
 their verification dates are preserved. No provider or paid call was made.
+
+## December 29, 2026 – Havana passenger waiver and separate FAA notice
+
+Reviewer: GPT/Codex under the owner's scoped DelayPilot authorization. Primary pages opened and
+provisions read; check completed 2026-12-29T18:09:23Z. The web retrieval did not expose HTTP status,
+ETag or normalized text hash. Registry 2026-12-29.1 adds four source records, retaining the
+December 28 snapshots unchanged.
+
+- **Federal Aviation Administration — KICZ NOTAM A0061/26, Havana FIR** (faa-havana-fir-2026-12-29): https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0061_26_MUFH.pdf. FAA A0061/26, issued Dec. 29 at 13:25 UTC; stated validity Dec. 29 from 13:22 to 19:00 UTC (5:22–11 a.m. PT), overlapping A0060/26's original 14:00 UTC end. Covered U.S. civil operations at all altitudes in Havana FIR (MUFH); paragraphs A–C specify applicability, FAA-approved operations and emergency deviations. The FAA Cuba index links the newer notice. Not a universal passenger entry ban or a flight-status claim; later notices may change applicability. Proof: “29 DEC 1322 UTC 2026 UNTIL 29 DEC 1900 UTC 2026”.
+- **Delta Air Lines — Havana Airport Restrictions passenger waiver** (delta-havana-consumer-2026-12-29): https://www.delta.com/us/en/advisories/airports/havana-airport-restrictions. Separate HAV-only passenger notice: December 29, 2026–January 8, 2027 original travel, tickets issued by December 29, both change and new departure by January 15, 2027. Same cabin fare relief; changed endpoints or later travel may incur a difference. Eligible cancellation for refund or eCredit; distinct from the other Cuba notice. Proof: “December 29, 2026 - January 8, 2027”.
+- **Delta Air Lines — Cuban Airspace Closure passenger waiver (December 29)** (delta-cuba-consumer-2026-12-29): https://www.delta.com/us/en/advisories/airports/cuban-airspace-closure. December 29 recheck: GCM, KIN, MBJ only, original travel December 29–30, ticket issue by December 28 on passenger page, change/new departure by January 2, 2027. Same-cabin relief with inventory conditions; changed endpoints/later travel may incur fare difference. Voluntary cancellation eCredit. Agency bulletin 2 differs on ticket date; do not broaden passenger-page eligibility. Proof: “on or before December 28, 2026”.
+- **Delta Air Lines — Cuban Airspace Closure agency bulletin 2** (delta-cuba-agency-2026-12-29): https://pro.delta.com/content/agency/us/en/news/exception-policy-archive.html. December 29, 11:44 a.m. ET bulletin 2: GCM, KIN, MBJ only; eligible DL006 Delta Mainline, Delta Connection and listed Delta/AFKL marketed/operated flights, travel December 29–30, tickets issued by December 29, rebook and originate by January 2, 2027. Passenger notice still states December 28; verify channel eligibility with Delta or seller. Prior bulletin 1 retained as historical evidence. Proof: “Cuban Airspace Closure – Bulletin 2”.
+
+FAA's Cuba index (https://www.faa.gov/air_traffic/publications/us_restrictions) now links A0061/26;
+the original A0060/26 stated expiry is not evidence that restrictions ended at 6 a.m. PT. The
+latest located notice has its own 11 a.m. PT cutoff; no claim about later notices or individual
+flights is made. The two Delta passenger notices and the agency bulletin are distinct. This is
+verified for the existing dated noindex guide only. No provider integration, legal rules or
+commercial changes. Next source review due 2027-01-28; original travel, not the replacement
+travel deadline, governs guide expiry.

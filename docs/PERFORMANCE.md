@@ -736,3 +736,14 @@ whole-build total passed its 447,500 B ceiling. Raise only `global.documentWireB
 per-route budgets, JavaScript and CSS ceilings, and every other limit unchanged. This is an
 aggregate of documents, not a transfer a visitor incurs. The revised ceiling still requires a
 fresh budget run on the resulting revision; this record does not claim that run has passed.
+
+## 2026-12-29: separate Havana carrier waiver and later FAA notice
+
+The owner explicitly authorized only the measured aggregate corrections. The hosted [PR #55 budget job](https://github.com/Oak-Main/DelayPilot/actions/runs/52582938321/job/162704291559)
+for head `bb4d5cfac3d72ab94683aabc2748b5f5d1a0fa0b` measured documents at 328,989 B gz (271 B over 328,718) and
+whole-build weight at 447,559 B gz (59 B over 447,500). These were the only two failures of
+262 budget checks; 935 unit tests, 327 browser tests (one skip), and accessibility passed before
+the budget step. The existing dated advisory has two additional source links and separate HAV and other
+Caribbean passenger terms alongside FAA A0061/26. Only these two aggregate ceilings move, exactly
+to their respective measurements; all per-route, JavaScript, CSS, and other ceilings stay fixed.
+Neither total is the transfer a single visitor incurs. New ceilings require a fresh CI budget run.

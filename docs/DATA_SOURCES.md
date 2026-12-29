@@ -416,3 +416,16 @@ non-citable for statutory rule values. The specific notice cutoff, original trav
 booking requirements and replacement dates govern applicability, not the registry's
 30-day archival review interval. Earlier source records and review timestamps remain
 unchanged; no rights-rule publication or commercial surface is authorized by this review.
+
+## December 29, 2026 – Havana passenger waiver and FAA A0061/26
+
+Registry 2026-12-29.1 adds separate FAA A0061/26, Delta HAV passenger, Delta GCM/KIN/MBJ
+passenger and Delta agency bulletin 2 records, verified 2026-12-29T18:09:23Z. The original FAA notice
+stated a 6 a.m. PT cutoff; the newer notice applies December 29 from 5:22 to 11 a.m. PT.
+The HAV notice separately covers December 29–January 8 original travel and January 15 changes
+and new departures. The other passenger notice retains December 29–30 travel, December 28
+ticket cutoff and January 2 change/new departure. Agency bulletin 2 differs on the ticket cutoff
+(December 29); do not blend these channels. Historical notices and times remain unchanged.
+The dated noindex guide now expires after January 8 original travel, not January 15 replacement
+travel. Only editorial use on the existing public page; no provider, runtime polling, commercial
+change or statutory rule value. See the review log for primary evidence.
