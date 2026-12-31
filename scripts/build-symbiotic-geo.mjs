@@ -20,6 +20,7 @@ import {
   REQUIRED_AI_AND_SEARCH_BOTS,
   VERTICAL_SCHEMA_TYPES,
   isBotAllowedOnPath,
+  validIndexNowFilename,
   parseHtmlDocument,
 } from './aeo-geo-lint.mjs'
 
@@ -374,6 +375,8 @@ export function enrichStaticBuildWithSymbioticGeo({
   const origin = canonicalOrigin.replace(/\/+$/, '')
   const canonicalDomain = new URL(origin).hostname.replace(/^www\./, '')
   const keyToken = (indexNowKey || deriveDeterministicIndexNowKey(domainId, canonicalDomain)).trim()
+
+  if (!validIndexNowFilename(keyToken + '.txt')) throw new Error('Invalid IndexNow key format')
 
   if (!factsOnly) {
     // 1. Write deterministic IndexNow verification key file
