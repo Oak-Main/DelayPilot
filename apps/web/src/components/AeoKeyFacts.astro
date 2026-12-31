@@ -11,11 +11,13 @@ const { meta, compact = false } = Astro.props
 ---
 
 <div class:list={['dpx-aeo-header', !compact && 'dpx-shell']}>
-  <p class="dpx-aeo-header__stamp">
-    Last updated: <time datetime={meta.lastUpdated}>{meta.lastUpdated}</time>
-    {meta.changelogNote !== '' && ` — ${meta.changelogNote}`}
-  </p>
-  {meta.bluf !== '' && <p class="aeo-bluf">{meta.bluf}</p>}
+  <header>
+    <p class="dpx-aeo-header__stamp">
+      Last updated: <time datetime={meta.lastUpdated}>{meta.lastUpdated}</time>
+      {meta.changelogNote !== '' && ` — ${meta.changelogNote}`}
+    </p>
+    {meta.bluf !== '' && <p class="aeo-bluf">{meta.bluf}</p>}
+  </header>
   <aside class="aeo-key-facts" aria-label="Key facts" data-geo-provenance>
     <ul class="dpx-aeo-facts__list">
       {
