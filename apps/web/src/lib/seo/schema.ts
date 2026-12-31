@@ -96,6 +96,8 @@ export interface WebApplicationInput {
   /** Visible summary sentence (must match rendered DOM). */
   readonly description: string
   readonly applicationCategory: string
+  /** Optional ISO calendar date (`YYYY-MM-DD`) of last substantive update. */
+  readonly dateModified?: string | undefined
 }
 
 export interface FaqItemInput {
@@ -145,6 +147,11 @@ export function pageSchemaGraph(input: PageSchemaInput): SchemaGraph {
     if (name === '' || description === '') {
       throw new Error('pageSchemaGraph: WebApplication needs visible name and description.')
     }
+    if (webApplication.dateModified !== undefined && !ISO_DATE.test(webApplication.dateModified)) {
+      throw new Error(
+        `pageSchemaGraph: WebApplication dateModified must be an ISO calendar date, received "${webApplication.dateModified}".`,
+      )
+    }
     nodes.push({
       '@type': 'WebApplication',
       '@id': `${canonical}#webapp`,
@@ -152,7 +159,11 @@ export function pageSchemaGraph(input: PageSchemaInput): SchemaGraph {
       description,
       url: canonical,
       applicationCategory: webApplication.applicationCategory,
+      ...(webApplication.dateModified !== undefined
+        ? { dateModified: webApplication.dateModified }
+        : {}),
       inLanguage: 'en',
+      isPartOf: { '@id': webSiteId(origin) },
       publisher: { '@id': organizationId(origin) },
     })
   }
@@ -163,6 +174,7 @@ export function pageSchemaGraph(input: PageSchemaInput): SchemaGraph {
       '@id': `${canonical}#faq`,
       url: canonical,
       inLanguage: 'en',
+      isPartOf: { '@id': webSiteId(origin) },
       mainEntity: faq.map((item) => {
         const question = item.question.trim()
         const answer = item.answer.trim()
@@ -209,6 +221,7 @@ export function pageSchemaGraph(input: PageSchemaInput): SchemaGraph {
       '@type': 'ItemList',
       '@id': `${canonical}#list`,
       numberOfItems: itemList.length,
+      isPartOf: { '@id': webSiteId(origin) },
       itemListElement: itemList.map((item, index) => {
         const name = item.name.trim()
         if (name === '') {

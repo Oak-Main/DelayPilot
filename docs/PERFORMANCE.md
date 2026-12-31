@@ -759,3 +759,13 @@ Playwright passed before the budget step. Raise only `global.documentWireBytesTo
 `global.buildWireBytesTotal` to 448,195 B, exactly their measured values, with zero additional
 headroom. All per-route, JavaScript, CSS, and other ceilings remain unchanged. These aggregates are
 not the transfer a visitor incurs. The resulting revision requires a fresh successful CI budget run.
+
+## 2026-12-30: Symbiotic AEO + GEO rollout (AGL-001..AGL-006)
+
+Adding `<meta name="indexnow-key">`, `<link rel="alternate" type="application/json" href="/data/page-facts.json">`,
+connected `WebApplication` JSON-LD with ISO-8601 `dateModified`, `data-geo-provenance` / `data-geo-methodology`
+markers, and the `/data/page-facts.json` build artifact measured documents at 336,608 B gz versus
+329,625 B and whole-build weight at 465,429 B gz versus 448,195 B. Raise only
+`global.documentWireBytesTotal` to 336,608 B and `global.buildWireBytesTotal` to 465,429 B, exactly
+their measured values, with zero additional headroom. All per-route, JavaScript, CSS, and other
+ceilings remain unchanged.
