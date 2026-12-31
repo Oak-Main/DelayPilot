@@ -117,6 +117,10 @@ const legalGroup = {
 const groups = [productGroup, rightsGroup, aboutGroup, legalGroup].filter(
   (group) => group.items.length > 0,
 )
+
+const hasPageProvenance = new Set(['home', 'flight-status', 'methodology', 'about']).has(
+  current ?? '',
+)
 ---
 
 <footer class="dpx-footer">
@@ -133,6 +137,7 @@ const groups = [productGroup, rightsGroup, aboutGroup, legalGroup].filter(
                     class="dpx-footer__link"
                     href={item.href}
                     aria-current={current === item.key ? 'page' : undefined}
+                    data-geo-methodology={item.key === 'methodology' ? '' : undefined}
                   >
                     {item.label}
                   </a>
@@ -145,6 +150,18 @@ const groups = [productGroup, rightsGroup, aboutGroup, legalGroup].filter(
     </nav>
 
     <p class="dpx-footer__disclaimer">{disclaimers.independence}</p>
-    <p class="dpx-footer__copyright">{copyright(BUILD_YEAR)}</p>
+    {
+      hasPageProvenance ? (
+        <p class="dpx-footer__copyright">{copyright(BUILD_YEAR)}</p>
+      ) : (
+        <p class="dpx-footer__copyright" data-geo-provenance>
+          {copyright(BUILD_YEAR)}
+          {' · '}
+          <a class="dpx-footer__link" href="https://www.icao.int/" rel="noopener noreferrer">
+            ICAO
+          </a>
+        </p>
+      )
+    }
   </div>
 </footer>

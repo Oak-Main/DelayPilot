@@ -16,7 +16,7 @@ const { meta, compact = false } = Astro.props
     {meta.changelogNote !== '' && ` — ${meta.changelogNote}`}
   </p>
   {meta.bluf !== '' && <p class="aeo-bluf">{meta.bluf}</p>}
-  <aside class="aeo-key-facts" aria-label="Key facts">
+  <aside class="aeo-key-facts" aria-label="Key facts" data-geo-provenance>
     <ul class="dpx-aeo-facts__list">
       {
         meta.keyFacts.map((item) => (

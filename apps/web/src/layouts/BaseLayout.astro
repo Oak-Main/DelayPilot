@@ -54,6 +54,7 @@ import '@delaypilot/ui/primitives.css'
 import './app.css'
 import '../styles/airport.css'
 
+import { AEO_LAST_UPDATED } from '../lib/aeo/content.ts'
 import { home } from '../lib/copy/home.ts'
 import { nav } from '../lib/copy/nav.ts'
 import SiteFooter from '../components/SiteFooter.astro'
@@ -156,6 +157,18 @@ const ogImage =
  * `PUBLIC_SITE_URL` is set, both come from it, so the two can never disagree.
  */
 const schemaOrigin = Astro.site ? Astro.site.origin : COMMITTED_ORIGIN
+const effectiveWebApplication: WebApplicationInput =
+  schemaWebApplication !== undefined
+    ? {
+        ...schemaWebApplication,
+        dateModified: schemaWebApplication.dateModified ?? reviewedAt ?? AEO_LAST_UPDATED,
+      }
+    : {
+        name: nav.brand,
+        description: nav.brand,
+        applicationCategory: 'TravelApplication',
+        dateModified: reviewedAt ?? AEO_LAST_UPDATED,
+      }
 const schemaJson =
   robots === 'noindex'
     ? undefined
@@ -163,7 +176,7 @@ const schemaJson =
         origin: schemaOrigin,
         pathname: Astro.url.pathname,
         article: schemaArticle,
-        webApplication: schemaWebApplication,
+        webApplication: effectiveWebApplication,
         faq: schemaFaq,
         itemList: schemaItemList,
       })
@@ -243,6 +256,8 @@ const reviewedDate =
     <link rel="icon" href="/icons/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="indexnow-key" content="d390aee0a606d453b3585684871efd3e" />
+    <link rel="alternate" type="application/json" href="/data/page-facts.json" />
 
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef5fb" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07111f" />

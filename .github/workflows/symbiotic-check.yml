@@ -1,0 +1,55 @@
+name: Symbiotic AEO + GEO Check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: symbiotic-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-geo-lint:
+    name: Symbiotic AEO + GEO Lint (AGL-001..AGL-006)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node 22
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: '22'
+
+      - name: Set up pnpm from package.json packageManager
+        run: npm install --global "$(node -p "require('./package.json').packageManager.split('+')[0]")"
+
+      - name: Install dependencies (frozen lockfile)
+        run: pnpm install --frozen-lockfile
+
+      - name: Build static web bundle (production origin)
+        env:
+          PUBLIC_SITE_URL: https://delaypilot.app
+        run: pnpm --filter @delaypilot/web build
+
+      - name: Capture PR diff
+        run: git diff --unified=0 "origin/${{ github.base_ref }}...HEAD" > /tmp/caller-pr.diff
+
+      - name: Run Symbiotic AEO + GEO linter
+        run: >-
+          node scripts/aeo-geo-lint.mjs
+          --workspace-dir .
+          --dist-dir apps/web/dist
+          --domain-id dom_delaypilot
+          --canonical-origin https://delaypilot.app
+          --vertical CALCULATOR_UTILITY
+          --layout-lock-status STANDARD
+          --diff-file /tmp/caller-pr.diff
+          --report-out /tmp/aeo-geo-lint-report.json
