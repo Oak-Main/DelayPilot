@@ -5,10 +5,7 @@ import path from 'node:path'
 import test from 'node:test'
 
 import { runAeoGeoLint } from '../scripts/aeo-geo-lint.mjs'
-import {
-  deriveDeterministicIndexNowKey,
-  enrichStaticBuildWithSymbioticGeo,
-} from '../scripts/build-symbiotic-geo.mjs'
+import { enrichStaticBuildWithSymbioticGeo } from '../scripts/build-symbiotic-geo.mjs'
 // Portable rollout regressions. Exercise the public builder and linter, including vendored pairs.
 function rolloutFixture(t, body = '', extra = {}) {
   const workspaceDir = fs.mkdtempSync(path.join(os.tmpdir(), 'symbiotic-rollout-'))
