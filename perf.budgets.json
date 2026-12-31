@@ -269,6 +269,8 @@
     "content": {
       "match": [
         "/about/",
+        "/accessibility/",
+        "/contact/",
         "/methodology/",
         "/data-sources/",
         "/guides/",

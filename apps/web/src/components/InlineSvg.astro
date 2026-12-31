@@ -15,7 +15,7 @@
  * `dist/.prerender/chunks/`, so the relative path resolves against the OUTPUT directory and the
  * build fails with ENOENT. The glob has no runtime path resolution at all.
  *
- * Two transformations, both narrow:
+ * In addition to wordmark path compression, two narrow transformations:
  *   · XML comments are stripped. The source files carry long provenance docblocks that belong in
  *     the repository, not in every HTML response.
  *   · `decorative` strips `role="img"`, `aria-labelledby` and the `<title>` element and adds
@@ -56,6 +56,36 @@ if (raw === undefined) {
 }
 
 let markup = raw.replace(/<!--[\s\S]*?-->/g, '').trim()
+
+// Compact only the lettering repeated on every page. Round absolute points
+// to tenths of a viewBox unit before taking deltas, so coordinate error is
+// bounded by 0.05 and cannot accumulate. Keep the mark and motifs untouched.
+if (src === 'brand/logotype.svg') {
+  markup = markup.replace(
+    /<path d="([MLVHQZ.0-9 ]+)" fill="currentColor"\/>/,
+    (original: string, path: string) => {
+      let x = 0
+      let y = 0
+      let result = ''
+      for (const [, op, args] of path.matchAll(/([MLVHQZ])([.0-9 ]*)/g)) {
+        if (op === 'Z') {
+          result += 'Z'
+          continue
+        }
+        if (!op || !args || !/^\d+(\.\d{1,2})?( \d+(\.\d{1,2})?)*$/.test(args)) return original
+        const points = args.split(' ').map((v) => Math.round(Number(v) * 10))
+        const count = op === 'Q' ? 4 : op === 'V' || op === 'H' ? 1 : 2
+        if (points.length !== count) return original
+        const values =
+          op === 'M' ? points : points.map((v, i) => v - (op === 'V' || i % 2 === 1 ? y : x))
+        if (op !== 'V') x = points[op === 'H' ? 0 : count - 2] ?? x
+        if (op !== 'H') y = points[count - 1] ?? y
+        result += (op === 'M' ? op : op.toLowerCase()) + values.join(' ').replaceAll(' -', '-')
+      }
+      return '<path transform="scale(.1)" d="' + result + '" fill="currentColor"/>'
+    },
+  )
+}
 
 if (decorative) {
   markup = markup

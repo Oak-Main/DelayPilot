@@ -17,9 +17,9 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import {
-  REQUIRED_AI_AND_SEARCH_BOTS,
   VERTICAL_SCHEMA_TYPES,
-  isBotAllowedOnPath,
+  claimText,
+  pageSources,
   validIndexNowFilename,
   parseHtmlDocument,
 } from './aeo-geo-lint.mjs'
@@ -268,7 +268,7 @@ export function buildConnectedSymbioticGraph({
       (t === 'WebApplication' || t === 'Article' || t === 'Dataset' || t === 'Recipe')
     ) {
       cleanEnt.citation = uniqueCitations
-      cleanEnt.isBasedOn = uniqueCitations
+      cleanEnt.isBasedOn ??= uniqueCitations
     }
 
     if (t === 'FAQPage') {
@@ -382,25 +382,12 @@ export function enrichStaticBuildWithSymbioticGeo({
     // 1. Write deterministic IndexNow verification key file
     fs.writeFileSync(path.join(resolvedDist, `${keyToken}.txt`), `${keyToken}\n`, 'utf8')
 
-    // 2. Ensure RFC 9309 AI-bot-compliant robots.txt
+    // Never replace an existing crawler policy, including an empty file.
     const robotsPath = path.join(resolvedDist, 'robots.txt')
-    let robotsTxt = fs.existsSync(robotsPath) ? fs.readFileSync(robotsPath, 'utf8') : ''
-    const missingBotAllows =
-      !robotsTxt.trim() ||
-      REQUIRED_AI_AND_SEARCH_BOTS.some((bot) => !isBotAllowedOnPath(robotsTxt, bot, '/'))
-    if (missingBotAllows) {
-      const allowHeader = [
-        ...REQUIRED_AI_AND_SEARCH_BOTS.map((b) => `User-agent: ${b}`),
-        'Allow: /',
-        '',
-        'User-agent: *',
-        'Allow: /',
-        '',
-        `Sitemap: ${origin}/sitemap.xml`,
-        '',
-      ].join('\n')
-      robotsTxt = allowHeader
-      fs.writeFileSync(robotsPath, robotsTxt, 'utf8')
+    if (!fs.existsSync(robotsPath)) {
+      fs.writeFileSync(robotsPath, `User-agent: *\nDisallow:\nSitemap: ${origin}/sitemap.xml\n`, {
+        flag: 'wx',
+      })
     }
   }
 
@@ -462,20 +449,6 @@ export function enrichStaticBuildWithSymbioticGeo({
     )[0]
     const description = descEl?.attrs.content?.trim() || ''
 
-    // Collect external https:// primary-source citations from DOM + existing JSON-LD + defaults
-    const siteApex = canonicalDomain.toLowerCase()
-    const citations = [...defaultCitations]
-    for (const a of queryAll(doc, (el) => el.tag === 'a' && Boolean(el.attrs.href))) {
-      const href = a.attrs.href.trim()
-      if (!href.startsWith('https://')) continue
-      try {
-        const host = new URL(href).hostname.replace(/^www\./, '').toLowerCase()
-        if (host !== siteApex) citations.push(href)
-      } catch {
-        // ignore
-      }
-    }
-
     const existingEntities = []
     for (const s of queryAll(
       doc,
@@ -492,6 +465,9 @@ export function enrichStaticBuildWithSymbioticGeo({
         // replaced cleanly below
       }
     }
+
+    const evidence = pageSources(doc, existingEntities, origin, route, defaultCitations)
+    const citations = evidence.links
 
     // Preserve page's own honest dateModified (from existing JSON-LD, sitemap <lastmod>, or visible <time datetime>)
     let pageDateModified = existingEntities
@@ -564,15 +540,17 @@ export function enrichStaticBuildWithSymbioticGeo({
       queryAll(updatedDoc, (el) => (el.attrs.class || '').split(/\s+/).includes('aeo-bluf'))[0] ||
       queryAll(updatedDoc, (el) => el.tag === 'p')[0]
     const answerLead = ansEl ? textContentOf(ansEl) : ''
-    const structuredTexts = queryAll(updatedDoc, (el) =>
-      ['table', 'dl', 'ol', 'ul'].includes(el.tag),
-    ).map((el) => textContentOf(el))
+    const structuredTexts = queryAll(
+      updatedDoc,
+      (el) => el.tag === 'link' && /^canonical$/i.test(el.attrs.rel || ''),
+      true,
+    ).map((el) => el.attrs.href || '')
     const uniqueCitations = Array.from(new Set(citations.filter((u) => u.startsWith('https://'))))
     const { substantiveBodySha256, jsonldGraphSha256 } = computeSubstantiveHashes({
-      answerLead,
+      answerLead: claimText(updatedDoc),
       structuredTexts,
       citations: uniqueCitations,
-      jsonLdGraph: connectedGraph,
+      jsonLdGraph: factsOnly ? existingEntities : connectedGraph,
     })
 
     pageFactsEntries.push({
@@ -582,6 +560,8 @@ export function enrichStaticBuildWithSymbioticGeo({
       vertical,
       date_modified_utc: effectiveDateModified,
       answer_lead: answerLead,
+      hash_version: 2,
+      ...(evidence.firstParty ? { source_details: [evidence.firstParty] } : {}),
       citations: uniqueCitations,
       substantive_body_sha256: substantiveBodySha256,
       jsonld_graph_sha256: jsonldGraphSha256,
@@ -616,7 +596,8 @@ export function enrichStaticBuildWithSymbioticGeo({
     domain_id: domainId,
     canonical_origin: origin,
     indexnow_key: keyToken,
-    generated_at_utc: dateModifiedUtc,
+    // The pinned editorial fallback date is not the feed generation time.
+    generated_at_utc: factsOnly ? new Date().toISOString() : dateModifiedUtc,
     pages: pageFactsEntries,
   }
   fs.writeFileSync(factsDiskPath, `${JSON.stringify(factsPayload, null, 2)}\n`, 'utf8')

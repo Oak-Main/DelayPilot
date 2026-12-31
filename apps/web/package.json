@@ -6,7 +6,7 @@
   "description": "DelayPilot public site and authenticated app shell. Pre-rendered Astro; the build output is served by apps/edge through the ASSETS binding.",
   "scripts": {
     "dev": "astro dev",
-    "build": "node ../../scripts/seo/site-url-guard.mjs && astro build && node scripts/prune-dist.mjs && node ../../scripts/seo/conditional-sitemap.mjs && node ../../scripts/build-symbiotic-geo.mjs --facts-only --dist-dir dist --domain-id dom_delaypilot --canonical-origin https://delaypilot.app --vertical CALCULATOR_UTILITY --indexnow-key d390aee0a606d453b3585684871efd3e --date-modified 2026-12-24T00:00:00Z --citation https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260 && node scripts/verify-dist.mjs --self-test && node scripts/verify-dist.mjs",
+    "build": "node ../../scripts/seo/site-url-guard.mjs && astro build && node scripts/prune-dist.mjs && node ../../scripts/seo/conditional-sitemap.mjs && node ../../scripts/build-symbiotic-geo.mjs --facts-only --dist-dir dist --domain-id dom_delaypilot --canonical-origin https://delaypilot.app --vertical CALCULATOR_UTILITY --indexnow-key d390aee0a606d453b3585684871efd3e --date-modified 2026-12-24T00:00:00Z && node scripts/verify-dist.mjs --self-test && node scripts/verify-dist.mjs",
     "typecheck": "astro check",
     "astro": "astro"
   },

@@ -14,6 +14,9 @@ import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+const sourceDirectory = new URL('../apps/web/src/lib/seo/page-sources.json', import.meta.url)
+const routeEvidence = JSON.parse(fs.readFileSync(sourceDirectory, 'utf8'))
+
 export const VALID_VERTICALS = new Set([
   'CALCULATOR_UTILITY',
   'LIVE_TRACKER',
@@ -623,12 +626,158 @@ function matchesIndexNowFile(dir, name) {
   )
 }
 
+function externalSource(value, origin) {
+  if (typeof value !== 'string') return false
+  const href = value.trim()
+  if (!/^https:\/\/[^/?#]/i.test(href) || /[\s\\<>]/.test(href)) return false
+  try {
+    const url = new URL(href)
+    const host = url.hostname.replace(/\.$/, '')
+    const site = new URL(origin).hostname.replace(/^www\./, '').replace(/\.$/, '')
+    return Boolean(
+      host && site && !url.username && !url.password && host !== site && !host.endsWith('.' + site),
+    )
+  } catch {
+    return false
+  }
+}
+
+// Share one visible-source policy across build, lint, live inspection and change detection.
+// Defaults are deliberate caller inputs. Never infer provenance from an outbound link alone.
+export function collectSourceLinks(doc, origin, defaults = []) {
+  const sources = new Set()
+  function add(value) {
+    if (externalSource(value, origin)) sources.add(value.trim().replace(/^https:/i, 'https:'))
+  }
+  for (const value of defaults) add(value)
+  for (const a of queryAll(doc, (el) => el.tag === 'a' && Boolean(el.attrs.href))) {
+    if (/\b(?:sponsored|nofollow|ugc)\b/i.test(a.attrs.rel || '')) continue
+    let marked = false
+    for (let node = a; node && node.type === 'element'; node = node.parent) {
+      if (
+        ['nav', 'footer', 'template', 'noscript', 'header'].includes(node.tag) ||
+        /(?:display\s*:\s*none|visibility\s*:\s*hidden)/i.test(node.attrs.style || '') ||
+        /^(navigation|contentinfo|banner)$/i.test((node.attrs.role || '').trim())
+      ) {
+        marked = false
+        break
+      }
+      if ('data-geo-provenance' in node.attrs) marked = true
+    }
+    if (marked) add(a.attrs.href)
+  }
+  return [...sources]
+}
+
+// Bind the review to the entire visible claim surface, independent of build time.
+// Links in chrome never become candidates. Never infer human review from markup.
+export function claimText(doc) {
+  const main = queryAll(doc, (el) => el.tag === 'main')
+  const articles = queryAll(doc, (el) => el.tag === 'article')
+  const roots = main.length
+    ? main
+    : articles.length
+      ? articles
+      : [queryAll(doc, (el) => el.tag === 'body')[0] || doc]
+  const parts = []
+  function visit(n) {
+    if (n.type === 'text') {
+      parts.push(n.text)
+      return
+    }
+    if (
+      n.type === 'element' &&
+      (['nav', 'footer', 'template', 'script', 'style', 'noscript', 'head'].includes(n.tag) ||
+        (n.tag === 'header' && !main.length && !articles.length) ||
+        /^(banner|navigation|contentinfo)$/i.test(n.attrs.role || '') ||
+        'hidden' in n.attrs ||
+        /^true$/i.test(n.attrs['aria-hidden'] || '') ||
+        /(?:display\s*:\s*none|visibility\s*:\s*hidden)/i.test(n.attrs.style || ''))
+    )
+      return
+    for (const child of n.children || []) visit(child)
+  }
+  roots.forEach(visit)
+  return normalizeWhitespace(parts.join(' '))
+}
+
+export function claimDigest(doc) {
+  return crypto.createHash('sha256').update(claimText(doc)).digest('hex')
+}
+
+// An external host alone cannot establish authority. The production caller
+// also requires the exact page, visible citation set and a reviewed first-party
+// statement. A document hosted on GitHub remains a DelayPilot source.
+export function pageSources(doc, nodes, origin, route, defaults = []) {
+  const links = collectSourceLinks(doc, origin, defaults)
+  const graph = extractProvenanceUrlsFromJsonLd(nodes)
+  if (new URL(origin).hostname.replace(/^www\./, '').replace(/\.+$/, '') !== 'delaypilot.app') {
+    return { links, valid: links.length > 0 || graph.some((url) => externalSource(url, origin)) }
+  }
+  const fail = { links: [], valid: false }
+  if (!Object.hasOwn(routeEvidence, route) || defaults.length) return fail
+  const entry = routeEvidence[route]
+  const expected = entry.references || [entry.url]
+  if (
+    !links.length ||
+    links.length !== expected.length ||
+    !expected.every((url) => links.includes(url)) ||
+    !graph.every((url) => expected.includes(url))
+  )
+    return fail
+  if (entry.references) return { links, valid: true }
+  const panels = queryAll(doc, (el) => el.tag === 'aside' && 'data-owner-source' in el.attrs)
+  if (
+    panels.length !== 1 ||
+    !queryAll(doc, (el) => el.tag === 'main').some(
+      (main) => queryAll(main, (e) => e === panels[0]).length === 1,
+    )
+  )
+    return fail
+  const panel = panels[0]
+  const anchors = queryAll(panel, (el) => el.tag === 'a')
+  const statements = queryAll(panel, (el) => 'data-source-claim' in el.attrs)
+  if (
+    anchors.length !== 1 ||
+    anchors[0].attrs.href !== entry.url ||
+    textContentOf(anchors[0]) !== entry.label ||
+    !claimText(panel).includes('First-party source · DelayPilot') ||
+    !claimText(panel).includes(entry.label) ||
+    !claimText(panel).includes(entry.claim) ||
+    statements.length !== 1 ||
+    textContentOf(statements[0]) !== entry.claim ||
+    !claimText(doc).includes(entry.claim) ||
+    crypto.createHash('sha256').update(entry.claim).digest('hex') !== entry.claimSha256 ||
+    !/^https:\/\/github\.com\/Oak-Main\/DelayPilot\/blob\/[a-f0-9]{40}\/[^#]+#L[0-9]+-L[0-9]+$/.test(
+      entry.url,
+    )
+  )
+    return fail
+  return {
+    links,
+    valid: true,
+    firstParty: {
+      authority: 'DelayPilot',
+      kind: 'first_party',
+      claim: entry.claim,
+      source_url: entry.url,
+      checked_on: entry.checkedOn,
+      document_sha256: entry.documentSha256,
+      claim_sha256: entry.claimSha256,
+    },
+  }
+}
+
+export function hasPrimarySource(doc, nodes, origin, route = '/') {
+  return pageSources(doc, nodes, origin, route).valid
+}
+
 function extractProvenanceUrlsFromJsonLd(nodes) {
   const urls = []
   function grab(val) {
     if (!val) return
     if (typeof val === 'string') {
-      if (val.startsWith('https://')) urls.push(val)
+      if (/^(?:https?:)?\/\//i.test(val.trim())) urls.push(val.trim())
       return
     }
     if (Array.isArray(val)) {
@@ -637,9 +786,7 @@ function extractProvenanceUrlsFromJsonLd(nodes) {
     }
     if (typeof val === 'object') {
       for (const key of ['@id', 'url', 'sameAs']) {
-        if (typeof val[key] === 'string' && val[key].startsWith('https://')) {
-          urls.push(val[key])
-        }
+        grab(val[key])
       }
     }
   }
@@ -1030,16 +1177,22 @@ export function runAeoGeoLint(rawOptions = {}) {
     })
   }
 
+  // Pin the same public filename as the site build. A valid decoy must
+  // never mask a mismatched file at the URL engines actually check.
+  const siteKey = domainId === 'dom_delaypilot' ? 'd390aee0a606d453b3585684871efd3e.txt' : ''
   const explicitIndexNowName = (
     rawOptions.indexNowKeyFilename ||
     process.env.INDEXNOW_KEY_FILENAME ||
     edgeManifest.indexnow_key_filename ||
-    ''
+    siteKey
   ).trim()
   let hasIndexNowKey = false
   const edge = deliveryMode === 'EDGE_INJECTED'
   if (explicitIndexNowName) {
-    if (validIndexNowFilename(explicitIndexNowName)) {
+    if (
+      (!siteKey || siteKey === explicitIndexNowName) &&
+      validIndexNowFilename(explicitIndexNowName)
+    ) {
       const file = path.join(distDir, explicitIndexNowName)
       hasIndexNowKey =
         matchesIndexNowFile(distDir, explicitIndexNowName) ||
@@ -1047,7 +1200,7 @@ export function runAeoGeoLint(rawOptions = {}) {
           edgeManifest.indexnow_key_filename === explicitIndexNowName &&
           !fs.lstatSync(file, { throwIfNoEntry: false }))
     }
-  } else if (fs.existsSync(distDir) && fs.statSync(distDir).isDirectory()) {
+  } else if (!siteKey && fs.existsSync(distDir) && fs.statSync(distDir).isDirectory()) {
     const candidates = fs.readdirSync(distDir).filter(validIndexNowFilename)
     hasIndexNowKey =
       candidates.some((name) => matchesIndexNowFile(distDir, name)) ||
@@ -1521,42 +1674,14 @@ export function runAeoGeoLint(rawOptions = {}) {
     }
 
     // --- AGL-005 (1): Primary-source provenance ---
-    const jsonLdCitations = extractProvenanceUrlsFromJsonLd(allGraphNodes)
-    let hasDomProvenance = false
-    let siteApexHost
-    try {
-      siteApexHost = new URL(fallbackOrigin).hostname.replace(/^www\./, '').toLowerCase()
-    } catch {
-      siteApexHost = ''
-    }
-
-    const provenanceContainers = queryAll(page.doc, (el) => 'data-geo-provenance' in el.attrs)
-    for (const container of provenanceContainers) {
-      const links = queryAll(container, (el) => el.tag === 'a' && typeof el.attrs.href === 'string')
-      for (const link of links) {
-        const href = link.attrs.href.trim()
-        if (!href.startsWith('https://')) continue
-        try {
-          const linkHost = new URL(href).hostname.replace(/^www\./, '').toLowerCase()
-          if (!siteApexHost || linkHost !== siteApexHost) {
-            hasDomProvenance = true
-            break
-          }
-        } catch {
-          // ignore malformed href
-        }
-      }
-      if (hasDomProvenance) break
-    }
-
-    if (jsonLdCitations.length === 0 && !hasDomProvenance) {
+    if (!hasPrimarySource(page.doc, allGraphNodes, fallbackOrigin, page.route)) {
       recordFinding({
         pageUrl,
         layer: 'GEO',
         ruleCode: 'AGL-005',
         severity: 'MEDIUM',
         gateLevel: 'ERROR',
-        observedFact: `Missing primary-source provenance on ${page.relFile} (no https:// citation/isBasedOn in JSON-LD and no external https:// link inside [data-geo-provenance]).`,
+        observedFact: `Missing primary-source provenance or unexpected source on ${page.relFile}.`,
         inferenceNote:
           'Cite authoritative primary sources via JSON-LD citation/isBasedOn or an external https:// anchor inside [data-geo-provenance].',
         fileRef: page.relFile,

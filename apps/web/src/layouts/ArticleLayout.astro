@@ -199,7 +199,7 @@ const articleId =
           <p class="dpx-section__intro">{pages.article.sourcesIntro}</p>
 
           {resolved.length > 0 && (
-            <ul class="dpp-list">
+            <ul class="dpp-list" data-geo-provenance>
               {resolved.map((source) => (
                 <li>
                   <strong>{source.label}</strong>

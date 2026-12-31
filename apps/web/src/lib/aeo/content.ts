@@ -55,7 +55,8 @@ export const CORE_KEY_FACTS: readonly KeyFactItem[] = [
     statement:
       'Montreal Convention 1999: liability limits, revised from Dec 28, 2024, of generally 1,519 SDR (baggage) and 6,303 SDR (delay damages) per passenger. Not automatic payments.',
     sourceLabel: 'ICAO',
-    sourceUrl: 'https://www.icao.int/',
+    sourceUrl:
+      'https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf',
   },
 ]
 
@@ -83,7 +84,8 @@ export const HOME_RIGHTS_CARDS = [
     title: 'Other international trips',
     body: 'Between Montreal Convention countries, you may claim proven losses, generally up to 1,519 SDR for baggage and 6,303 SDR for delay, per passenger. These are liability limits, not automatic payments. SDR is a reserve currency set by the IMF.',
     sourceLabel: 'International Civil Aviation Organization',
-    sourceUrl: 'https://www.icao.int/',
+    sourceUrl:
+      'https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf',
   },
 ] as const
 

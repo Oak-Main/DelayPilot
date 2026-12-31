@@ -1,0 +1,267 @@
+{
+  "/about/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://www.legislation.gov.uk/eur/2004/261",
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/",
+      "https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf"
+    ]
+  },
+  "/accessibility/": {
+    "label": "Accessibility statement requirements",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/docs/ACCESSIBILITY.md?plain=1#L1090-L1107",
+    "claim": "Our accessibility standard requires us to list known barriers and describe the checks we have completed.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "2131af4ba9ec2b5121ddf2dd60c4c2d7f582ab595fad6d46f2f47ac52185a854",
+    "claimSha256": "425b1fa3ca8c6824e0c2505cebdc24f1cdddc25704e62fdec94d0471b0002fe8"
+  },
+  "/advertising-policy/": {
+    "label": "Ad placement and targeting rules",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/AGENTS.md?plain=1#L151-L160",
+    "claim": "Our advertising rules keep ads out of forms and away from action checklists. They also bar the use of itinerary details for ad targeting.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "1fbc6d78abd8470b5bb198aeeba937aa5f7a3c7c5c9986f6d2e7278f57cfb617",
+    "claimSha256": "d8b1a32690124d71a3d136eea552a2547e3554f6ea42f3d52d0f84e1c8291df5"
+  },
+  "/connection-risk/": {
+    "label": "Transfer calculator code",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/apps/web/src/components/transfer-time.ts#L1-L20",
+    "claim": "Our transfer calculator subtracts the time you need from the time available. The calculation runs in your browser.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "51ba38cea36a52b57cf37dd9699746a9c143afd1d7158d5fc6bd88d9f4bbd753",
+    "claimSha256": "4ca93675724c0d7c4d02db6bdae89931094bca2e5211e48892ba6bf8bacfb339"
+  },
+  "/data-sources/": {
+    "references": [
+      "https://www.transportation.gov/sites/dot.gov/files/2026-12/December%202026%20ATCR%2012-8-2026.pdf#page=6",
+      "https://www.transportation.gov/sites/dot.gov/files/2026-12/December%202026%20ATCR%2012-8-2026.pdf#page=35"
+    ]
+  },
+  "/delay-risk/": {
+    "label": "Risk band definitions",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/apps/web/src/lib/copy/bands.ts#L30-L60",
+    "claim": "The Unknown label means we lack enough recent information to assess the flight reliably.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "283d51c6f3a9307af424e7af5cfa4fa1a84cd7ab178e9c7b70282653bbe198a0",
+    "claimSha256": "868c3e9fa882816d9f6d9bdcd05d058df435d94d5798e5c0c3d82858ba0c5489"
+  },
+  "/editorial-policy/": {
+    "label": "Editorial evidence standards",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/docs/EDITORIAL_POLICY.md?plain=1#L199-L214",
+    "claim": "Our editorial standard requires primary evidence for amounts, effective dates and thresholds.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "c8cfdd41ea22da7754eb8cea3800ba79847285e3ac93cb938cb0653c32e18f69",
+    "claimSha256": "8bd5fb85578d2813ae6bb0cfbb114480daddbaa08f4cd766e43ebc62bdd8fb5b"
+  },
+  "/flight-status/": {
+    "references": [
+      "https://nasstatus.faa.gov/",
+      "https://aviationweather.gov/data/api/",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/"
+    ]
+  },
+  "/guides/canada-appr-delay-and-cancellation/": {
+    "references": [
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/",
+      "https://protection-passager-passenger.otc-cta.gc.ca/en/when-an-issue-happens/flight-delays-and-cancellations",
+      "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/flight-delays-cancellations-rebooking-refunds-compensation"
+    ]
+  },
+  "/guides/controllable-vs-uncontrollable-us-disruption/": {
+    "references": [
+      "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "https://www.govinfo.gov/content/pkg/FR-2026-09-03/html/2026-18040.htm",
+      "https://www.federalregister.gov/documents/2026/10/15/2026-21058/cause-of-airline-delay-and-cancellation-categories-under-section-511b-of-the-faa-reauthorization-act",
+      "https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections"
+    ]
+  },
+  "/guides/data-freshness-and-provider-limits/": {
+    "label": "Data label definitions",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/AGENTS.md?plain=1#L33-L48",
+    "claim": "Our data standard defines six labels and requires each value to carry its source, update time and age.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "1fbc6d78abd8470b5bb198aeeba937aa5f7a3c7c5c9986f6d2e7278f57cfb617",
+    "claimSha256": "ff5538bfef9d5b7192302c4421d4ed9f0e25b0ed89e9195f69cdd7c765cbb62b"
+  },
+  "/guides/eu-2026-reform-timeline/": {
+    "references": [
+      "https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng",
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    ]
+  },
+  "/guides/eu-rights-under-the-current-rule/": {
+    "references": [
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng"
+    ]
+  },
+  "/guides/flight-cancelled-what-to-do/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/",
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/"
+    ]
+  },
+  "/guides/how-delaypilot-estimates-connection-risk/": {
+    "label": "Connection time formula",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/DIRECTIVE.md?plain=1#L564-L576",
+    "claim": "We calculate slack by subtracting the time needed for a transfer from the window between gate arrival and the next gate closing.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "dd2cb40c73ea781dc604b4470c930ebc98185e809ed21611206c1531b066fd29",
+    "claimSha256": "71c117c0fe762e4bba9f0201d40ded9b55d2db6ef492e5bd26350654911208f4"
+  },
+  "/guides/how-delaypilot-estimates-disruption-risk/": {
+    "label": "Model evaluation plan",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/DIRECTIVE.md?plain=1#L543-L555",
+    "claim": "Our evaluation plan calls for testing on later flights and checking performance across airports, routes and airlines.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "dd2cb40c73ea781dc604b4470c930ebc98185e809ed21611206c1531b066fd29",
+    "claimSha256": "e1b94caa5b184fc4f5d1b1c64f85fac3fee736c0cb5433dce21dc4fbf3a2a035"
+  },
+  "/guides/": {
+    "references": [
+      "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "https://www.federalregister.gov/d/2026-21058",
+      "https://www.federalregister.gov/d/2026-13675"
+    ]
+  },
+  "/guides/metar-taf-terms/": {
+    "references": ["https://aviationweather.gov/help/data/"]
+  },
+  "/guides/minimum-connection-time-vs-realistic-connection/": {
+    "label": "Self-transfer checklist design",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/DIRECTIVE.md?plain=1#L784-L787",
+    "claim": "Our self-transfer design calls out immigration, baggage collection and checking bags in again.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "dd2cb40c73ea781dc604b4470c930ebc98185e809ed21611206c1531b066fd29",
+    "claimSha256": "75d9f70027181528b0a55daa233fd8aa85fe96ed49885133e7afaf3d49cd1b37"
+  },
+  "/guides/missed-connection-on-one-ticket/": {
+    "references": [
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://www.legislation.gov.uk/eur/2004/261",
+      "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/",
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/flight-delays-cancellations-rebooking-refunds-compensation"
+    ]
+  },
+  "/guides/saving-receipts-and-evidence/": {
+    "label": "Evidence packet design",
+    "url": "https://github.com/Oak-Main/DelayPilot/blob/ca820ffffa43a7bd78eb7a13728f220f8816bdaf/DIRECTIVE.md?plain=1#L796-L799",
+    "claim": "Our proposed evidence packet would group your original schedule, the sequence of changes, airline messages and receipts.",
+    "checkedOn": "2026-12-31",
+    "documentSha256": "dd2cb40c73ea781dc604b4470c930ebc98185e809ed21611206c1531b066fd29",
+    "claimSha256": "4f4df9684ea12f3f459eff19de9c418217241caa23b349ab7e5b578ddbc6da62"
+  },
+  "/guides/self-transfer-risk/": {
+    "references": [
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://www.legislation.gov.uk/eur/2004/261",
+      "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    ]
+  },
+  "/guides/travel-insurance-timing-and-pre-existing-disruption/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj"
+    ]
+  },
+  "/guides/uk261-delay-and-cancellation/": {
+    "references": [
+      "https://www.legislation.gov.uk/eur/2004/261",
+      "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    ]
+  },
+  "/guides/us-automatic-refund-rules/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections"
+    ]
+  },
+  "/guides/voluntary-commitments-vs-legal-rights/": {
+    "references": [
+      "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds"
+    ]
+  },
+  "/guides/what-an-faa-ground-stop-means/": {
+    "references": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/foa_html/chap18_section_13.html",
+      "https://nasstatus.faa.gov/"
+    ]
+  },
+  "/guides/when-a-schedule-change-may-qualify-for-a-refund/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/",
+      "https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/flight-delays-cancellations-rebooking-refunds-compensation"
+    ]
+  },
+  "/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/",
+      "https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf"
+    ]
+  },
+  "/methodology/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://www.legislation.gov.uk/eur/2004/261",
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/",
+      "https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf"
+    ]
+  },
+  "/passenger-rights/canada/": {
+    "references": [
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/",
+      "https://protection-passager-passenger.otc-cta.gc.ca/en/when-an-issue-happens/flight-delays-and-cancellations",
+      "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/flight-delays-cancellations-rebooking-refunds-compensation"
+    ]
+  },
+  "/passenger-rights/eu/": {
+    "references": [
+      "https://eur-lex.europa.eu/eli/reg/2004/261/oj",
+      "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+      "https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng"
+    ]
+  },
+  "/passenger-rights/": {
+    "references": ["https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng"]
+  },
+  "/passenger-rights/uk/": {
+    "references": [
+      "https://www.legislation.gov.uk/eur/2004/261",
+      "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/",
+      "https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf"
+    ]
+  },
+  "/passenger-rights/us/": {
+    "references": [
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+      "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-250",
+      "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+      "https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections",
+      "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard"
+    ]
+  }
+}

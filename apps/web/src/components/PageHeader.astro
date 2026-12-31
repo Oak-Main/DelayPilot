@@ -19,11 +19,11 @@ interface Props {
 const { title, intro, eyebrow, aeo } = Astro.props
 ---
 
-<header class="dpx-page-header">
+<div class="dpx-page-header">
   <div class="dpx-shell">
     {eyebrow !== undefined && <p class="dpx-section__eyebrow">{eyebrow}</p>}
     <h1 class="dpx-page-header__title">{title}</h1>
     <p class:list={['dpx-page-header__intro', aeo !== undefined && 'aeo-bluf']}>{intro}</p>
     {aeo !== undefined && <AeoKeyFacts meta={aeo} compact />}
   </div>
-</header>
+</div>
