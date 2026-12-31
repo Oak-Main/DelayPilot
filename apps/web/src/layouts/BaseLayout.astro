@@ -54,6 +54,7 @@ import '@delaypilot/ui/primitives.css'
 import './app.css'
 import '../styles/airport.css'
 
+import pageSources from '../lib/seo/page-sources.json'
 import { AEO_LAST_UPDATED } from '../lib/aeo/content.ts'
 import { home } from '../lib/copy/home.ts'
 import { nav } from '../lib/copy/nav.ts'
@@ -181,6 +182,8 @@ const schemaJson =
         itemList: schemaItemList,
       })
 
+const routeKey = Astro.url.pathname as keyof typeof pageSources
+const evidence = Object.hasOwn(pageSources, routeKey) ? pageSources[routeKey] : undefined
 const articleSlug = articleId
 
 /**
@@ -361,6 +364,24 @@ const reviewedDate =
             )}
             <slot />
           </Fragment>
+        )
+      }
+      {
+        evidence && 'claim' in evidence && (
+          <aside
+            class="dpx-shell"
+            aria-label="DelayPilot source"
+            data-geo-provenance
+            data-owner-source
+          >
+            <div class="dpx-link-strip">
+              <strong>First-party source · DelayPilot</strong>{' '}
+              <a class="dpx-link-strip__link" href={evidence.url} rel="noopener noreferrer">
+                {evidence.label}
+              </a>
+            </div>
+            <p data-source-claim>{evidence.claim}</p>
+          </aside>
         )
       }
       <slot name="after-article" />

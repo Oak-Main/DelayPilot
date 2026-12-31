@@ -34,6 +34,9 @@ jobs:
       - name: Install dependencies (frozen lockfile)
         run: pnpm install --frozen-lockfile
 
+      - name: Test source attribution, body changes, crawler rules and key verification
+        run: node --test scripts/test-symbiotic-rollout.mjs
+
       - name: Build static web bundle (production origin)
         env:
           PUBLIC_SITE_URL: https://delaypilot.app

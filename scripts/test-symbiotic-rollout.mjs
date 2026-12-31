@@ -59,6 +59,17 @@ test('AGL-002 requires exact, case-sensitive trimmed contents in discovery and e
   assert.equal(keyError({ indexNowKeyFilename: key + '.txt' }), false)
 })
 
+test('a valid decoy never satisfies the production key contract', (t) => {
+  const key = 'd390aee0a606d453b3585684871efd3e'
+  const prod = { domainId: 'dom_delaypilot' }
+  const { distDir, keyError } = rolloutFixture(t, '', { indexNowKey: key })
+  fs.writeFileSync(path.join(distDir, 'aaaaaaaaaaaa.txt'), 'aaaaaaaaaaaa')
+  assert.equal(keyError(prod), false)
+  fs.writeFileSync(path.join(distDir, key + '.txt'), 'wrong-file')
+  assert.equal(keyError(prod), true)
+  assert.equal(keyError({ ...prod, indexNowKeyFilename: 'aaaaaaaaaaaa.txt' }), true)
+})
+
 test('builder rejects invalid overrides before writing any verification file', (t) => {
   assert.throws(
     () => rolloutFixture(t, '', { indexNowKey: 'invalid-override' }),
@@ -155,4 +166,84 @@ test('AGL-005 rejects self references and preserves explicit external JSON-LD ev
     defaultCitations: ['https://default.test/'],
   })
   assert.match(fs.readFileSync(file, 'utf8'), /"isBasedOn":\{"url":"https:\/\/external.test\/"\}/)
+})
+
+// The production origin must apply the reviewed route contract in addition to
+// the general external-link checks exercised by the portable fixture above.
+test('DelayPilot binds each first-party source to the route, public document and statement', async () => {
+  const { pageSources, parseHtmlDocument, hasPrimarySource } = await import('./aeo-geo-lint.mjs')
+  const table = JSON.parse(
+    fs.readFileSync(new URL('../apps/web/src/lib/seo/page-sources.json', import.meta.url), 'utf8'),
+  )
+  const first = Object.entries(table).filter(([, v]) => v.claim)
+  assert.equal(first.length, 10)
+  const origin = 'https://delaypilot.app'
+  for (const [route, e] of first) {
+    const panel = `<aside data-owner-source data-geo-provenance><strong>First-party source · DelayPilot</strong><a href="${e.url}">${e.label}</a><p data-source-claim>${e.claim}</p></aside>`
+    const doc = (source) => parseHtmlDocument('<main>' + source + '</main>')
+    const result = pageSources(doc(panel), [], origin, route)
+    assert.deepEqual(result.links, [e.url])
+    assert.equal(result.firstParty.kind, 'first_party')
+    assert.equal(result.firstParty.claim, e.claim)
+    assert.equal(hasPrimarySource(doc(panel), [], origin, '/about/'), false)
+    assert.equal(
+      hasPrimarySource(doc(panel), [{ citation: 'https://example.org/store' }], origin, route),
+      false,
+    )
+    assert.equal(
+      pageSources(doc(panel), [], origin, route, ['https://example.org/store']).valid,
+      false,
+    )
+    for (const key of ['url', 'sameAs', '@id']) {
+      assert.equal(
+        hasPrimarySource(
+          doc(panel),
+          [{ citation: { [key]: ['https://shop.example/buy'] } }],
+          origin,
+          route,
+        ),
+        false,
+      )
+    }
+    for (const bad of [
+      panel.replace('<strong>', '<strong style="display:none">'),
+      panel.replace('<p data-source-claim', '<p hidden data-source-claim'),
+      panel.replace(e.url, 'https://example.org/store'),
+      panel.replace(e.claim, 'Changed conditions.'),
+      panel.replace('First-party source', 'Independent authority'),
+      '<nav>' + panel + '</nav>',
+      panel.replace('<aside', '<aside hidden'),
+      panel.replace('<aside', '<aside style="display:none"'),
+      panel.replace('<a href', '<a rel="sponsored" href'),
+      panel + '<a data-geo-provenance href="https://example.org/store">Buy</a>',
+    ]) {
+      assert.deepEqual(pageSources(doc(bad), [], origin, route).links, [], route)
+    }
+  }
+  const unrelated = docForCommercialLink()
+  function docForCommercialLink() {
+    return parseHtmlDocument(
+      '<main><p data-geo-provenance><a href="https://shop.example/buy">Sale</a></p></main>',
+    )
+  }
+  assert.equal(hasPrimarySource(unrelated, [], origin, '/'), false)
+  assert.equal(hasPrimarySource(unrelated, [], origin + '.', '/'), false)
+})
+test('a normal deadline edit changes the full body hash and crawler restrictions survive', (t) => {
+  const { file, distDir } = rolloutFixture(t, '<p>Lead</p><p>The deadline is Friday.</p>')
+  const policy = 'User-agent: GPTBot\nDisallow: /\n\nUser-agent: *\nDisallow: /private/\n'
+  fs.writeFileSync(path.join(distDir, 'robots.txt'), policy)
+  const before = JSON.parse(fs.readFileSync(path.join(distDir, 'data/page-facts.json'), 'utf8'))
+    .pages[0]
+  fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('Friday', 'Saturday'))
+  enrichStaticBuildWithSymbioticGeo({
+    distDir,
+    domainId: 'dom_audit',
+    canonicalOrigin: 'https://www.audit.test',
+  })
+  const after = JSON.parse(fs.readFileSync(path.join(distDir, 'data/page-facts.json'), 'utf8'))
+    .pages[0]
+  assert.equal(before.answer_lead, after.answer_lead)
+  assert.notEqual(before.substantive_body_sha256, after.substantive_body_sha256)
+  assert.equal(fs.readFileSync(path.join(distDir, 'robots.txt'), 'utf8'), policy)
 })

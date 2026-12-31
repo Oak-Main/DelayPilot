@@ -65,7 +65,7 @@
 
 import { readFile, readdir } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
-import { join, relative, resolve } from 'node:path'
+import { basename, join, relative, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 /*
@@ -1179,7 +1179,7 @@ function checkAdPlacement(file, route, html) {
  */
 function checkOrphanScripts(scripts, referrers) {
   for (const script of scripts) {
-    const name = script.split('/').pop() ?? script
+    const name = basename(script)
     const referenced = referrers.some(
       (referrer) => referrer.file !== script && referrer.source.includes(name),
     )
