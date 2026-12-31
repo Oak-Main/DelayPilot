@@ -609,6 +609,20 @@ function collectIdReferences(value, outRefs, isRootSelf = false) {
   }
 }
 
+// A static key is evidence only when its entire trimmed body matches its root filename.
+export function validIndexNowFilename(name) {
+  return INDEXNOW_KEY_FILE_RE.test(name) && !EXCLUDED_TXT_FILES.has(name.toLowerCase())
+}
+
+function matchesIndexNowFile(dir, name) {
+  if (!validIndexNowFilename(name)) return false
+  const file = path.join(dir, name)
+  return (
+    fs.lstatSync(file, { throwIfNoEntry: false })?.isFile() &&
+    fs.readFileSync(file, 'utf8').trim() === name.slice(0, -4)
+  )
+}
+
 function extractProvenanceUrlsFromJsonLd(nodes) {
   const urls = []
   function grab(val) {
@@ -1023,34 +1037,21 @@ export function runAeoGeoLint(rawOptions = {}) {
     ''
   ).trim()
   let hasIndexNowKey = false
+  const edge = deliveryMode === 'EDGE_INJECTED'
   if (explicitIndexNowName) {
-    const keyPath = path.join(distDir, explicitIndexNowName)
-    const expectedKeyStem = path.basename(explicitIndexNowName, '.txt')
-    hasIndexNowKey =
-      (INDEXNOW_KEY_FILE_RE.test(path.basename(explicitIndexNowName)) &&
-        fs.existsSync(keyPath) &&
-        fs.readFileSync(keyPath, 'utf8').trim() === expectedKeyStem) ||
-      (deliveryMode === 'EDGE_INJECTED' && Boolean(edgeManifest.indexnow_key_filename))
+    if (validIndexNowFilename(explicitIndexNowName)) {
+      const file = path.join(distDir, explicitIndexNowName)
+      hasIndexNowKey =
+        matchesIndexNowFile(distDir, explicitIndexNowName) ||
+        (edge &&
+          edgeManifest.indexnow_key_filename === explicitIndexNowName &&
+          !fs.lstatSync(file, { throwIfNoEntry: false }))
+    }
   } else if (fs.existsSync(distDir) && fs.statSync(distDir).isDirectory()) {
-    const rootEntries = fs.readdirSync(distDir, { withFileTypes: true })
-    for (const entry of rootEntries) {
-      if (!entry.isFile()) continue
-      if (EXCLUDED_TXT_FILES.has(entry.name.toLowerCase())) continue
-      if (INDEXNOW_KEY_FILE_RE.test(entry.name)) {
-        const content = fs.readFileSync(path.join(distDir, entry.name), 'utf8').trim()
-        if (content.length >= 8) {
-          hasIndexNowKey = true
-          break
-        }
-      }
-    }
-    if (
-      !hasIndexNowKey &&
-      deliveryMode === 'EDGE_INJECTED' &&
-      Boolean(edgeManifest.indexnow_route)
-    ) {
-      hasIndexNowKey = true
-    }
+    const candidates = fs.readdirSync(distDir).filter(validIndexNowFilename)
+    hasIndexNowKey =
+      candidates.some((name) => matchesIndexNowFile(distDir, name)) ||
+      (edge && candidates.length === 0 && Boolean(edgeManifest.indexnow_route))
   }
 
   if (!hasIndexNowKey) {
@@ -1061,7 +1062,7 @@ export function runAeoGeoLint(rawOptions = {}) {
       severity: 'HIGH',
       gateLevel: 'ERROR',
       observedFact:
-        'No IndexNow verification .txt key file ([a-f0-9-]{16,128}.txt) found in output root.',
+        'Missing or mismatched IndexNow verification file in output root. Its trimmed contents must match the filename stem.',
       inferenceNote:
         'Publish the domain IndexNow verification key file at /<key>.txt for differential Bing/Copilot/OAI indexation.',
       fileRef: explicitIndexNowName || '<indexnow-key>.txt',
